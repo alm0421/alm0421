@@ -954,6 +954,20 @@
     "why": "close 19.1 is 275% from the day before and 73% from the day after, which agree within 0.0%; replaced by their geometric mean 5.1"
    }
   },
+  "EMBJ": {
+   "2026-11-17": {
+    "kind": "inferred_split",
+    "ratio": 4.0,
+    "applied": "recorded",
+    "day_return_in_file": -0.759939,
+    "day_return_repaired": -0.039756,
+    "expected_from_reference": -0.02014,
+    "residual_sd": 0.020084,
+    "reference": "VIXY",
+    "volume_ratio_after": 2.5443,
+    "why": "the close moved -76.0% on 2026-11-17 with no split in the source data; a 4-for-1 split leaves -4.0%, in line with VIXY (-2.0% expected, residual sd 2.0%); volume x2.54 after"
+   }
+  },
   "ENLT": {
    "2023-01-23": {
     "kind": "bad_tick",
