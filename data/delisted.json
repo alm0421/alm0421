@@ -644,6 +644,12 @@
   "event": "acquired by Merck KGaA for $140.00 per share in cash",
   "end_reason": "delisted"
  },
+ "SNDK": {
+  "last_date": "2026-11-19",
+  "first_date": "2025-02-13",
+  "rows": 445,
+  "member_months": "2004-03..2026-12"
+ },
  "SNDK-2016": {
   "last_date": "2016-05-11",
   "first_date": "1995-11-08",
