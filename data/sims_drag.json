@@ -23,10 +23,10 @@
    "model_until": "2007-05-31"
   },
   "BNDSIM": {
-   "drag": 0.002529174420093483,
+   "drag": 0.0025289904200123114,
    "expense_ratio": 0.0015,
    "fund": "VBMFX",
-   "gap": 0.002529174420093483,
+   "gap": 0.0025289904200123114,
    "overlap": "1987-01..2026-11",
    "months": 479,
    "basis": "overlap gap",
@@ -63,10 +63,10 @@
    "model_until": "2006-02-07"
   },
   "EEMSIM": {
-   "drag": 0.014230848289403797,
+   "drag": 0.014230848289404019,
    "expense_ratio": 0.007,
    "fund": "EEM",
-   "gap": 0.014230848289403797,
+   "gap": 0.014230848289404019,
    "overlap": "2003-05..2026-09",
    "months": 281,
    "basis": "overlap gap",
@@ -83,20 +83,20 @@
    "model_until": "2001-08-28"
   },
   "EFVSIM": {
-   "drag": 0.015940553543084546,
+   "drag": 0.015940553543084768,
    "expense_ratio": 0.0033,
    "fund": "EFV",
-   "gap": 0.015940553543084546,
+   "gap": 0.015940553543084768,
    "overlap": "2005-09..2026-09",
    "months": 253,
    "basis": "overlap gap",
    "model_until": "2005-08-08"
   },
   "EWASIM": {
-   "drag": 0.009392282557221687,
+   "drag": 0.009392282557222131,
    "expense_ratio": 0.005,
    "fund": "EWA",
-   "gap": 0.009392282557221687,
+   "gap": 0.009392282557222131,
    "overlap": "1996-04..2025-11",
    "months": 356,
    "basis": "overlap gap",
@@ -123,10 +123,10 @@
    "model_until": "1996-03-19"
   },
   "EWHSIM": {
-   "drag": 0.006207504138754594,
+   "drag": 0.006207504138754372,
    "expense_ratio": 0.005,
    "fund": "EWH",
-   "gap": 0.006207504138754594,
+   "gap": 0.006207504138754372,
    "overlap": "1996-04..2025-11",
    "months": 356,
    "basis": "overlap gap",
@@ -143,10 +143,10 @@
    "model_until": "1996-03-19"
   },
   "EWLSIM": {
-   "drag": 0.00866882569247407,
+   "drag": 0.008668825692474291,
    "expense_ratio": 0.005,
    "fund": "EWL",
-   "gap": 0.00866882569247407,
+   "gap": 0.008668825692474291,
    "overlap": "1996-04..2025-11",
    "months": 356,
    "basis": "overlap gap",
@@ -163,10 +163,10 @@
    "model_until": "1996-03-19"
   },
   "EWUSIM": {
-   "drag": 0.0077613266015434945,
+   "drag": 0.007761283405108399,
    "expense_ratio": 0.005,
    "fund": "EWU",
-   "gap": 0.0077613266015434945,
+   "gap": 0.007761283405108399,
    "overlap": "1996-04..2025-11",
    "months": 356,
    "basis": "overlap gap",
@@ -183,10 +183,10 @@
    "model_until": "2004-11-19"
   },
   "HYGSIM": {
-   "drag": 0.01774072172413521,
+   "drag": 0.017740719249112358,
    "expense_ratio": 0.0023,
    "fund": "VWEHX",
-   "gap": 0.01774072172413521,
+   "gap": 0.017740719249112358,
    "overlap": "1980-02..2026-08",
    "months": 559,
    "basis": "overlap gap",
@@ -216,7 +216,7 @@
    "drag": 0.006,
    "expense_ratio": 0.006,
    "fund": "IWC",
-   "gap": 0.004020395505080154,
+   "gap": 0.004020395505080376,
    "overlap": "2005-09..2026-08",
    "months": 252,
    "basis": "expense ratio (the model did not beat the fund)",
@@ -263,10 +263,10 @@
    "model_until": "2002-07-31"
   },
   "SPYSIM": {
-   "drag": 0.001515657433862172,
+   "drag": 0.001515534456472123,
    "expense_ratio": 0.000945,
    "fund": "SPY",
-   "gap": 0.001515657433862172,
+   "gap": 0.001515534456472123,
    "overlap": "1993-03..2026-08",
    "months": 402,
    "basis": "overlap gap",
@@ -276,7 +276,7 @@
    "drag": 0.002,
    "expense_ratio": 0.002,
    "fund": "VIPSX",
-   "gap": 0.0011909199578687968,
+   "gap": 0.0011909199578690188,
    "overlap": "2000-07..2026-09",
    "months": 315,
    "basis": "expense ratio (the model did not beat the fund)",
@@ -293,40 +293,40 @@
    "model_until": "2002-07-31"
   },
   "VBKSIM": {
-   "drag": 0.007859152876651176,
+   "drag": 0.007859153862206147,
    "expense_ratio": 0.0019,
    "fund": "VISGX",
-   "gap": 0.007859152876651176,
+   "gap": 0.007859153862206147,
    "overlap": "1998-06..2026-08",
    "months": 339,
    "basis": "overlap gap",
    "model_until": "1998-05-22"
   },
   "VBRSIM": {
-   "drag": 0.01131718221513145,
+   "drag": 0.011317182215131671,
    "expense_ratio": 0.0019,
    "fund": "VISVX",
-   "gap": 0.01131718221513145,
+   "gap": 0.011317182215131671,
    "overlap": "1998-06..2026-08",
    "months": 339,
    "basis": "overlap gap",
    "model_until": "1998-05-22"
   },
   "VBSIM": {
-   "drag": 0.013214162615895031,
+   "drag": 0.013214162615894809,
    "expense_ratio": 0.0017,
    "fund": "NAESX",
-   "gap": 0.013214162615895031,
+   "gap": 0.013214162615894809,
    "overlap": "1989-11..2026-08",
    "months": 442,
    "basis": "overlap gap",
    "model_until": "1989-10-02"
   },
   "VCLTSIM": {
-   "drag": 0.01057955815237488,
+   "drag": 0.010579611277014012,
    "expense_ratio": 0.0021,
    "fund": "VWESX",
-   "gap": 0.01057955815237488,
+   "gap": 0.010579611277014012,
    "overlap": "1980-02..2026-11",
    "months": 562,
    "basis": "overlap gap",
@@ -343,40 +343,40 @@
    "model_until": "2005-03-11"
   },
   "VNQSIM": {
-   "drag": 0.004088354593065446,
+   "drag": 0.004088354593065668,
    "expense_ratio": 0.0027,
    "fund": "VGSIX",
-   "gap": 0.004088354593065446,
+   "gap": 0.004088354593065668,
    "overlap": "1996-06..2026-10",
    "months": 365,
    "basis": "overlap gap",
    "model_until": "1996-05-14"
   },
   "VOESIM": {
-   "drag": 0.002900480694111973,
+   "drag": 0.0029004806941121952,
    "expense_ratio": 0.0007,
    "fund": "VOE",
-   "gap": 0.002900480694111973,
+   "gap": 0.0029004806941121952,
    "overlap": "2006-09..2026-08",
    "months": 240,
    "basis": "overlap gap",
    "model_until": "2006-08-28"
   },
   "VOOSIM": {
-   "drag": 0.0024970009759772704,
+   "drag": 0.0024970688862773205,
    "expense_ratio": 0.0014,
    "fund": "VFINX",
-   "gap": 0.0024970009759772704,
+   "gap": 0.0024970688862773205,
    "overlap": "1980-02..2026-08",
    "months": 559,
    "basis": "overlap gap",
    "model_until": "1980-01-03"
   },
   "VOTSIM": {
-   "drag": 0.016693266655408268,
+   "drag": 0.01669326665540849,
    "expense_ratio": 0.0007,
    "fund": "VOT",
-   "gap": 0.016693266655408268,
+   "gap": 0.01669326665540849,
    "overlap": "2006-09..2026-08",
    "months": 240,
    "basis": "overlap gap",
@@ -393,10 +393,10 @@
    "model_until": "1990-06-19"
   },
   "VTISIM": {
-   "drag": 0.00250001826456403,
+   "drag": 0.0025000493826963233,
    "expense_ratio": 0.0014,
    "fund": "VTSMX",
-   "gap": 0.00250001826456403,
+   "gap": 0.0025000493826963233,
    "overlap": "1992-05..2026-08",
    "months": 412,
    "basis": "overlap gap",
@@ -413,10 +413,10 @@
    "model_until": "2008-06-27"
   },
   "VTVSIM": {
-   "drag": 0.009875807056855201,
+   "drag": 0.009875807056855646,
    "expense_ratio": 0.0017,
    "fund": "VIVAX",
-   "gap": 0.009875807056855201,
+   "gap": 0.009875807056855646,
    "overlap": "1992-12..2026-08",
    "months": 405,
    "basis": "overlap gap",
@@ -433,20 +433,20 @@
    "model_until": "1992-11-02"
   },
   "VWOSIM": {
-   "drag": 0.006988926373209914,
+   "drag": 0.006988926373209692,
    "expense_ratio": 0.0029,
    "fund": "VEIEX",
-   "gap": 0.006988926373209914,
+   "gap": 0.006988926373209692,
    "overlap": "1994-06..2026-09",
    "months": 388,
    "basis": "overlap gap",
    "model_until": "1994-05-05"
   },
   "VXUSSIM": {
-   "drag": 0.013582043782650377,
+   "drag": 0.013582043782649489,
    "expense_ratio": 0.0017,
    "fund": "VGTSX",
-   "gap": 0.013582043782650377,
+   "gap": 0.013582043782649489,
    "overlap": "1996-05..2026-09",
    "months": 365,
    "basis": "overlap gap",
