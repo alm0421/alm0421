@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -1051,8 +1051,7 @@
 "CVCO": "Cavco Industries, Inc.",
 "CVI": "CVR Energy, Inc.",
 "CVSA": "Covista Inc.",
-"CWEN": "Clearway Energy, Inc. (Class C)",
-"CWEN-A": "Clearway Energy, Inc. (Class A)",
+"CWEN": "Clearway Energy, Inc.",
 "CWK": "Cushman & Wakefield plc",
 "CWST": "Casella Waste Systems, Inc.",
 "CWT": "California Water Service Group",
@@ -1376,7 +1375,8 @@
 "RRR": "Red Rock Resorts, Inc.",
 "RSI": "Rush Street Interactive, Inc.",
 "RUN": "Sunrun",
-"RUSHA": "Rush Enterprises",
+"RUSHA": "Rush Enterprises (Class A)",
+"RUSHB": "Rush Enterprises (Class B)",
 "RXO": "RXO, Inc.",
 "SAFE": "Safehold, Inc.",
 "SABR": "Sabre",
@@ -1818,8 +1818,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-08",
-"sp400": "2026-12-08",
-"sp600": "2026-12-08"
+"sp500": "2026-12-09",
+"sp400": "2026-12-09",
+"sp600": "2026-12-09"
 }
 }

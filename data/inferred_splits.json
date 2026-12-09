@@ -964,8 +964,8 @@
     "expected_from_reference": -0.02014,
     "residual_sd": 0.020084,
     "reference": "VIXY",
-    "volume_ratio_after": 2.5443,
-    "why": "the close moved -76.0% on 2026-11-17 with no split in the source data; a 4-for-1 split leaves -4.0%, in line with VIXY (-2.0% expected, residual sd 2.0%); volume x2.54 after"
+    "volume_ratio_after": 2.5235,
+    "why": "the close moved -76.0% on 2026-11-17 with no split in the source data; a 4-for-1 split leaves -4.0%, in line with VIXY (-2.0% expected, residual sd 2.0%); volume x2.52 after"
    }
   },
   "ENLT": {
@@ -2200,6 +2200,20 @@
     "reference": null,
     "volume_ratio_after": null,
     "why": "close 0.75 is 28% from the day before and 33% from the day after, which agree within 4.2%; replaced by their geometric mean 1.02062"
+   }
+  },
+  "POLIX": {
+   "2026-12-02": {
+    "kind": "inferred_split",
+    "ratio": 1.5,
+    "applied": "recorded",
+    "day_return_in_file": -0.324903,
+    "day_return_repaired": 0.012646,
+    "expected_from_reference": -0.000302,
+    "residual_sd": 0.005839,
+    "reference": "SPY",
+    "volume_ratio_after": null,
+    "why": "the close moved -32.5% on 2026-12-02 with no split in the source data; a 3-for-2 split leaves +1.3%, in line with SPY (-0.0% expected, residual sd 0.6%)"
    }
   },
   "PPLI": {
