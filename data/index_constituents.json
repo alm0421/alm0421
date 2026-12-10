@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -988,7 +988,6 @@
 "BKE": "The Buckle, Inc.",
 "BKU": "BankUnited, Inc.",
 "BL": "BlackLine Systems, Inc.",
-"BLFS": "BioLife Solutions, Inc.",
 "BLKB": "Blackbaud",
 "BMI": "Badger Meter, Inc.",
 "BNL": "Broadstone Net Lease, Inc.",
@@ -1119,6 +1118,7 @@
 "FMC": "FMC Corporation",
 "FORM": "FormFactor, Inc.",
 "FOXF": "Fox Factory",
+"FRSH": "Freshworks",
 "FRPT": "Freshpet",
 "FSS": "Federal Signal Corporation",
 "FTDR": "Frontdoor, Inc.",
@@ -1818,8 +1818,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-09",
-"sp400": "2026-12-09",
-"sp600": "2026-12-09"
+"sp500": "2026-12-10",
+"sp400": "2026-12-10",
+"sp600": "2026-12-10"
 }
 }

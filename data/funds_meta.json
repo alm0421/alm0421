@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09T07:14:02+00:00",
+ "updated_utc": "2026-12-10T10:48:11+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -45656,6 +45656,12 @@
    },
    "description": "The fund is a non-diversified, actively managed exchange-traded fund (\"ETF\") that, under normal market conditions, seeks to invest at least 80% of its net assets (plus borrowings for investment purposes, if any) in U.S. Treasuries, cash, cash equivalents, box spreads, box spread ETFs and unfunded total return swaps that provide exposure to the Autocallable Index. It is non-diversified.",
    "fetched": "2026-12-01"
+  },
+  "CAGQ": {
+   "name": "Calamos ETF Trust - Calamos Nasdaq Autocallable Growth ETF",
+   "quote_type": "EQUITY",
+   "description": "Calamos ETF Trust - Calamos Nasdaq Autocallable Growth ETF is an exchange traded fund launched and managed by Calamos Advisors LLC. It invests in the fixed income market of the United states. The fund invests in U.S. Treasuries, cash, cash equivalents, box spreads, box spread ETFs with remaining maturities of one year or less. The fund uses derivatives as swaps to create its portfolio. Calamos ETF Trust - Calamos Nasdaq Autocallable Growth ETF is domiciled in the United States.",
+   "fetched": "2026-12-10"
   },
   "CAIBX": {
    "name": "American Funds Capital Inc Bldr A",
@@ -161635,6 +161641,11 @@
    "description": "The fund advisor seeks diverse exposure to macro trading opportunities such as significant price trends, both up and down, across asset classes, geographies and time horizons. The fund may take long and/or short positions in asset classes and Manteio Scalable Technologies LLC, the fund\u2019s investment advisor, dynamically adjusts its exposure to individual asset classes utilizing trend-following and macro trading approaches. The fund is non-diversified.",
    "fetched": "2026-12-03"
   },
+  "HYB": {
+   "name": "Lazard Active Etf Trust - Us High Yield Etf",
+   "quote_type": "ETF",
+   "fetched": "2026-12-10"
+  },
   "HYBB": {
    "name": "iShares BB Rated Corporate Bond ETF",
    "quote_type": "ETF",
@@ -161979,6 +161990,11 @@
    },
    "description": "The fund invests, under normal circumstances, at least 80% of its net assets in fixed-income securities rated Ba1 or lower by Moody\u2019s Investors Service (\u201cMoody\u2019s\u201d), or BB+ or lower by S&P Global Ratings (\u201cS&P\u201d) or Fitch Ratings (\u201cFitch\u201d), or the equivalent by any nationally recognized statistical rating organization (\u201cNRSRO\u201d) (commonly known as \u201cjunk bonds\u201d); unrated securities considered by the Adviser to be of comparable quality; and related derivatives.",
    "fetched": "2026-12-03"
+  },
+  "HYFY": {
+   "name": "Lazard Hybrid Financial Income ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-10"
   },
   "HYG": {
    "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
@@ -208918,6 +208934,16 @@
    "description": "The fund is actively managed using a model-based approach and seeks to achieve its investment objective by investing, under normal market conditions, at least 80% of its net assets, plus borrowings for investment purposes, in equity securities, including common stock, issued by U.S.-based large capitalization publicly listed companies that provide high \u201cshareholder yield.\u201d",
    "fetched": "2026-12-04"
   },
+  "LYR": {
+   "name": "Lyrical U.S. Value Equity ETF",
+   "quote_type": "ETF",
+   "fetched": "2026-12-10"
+  },
+  "LYRI": {
+   "name": "Lyrical International Value Equ",
+   "quote_type": "ETF",
+   "fetched": "2026-12-10"
+  },
   "LYTE": {
    "name": "Roundhill Photonics & Optics ETF",
    "quote_type": "ETF",
@@ -214202,6 +214228,55 @@
    },
    "description": "Under normal circumstances, at least 80% of the Innovative Growth Fund\u2019s total assets will be invested in the component securities of the index. The fund will generally use a \u201creplication\u201d strategy to achieve its investment objective, meaning it generally will invest in all of the component securities of the index. The fund is non-diversified.",
    "fetched": "2026-12-04"
+  },
+  "MFIX": {
+   "name": "Nomura Strategic Income ETF",
+   "quote_type": "ETF",
+   "category": "Multisector Bond",
+   "family": "Nomura",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "1992-06-01",
+   "net_assets": 158259248.0,
+   "yield": 0.0631,
+   "expense_ratio": 0.0041,
+   "turnover": 0.73,
+   "top_holdings": [
+    {
+     "symbol": "MVRXX",
+     "name": "Morgan Stanley Instl Lqudty Govt Instl",
+     "weight": 0.0118584
+    },
+    {
+     "symbol": "FGTXX",
+     "name": "Goldman Sachs FS Government Instl",
+     "weight": 0.0118584
+    },
+    {
+     "symbol": "FIGXX",
+     "name": "Fidelity Inv MM Government I",
+     "weight": 0.0118584
+    },
+    {
+     "symbol": "TFDXX",
+     "name": "BlackRock Liquidity FedFund Instl",
+     "weight": 0.0118584
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.0473,
+    "stock": 0.0039,
+    "bond": 0.9268,
+    "preferred": 0.0219,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "consumer_cyclical": 0.0112,
+    "industrials": 0.9886,
+    "energy": 0.0002
+   },
+   "description": "Under normal circumstances, the fund will invest at least 80% of the fund\u2019s net assets, plus the amount of any borrowings for investment purposes, in U.S. and foreign debt securities, including those in emerging markets (80% policy). It may invest up to 100% of its net assets in high yield, lower-quality debt securities. The fund may invest up to 100% of its net assets in foreign securities, including emerging markets securities.",
+   "fetched": "2026-12-10"
   },
   "MFLX": {
    "name": "First Trust Flexible Municipal High Income ETF",
@@ -241073,19 +241148,19 @@
    "family": "Tuttle Capital Management, LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-08",
-   "net_assets": 694593.0,
+   "net_assets": 581493.0,
    "expense_ratio": 0.0099,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.3821,
-    "stock": -0.6381,
-    "bond": 1.2372,
+    "cash": 0.019199999,
+    "stock": 0.0376,
+    "bond": 0.8649,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0188
+    "other": 0.0783
    },
    "description": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in equity securities and swaps referencing companies whose primary business operations are directly related to photonics. It is non-diversified.",
-   "fetched": "2026-11-10"
+   "fetched": "2026-12-10"
   },
   "OPTZ": {
    "name": "Optimize Strategy Index ETF",
@@ -266723,6 +266798,11 @@
    },
    "description": "The fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to pay weekly distributions by selling put options on the Underlying Leveraged ETF, which provides exposure to 2 times the daily performance of the Underlying Stock. It is non-diversified.",
    "fetched": "2026-12-05"
+  },
+  "QC": {
+   "name": "Roundhill Quantum Computing ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-10"
   },
   "QCAP": {
    "name": "FT Vest NASDAQ-100 Conservative Buffer ETF - April",
@@ -302248,6 +302328,93 @@
    "description": "The fund is an actively managed exchange traded fund that attempts to achieve 2 times the inverse (-200%) of the daily percentage change in the price of the underlying security by employing derivatives, namely swap agreements and/or listed options contracts. The fund is non-diversified.",
    "fetched": "2026-12-08"
   },
+  "SMDC": {
+   "name": "Nomura Small and Mid Cap ETF",
+   "quote_type": "ETF",
+   "category": "Small Blend",
+   "family": "Nomura",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2007-04-02",
+   "net_assets": 240857712.0,
+   "yield": 0.0023,
+   "expense_ratio": 0.0058999998,
+   "turnover": 0.22,
+   "top_holdings": [
+    {
+     "symbol": "IWM",
+     "name": "iShares Russell 2000 ETF",
+     "weight": 0.045439903
+    },
+    {
+     "symbol": "IJH",
+     "name": "iShares Core S&P Mid-Cap ETF",
+     "weight": 0.0453489
+    },
+    {
+     "symbol": "PR",
+     "name": "Permian Resources Corp Class A",
+     "weight": 0.0206161
+    },
+    {
+     "symbol": "HALO",
+     "name": "Halozyme Therapeutics Inc",
+     "weight": 0.020116
+    },
+    {
+     "symbol": "LGND",
+     "name": "Ligand Pharmaceuticals Inc",
+     "weight": 0.019367
+    },
+    {
+     "symbol": "EWBC",
+     "name": "East West Bancorp Inc",
+     "weight": 0.0183445
+    },
+    {
+     "symbol": "CASY",
+     "name": "Casey's General Stores Inc",
+     "weight": 0.0158283
+    },
+    {
+     "symbol": "SMTC",
+     "name": "Semtech Corp",
+     "weight": 0.015457
+    },
+    {
+     "symbol": "SSB",
+     "name": "SouthState Bank Corp",
+     "weight": 0.0153554
+    },
+    {
+     "symbol": "GWRE",
+     "name": "Guidewire Software Inc",
+     "weight": 0.014234999
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.0117,
+    "stock": 0.9883,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "realestate": 0.0555,
+    "consumer_cyclical": 0.0951,
+    "basic_materials": 0.0463,
+    "consumer_defensive": 0.0176,
+    "technology": 0.1537,
+    "communication_services": 0.020499999,
+    "financial_services": 0.16770001,
+    "utilities": 0.0257,
+    "industrials": 0.2185,
+    "energy": 0.0563,
+    "healthcare": 0.14310001
+   },
+   "description": "The fund ?seeks to achieve its objective by investing primarily in various types of equity securities of small- and mid-capitalization companies that the Manager believes have the greatest potential for capital appreciation. Under normal circumstances, at least 80% of the fund\u2019s net assets, plus the amount of any borrowings for investment purposes, will be invested, at the time of purchase, in common stocks of small- and mid-capitalization companies (80% policy).",
+   "fetched": "2026-12-10"
+  },
   "SMDD": {
    "name": "ProShares UltraPro Short MidCap400",
    "quote_type": "ETF",
@@ -313526,6 +313693,11 @@
    },
    "description": "The fund is an actively managed exchange traded fund, the management attempts to achieve 2 times the inverse (-200%) of the daily percentage change in the share price of the Underlying Security by employing derivatives, namely swap agreements and/or listed options contracts. The fund is non-diversified.",
    "fetched": "2026-11-06"
+  },
+  "STSY": {
+   "name": "Ishares Systematic Treasury Active ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-10"
   },
   "STXD": {
    "name": "Strive 1000 Dividend Growth ETF",
@@ -354889,39 +355061,38 @@
    "family": "Tidal Investments LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-08",
-   "net_assets": 1594730.0,
+   "net_assets": 1409616.0,
    "expense_ratio": 0.0075,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "VGT",
      "name": "Vanguard Information Technology ETF",
-     "weight": 1.0058794
+     "weight": 1.0008838
     },
     {
      "symbol": "FGXXX",
      "name": "First American Government Obligs X",
-     "weight": 0.0044315
+     "weight": 0.0044984003
     }
    ],
    "asset_classes": {
-    "cash": 0.0127,
-    "stock": 0.9871,
+    "cash": 0.0138,
+    "stock": 0.9859,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0002
+    "other": 0.00029999999
    },
    "sectors": {
-    "consumer_cyclical": 0.00059999997,
     "basic_materials": 0.0001,
-    "technology": 0.99300003,
-    "financial_services": 0.0033000002,
-    "industrials": 0.0029,
-    "healthcare": 0.0001
+    "technology": 0.9943,
+    "communication_services": 0.0001,
+    "financial_services": 0.002,
+    "industrials": 0.0034999999
    },
    "description": "Under normal circumstances, the fund will invest at least 80% of the value of its assets, plus borrowings for investment purposes, in (1) equity securities of information technology companies and ETFs that track U.S. information technology company indices and (2) options on such securities. It is non-diversified.",
-   "fetched": "2026-11-10"
+   "fetched": "2026-12-10"
   },
   "VGUS": {
    "name": "Vanguard Ultra-Short Treasury ETF",
@@ -373594,6 +373765,11 @@
    "description": "The fund\u2019s investment strategy is to buy above-average to highest-quality businesses, at prices that the advisor believes are less than what the companies are worth. The fund is a \"multi-cap\" fund and may invest in securities of any market capitalization. Under normal circumstances, the fund will invest at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in equity securities of companies with market capitalizations that would be included in the Bloomberg 3000 Index.",
    "fetched": "2026-11-27"
   },
+  "WQLC": {
+   "name": "Wermers Quantitative U.S. Large Cap ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-10"
+  },
   "WQTM": {
    "name": "WisdomTree Quantum Computing Fund",
    "quote_type": "ETF",
@@ -374092,19 +374268,19 @@
    "family": "WisdomTree",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-06",
-   "net_assets": 2456438.0,
+   "net_assets": 3518709.0,
    "expense_ratio": 0.0088,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.5671,
-    "stock": -0.0094,
-    "bond": 0.461,
+    "cash": 0.5989,
+    "stock": -0.0172,
+    "bond": 0.435,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": -0.0186
+    "other": -0.0167
    },
    "description": "The fund seeks to achieve its investment objective by investing its assets in accordance with both (i) a long/short U.S. small-capitalization equity strategy and (ii) a long-only U.S. small-capitalization equity strategy. Under normal circumstances, it invests at least 80% of its net assets, plus any borrowings for investment purposes, in U.S. small-capitalization equity securities and derivative instruments that provide exposure to U.S. small-capitalization equity securities. The fund is non-diversified.",
-   "fetched": "2026-11-10"
+   "fetched": "2026-12-10"
   },
   "WSMD": {
    "name": "Wasatch Small/Mid Cap ETF",
@@ -374364,19 +374540,19 @@
    "family": "WisdomTree",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-06",
-   "net_assets": 3547109.0,
+   "net_assets": 4555639.0,
    "expense_ratio": 0.0088,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.5392,
+    "cash": 0.5719,
     "stock": 0.0,
-    "bond": 0.5135,
+    "bond": 0.45520002,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": -0.052800003
+    "other": -0.0272
    },
    "description": "The fund may invest in U.S. Treasury securities and cash and cash equivalents to serve as collateral or margin for the fund\u2019s investments in swap contracts and other derivatives.",
-   "fetched": "2026-11-10"
+   "fetched": "2026-12-10"
   },
   "WTBN": {
    "name": "Wisdomtree Bianco Fixed Income Total Return Fund",
@@ -377327,6 +377503,27 @@
    },
    "description": "The Advisor intends to provide exposure to the S&P 500\u00ae Index by investing in ETFs that seek to track the performance of the S&P 500\u00ae Index (\u201cS&P 500 ETFs\u201d). Under normal market conditions, the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in investments that provide exposure to the S&P 500\u00ae Index (including S&P 500 ETFs). The fund is non-diversified.",
    "fetched": "2026-12-09"
+  },
+  "XDLR": {
+   "name": "Lazard Non-Dollar Active Income ETF",
+   "quote_type": "ETF",
+   "category": "Global Bond",
+   "family": "Lazard",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-06",
+   "net_assets": 9718615.0,
+   "expense_ratio": 0.005,
+   "turnover": 0.0,
+   "asset_classes": {
+    "cash": 0.13949999,
+    "stock": 0.0,
+    "bond": 0.86050004,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "description": "Under normal circumstances, it invests at least 80% of its assets in fixed income securities denominated in currencies other than the U.S. dollar. It invests primarily in fixed income securities issued or guaranteed by governments, government agencies or supranational bodies or companies or other private-sector entities, including fixed and/or floating rate investment grade and non-investment grade bonds, commercial paper, short- and medium-term obligations and other fixed-income obligations, and may invest in money market instruments such as certificates of deposit.",
+   "fetched": "2026-12-10"
   },
   "XDQQ": {
    "name": "Innovator Growth-100 Accelerated ETF \u2013 Quarterly",
@@ -385168,83 +385365,83 @@
    "family": "Tidal Investments LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-08",
-   "net_assets": 908207.0,
+   "net_assets": 862433.0,
    "expense_ratio": 0.003,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "AAPL",
      "name": "Apple Inc",
-     "weight": 0.0865177
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "weight": 0.0833698
+     "weight": 0.0935862
     },
     {
      "symbol": "MSFT",
      "name": "Microsoft Corp",
-     "weight": 0.0678094
+     "weight": 0.0666601
     },
     {
-     "symbol": "MU",
-     "name": "Micron Technology Inc",
-     "weight": 0.046760302
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "weight": 0.0654473
     },
     {
      "symbol": "AMZN",
      "name": "Amazon.com Inc",
-     "weight": 0.044460103
+     "weight": 0.0504015
+    },
+    {
+     "symbol": "MU",
+     "name": "Micron Technology Inc",
+     "weight": 0.0384284
     },
     {
      "symbol": "AMD",
      "name": "Advanced Micro Devices Inc",
-     "weight": 0.040019497
+     "weight": 0.0357128
     },
     {
      "symbol": "META",
      "name": "Meta Platforms Inc Class A",
-     "weight": 0.0325036
+     "weight": 0.0352571
     },
     {
      "symbol": "GOOGL",
      "name": "Alphabet Inc Class A",
-     "weight": 0.0283471
+     "weight": 0.0314864
     },
     {
      "symbol": "WMT",
      "name": "Walmart Inc",
-     "weight": 0.0280145
+     "weight": 0.0310586
     },
     {
-     "symbol": "AVGO",
-     "name": "Broadcom Inc",
-     "weight": 0.027286699
+     "symbol": "GOOG",
+     "name": "Alphabet Inc Class C",
+     "weight": 0.029772699
     }
    ],
    "asset_classes": {
-    "cash": 0.001,
-    "stock": 0.999,
+    "cash": 0.0011999999,
+    "stock": 0.9979,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0
+    "other": 0.00090000004
    },
    "sectors": {
-    "consumer_cyclical": 0.080699995,
-    "basic_materials": 0.0113,
-    "consumer_defensive": 0.070300005,
-    "technology": 0.6171,
-    "communication_services": 0.1191,
-    "financial_services": 0.0023999999,
-    "utilities": 0.0128,
-    "industrials": 0.0312,
-    "energy": 0.0055,
-    "healthcare": 0.0495
+    "consumer_cyclical": 0.089700006,
+    "basic_materials": 0.0123000005,
+    "consumer_defensive": 0.077,
+    "technology": 0.5803,
+    "communication_services": 0.1333,
+    "financial_services": 0.0026,
+    "utilities": 0.012999999,
+    "industrials": 0.033299997,
+    "energy": 0.005,
+    "healthcare": 0.053400002
    },
    "description": "The fund will invest at least 80% of the value of its net assets, plus the amount of any borrowings for investment purposes, in a portfolio consisting of exposure to the equity securities of growth companies (i.e., companies included in the Nasdaq-100 Index), other than the equity securities of the Excluded Enterprises. The Nasdaq-100 Index includes approximately 100 of the largest domestic and international non-financial companies listed on the Nasdaq Stock Market based on market capitalization. It is non-diversified.",
-   "fetched": "2026-11-10"
+   "fetched": "2026-12-10"
   },
   "XXRP": {
    "name": "Teucrium 2x Long Daily XRP ETF",
@@ -385275,84 +385472,84 @@
    "family": "Tidal Investments LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-08",
-   "net_assets": 2431031.0,
+   "net_assets": 2355266.0,
    "expense_ratio": 0.003,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "AAPL",
      "name": "Apple Inc",
-     "weight": 0.0775444
+     "weight": 0.082215
     },
     {
      "symbol": "NVDA",
      "name": "NVIDIA Corp",
-     "weight": 0.0773597
+     "weight": 0.0595233
     },
     {
      "symbol": "MSFT",
      "name": "Microsoft Corp",
-     "weight": 0.0603271
+     "weight": 0.0581264
     },
     {
      "symbol": "AMZN",
      "name": "Amazon.com Inc",
-     "weight": 0.0363833
+     "weight": 0.0404269
     },
     {
      "symbol": "GOOGL",
      "name": "Alphabet Inc Class A",
-     "weight": 0.0255546
+     "weight": 0.0278211
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom Inc",
-     "weight": 0.024143701
+     "weight": 0.0247845
     },
     {
      "symbol": "META",
      "name": "Meta Platforms Inc Class A",
-     "weight": 0.0215028
+     "weight": 0.0228616
     },
     {
      "symbol": "GOOG",
      "name": "Alphabet Inc Class C",
-     "weight": 0.0206003
+     "weight": 0.022299
     },
     {
      "symbol": "LLY",
      "name": "Eli Lilly and Co",
-     "weight": 0.0169101
+     "weight": 0.0171679
     },
     {
      "symbol": "BRK-B",
      "name": "Berkshire Hathaway Inc Class B",
-     "weight": 0.0156205
+     "weight": 0.0170631
     }
    ],
    "asset_classes": {
-    "cash": 0.0016,
-    "stock": 0.9982,
+    "cash": 0.0011999999,
+    "stock": 0.998,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0002
+    "other": 0.00090000004
    },
    "sectors": {
-    "realestate": 0.0183,
-    "consumer_cyclical": 0.0759,
-    "basic_materials": 0.0163,
-    "consumer_defensive": 0.0495,
-    "technology": 0.38900003,
-    "communication_services": 0.086,
-    "financial_services": 0.123,
-    "utilities": 0.021300001,
-    "industrials": 0.0783,
-    "energy": 0.0398,
-    "healthcare": 0.1026
+    "realestate": 0.0191,
+    "consumer_cyclical": 0.082600005,
+    "basic_materials": 0.0166,
+    "consumer_defensive": 0.051999997,
+    "technology": 0.3648,
+    "communication_services": 0.094,
+    "financial_services": 0.1275,
+    "utilities": 0.0219,
+    "industrials": 0.080299996,
+    "energy": 0.0363,
+    "healthcare": 0.104899995
    },
    "description": "The fund will invest at least 80% of the value of its net assets, plus the amount of any borrowings for investment purposes, in a portfolio consisting of exposure to the equity securities of the companies included in the S&P 500 Index, other than the equity securities of the Excluded Enterprises (defined below). The S&P 500 Index includes approximately 500 of the largest U.S. companies listed on U.S. stock exchanges based on market capitalization. It is non-diversified.",
-   "fetched": "2026-11-10"
+   "fetched": "2026-12-10"
   },
   "XXV": {
    "name": "Simplify Ancorato Target 25 Distribution ETF",
