@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-10T10:48:11+00:00",
+ "updated_utc": "2026-12-11T12:05:54+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -3304,6 +3304,12 @@
    },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets, plus borrowings for investment purposes, in instruments that provide exposure to commodities. It seeks to provide exposure to commodities markets through actively managed investments in commodities instruments, including futures contracts whose values are linked to commodities or commodity indices, options on commodity futures contracts, over-the-counter swaps whose underlying components are comprised of commodity derivatives or reference commodity derivatives, or other commodity-linked derivative instruments. The fun",
    "fetched": "2026-11-28"
+  },
+  "ACOR": {
+   "name": "Allspring Large Cap Core Fund",
+   "quote_type": "EQUITY",
+   "description": "Acorda Therapeutics, Inc., a biopharmaceutical company, develops and commercializes therapies for neurological disorders in the United States. The company markets Ampyra (dalfampridine), an oral drug to improve walking in adults with multiple sclerosis; and Inbrija, an inhaled levodopa for intermittent treatment of OFF periods in people with Parkinson's disease treated with a carbidopa/levodopa regimen. It also markets Ampyra as Fampyra in Europe, Asia, and the Americas. In addition, it has collaboration and license agreement with Biogen Inc. for the development and commercialization of Ampyra",
+   "fetched": "2026-12-11"
   },
   "ACQQ": {
    "name": "ProShares Nasdaq-100 Autocallable Income ETF",
@@ -14910,6 +14916,11 @@
    },
    "description": "The fund is an actively-managed exchange-traded fund (\u201cETF\u201d) that blends active and passive investment strategies to optimize costs, tracking and potential return over the fund\u2019s benchmark index, the S&P Classic ADR Composite Index. Under normal market conditions, the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in equity securities of non-U.S. companies with varying market capitalizations.",
    "fetched": "2026-11-28"
+  },
+  "APLG": {
+   "name": "Allspring Premier Large Company Growth Fund",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
   },
   "APLU": {
    "name": "Allspring Core Plus ETF",
@@ -31625,6 +31636,80 @@
    "description": "Under normal market conditions, the fund will invest substantially all of its assets in FLexible EXchange options (\u201cFLEX Options\u201d) that reference the price performance of the SPDR\u00ae Gold Trust (the \u201cUnderlying ETF\"), U.S. Treasury securities, cash and cash equivalents. The fund is non-diversified.",
    "fetched": "2026-11-28"
   },
+  "BGRD": {
+   "name": "BNY Mellon Power Ecosystem ETF",
+   "quote_type": "ETF",
+   "category": "Infrastructure",
+   "family": "BNY Mellon",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-09",
+   "net_assets": 10096750.0,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "EOAN.DE",
+     "name": "E.ON SE",
+     "weight": 0.063904
+    },
+    {
+     "symbol": "SO",
+     "name": "Southern Co",
+     "weight": 0.0609106
+    },
+    {
+     "symbol": "TXN",
+     "name": "Texas Instruments Inc",
+     "weight": 0.0547494
+    },
+    {
+     "symbol": "NTGY.MC",
+     "name": "Naturgy Energy Group SA",
+     "weight": 0.0504988
+    },
+    {
+     "symbol": "TEL",
+     "name": "TE Connectivity PLC Registered Shares",
+     "weight": 0.0498897
+    },
+    {
+     "symbol": "SSE.L",
+     "name": "SSE PLC",
+     "weight": 0.0409759
+    },
+    {
+     "symbol": "DG.PA",
+     "name": "Vinci SA",
+     "weight": 0.0366271
+    },
+    {
+     "symbol": "D",
+     "name": "Dominion Energy Inc",
+     "weight": 0.035369102
+    },
+    {
+     "symbol": "HUBB",
+     "name": "Hubbell Inc",
+     "weight": 0.0327486
+    }
+   ],
+   "asset_classes": {
+    "cash": -0.0312,
+    "stock": 0.9908,
+    "bond": 0.0,
+    "preferred": 0.0404,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "basic_materials": 0.041100003,
+    "technology": 0.19319999,
+    "utilities": 0.3527,
+    "industrials": 0.3969,
+    "energy": 0.016
+   },
+   "description": "The fund normally invests at least 80% of its net assets, plus any borrowings for investment purposes, in securities of power ecosystem companies. It is non-diversified.",
+   "fetched": "2026-12-11"
+  },
   "BGRFX": {
    "name": "Baron Generational Growth Retail",
    "quote_type": "MUTUALFUND",
@@ -44819,6 +44904,12 @@
    "description": "The fund is an actively managed exchange-traded fund (\u201cETF\u201d) that invests, under normal circumstances, at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in investments that provide exposure to large capitalization companies that have value characteristics. The fund is non-diversified.",
    "fetched": "2026-12-01"
   },
+  "BWEM": {
+   "name": "EA Series Trust - Brickworks Extended Market ETF",
+   "quote_type": "EQUITY",
+   "description": "EA Series Trust - Brickworks Extended Market ETF is an exchange traded fund launched and managed by Empowered Funds, LLC. It is co-managed by CapFinancial Partners, LLC. It invests in public equity markets of the United States. The fund invests directly and through other funds in stocks of companies operating across diversified sectors. It invests in growth and value stocks of companies across diversified market capitalization. It employs fundamental and quantitative analysis to create its portfolio. EA Series Trust - Brickworks Extended Market ETF is domiciled in the United States.",
+   "fetched": "2026-12-11"
+  },
   "BWET": {
    "name": "Breakwave Tanker Shipping ETF",
    "quote_type": "ETF",
@@ -47089,6 +47180,11 @@
    },
    "description": "Under normal circumstances, the fund will invest at least 80% of its net assets in investments that provide exposure to SPDR \u00aeS&P 500 \u00aeETF Trust (the \"Underlying ETF\"). It is non-diversified.",
    "fetched": "2026-12-01"
+  },
+  "CAV": {
+   "quote_type": "EQUITY",
+   "description": "VanEck ETF Trust - VanEck California 0-5 Year Muni Ladder ETF is an exchange traded fund launched and managed by Delaware Management Company. It invests in fixed income markets of the United States. It invests in fixed income securities of California. The fund invests in municipal securities that have dollar-weighted average effective maturity of 0-5 years. It seeks to track the performance of the FTSE California AMT-Free Municipal Bond 0-5 Years Ladder Index, by using representative sampling technique. VanEck ETF Trust - VanEck California 0-5 Year Muni Ladder ETF is domiciled in the United St",
+   "fetched": "2026-12-11"
   },
   "CAYN": {
    "name": "Calamos Least-Of Autocallable Income ETF",
@@ -81976,6 +82072,21 @@
    "description": "The fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its objective through a hybrid fixed income and equity strategy. The fund typically invests approximately 75% to 95% of its assets to obtain exposure to investment-grade fixed income securities (the \u201cFixed Income Strategy\u201d) and invests the remainder of its assets to obtain exposure to U.S. stocks, while seeking to limit downside risk (the \u201cEquity Strategy\u201d).",
    "fetched": "2026-12-01"
   },
+  "DRTG": {
+   "name": "WisdomTree Structured Gold Fund",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
+  },
+  "DRTU": {
+   "name": "WisdomTree Unconstrained Defined Outcome Fund",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
+  },
+  "DRTW": {
+   "name": "WisdomTree U.S. Core Defined Outcome Fund",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
+  },
   "DRUP": {
    "name": "GraniteShares ETF Trust - GraniteShares Nasdaq Select Disruptors ETF",
    "quote_type": "ETF",
@@ -93495,6 +93606,11 @@
    },
    "description": "The underlying index represents an emerging markets subset of the MSCI ACWI Select Climate 500 Index (the \u201cparent index\u201d), which is designed to track the performance of approximately 500 stocks of companies. The fund will invest at least 80% of its total assets (but typically far more) in component securities (including depositary receipts in respect of such securities) of the underlying index. The fund is non-diversified.",
    "fetched": "2026-12-01"
+  },
+  "EMDI": {
+   "name": "Principal Finisterre Emerging Markets Diversified Income ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
   },
   "EMDM": {
    "name": "First Trust Bloomberg Emerging Market Democracies ETF",
@@ -144953,6 +145069,12 @@
    "description": "Under normal circumstances, the fund will invest at least 80% of the value of its assets, plus borrowings for investment purposes, in (i) the equity securities of Gold Industry Companies, (ii) options contracts on Gold Industry Companies, (iii) underlying funds, and (iv) options contracts and futures contracts on underlying funds. The fund is non-diversified.",
    "fetched": "2026-12-03"
   },
+  "GLDU": {
+   "name": "Volatility Shares Trust - 3x GLD ETF",
+   "quote_type": "EQUITY",
+   "description": "Volatility Shares Trust - 3x GLD ETF is an exchange traded fund launched and managed by Volatility Shares LLC. It invests in public equity and fixed income markets. For its equity portion, the fund invests directly and through derivatives in stocks of companies operating across gold bullion sectors. It uses derivatives such as futures, options and swaps to create its portfolio. The fund invests in growth and value stocks of companies across diversified market capitalization. For its fixed income portion, it primarily invests in cash, cash-like instruments or high-quality securities. Volatility",
+   "fetched": "2026-12-11"
+  },
   "GLDW": {
    "name": "Roundhill Gold WeeklyPay ETF",
    "quote_type": "ETF",
@@ -160848,6 +160970,11 @@
    },
    "description": "The fund seeks to achieve its objective by investing primarily in U.S. and non-U.S. companies, which may include companies located or operating in established or emerging markets. Under normal circumstances, it will invest at least 40% of its net assets (plus the amount of any borrowings for investment purposes) in the equity securities of companies located outside of the U.S. The fund will invest primarily in companies located in developed countries but may invest up to 20% of its assets in emerging markets.",
    "fetched": "2026-12-03"
+  },
+  "HWHY": {
+   "name": "Hotchkis & Wiley High Yield Fund",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
   },
   "HWIV": {
    "name": "Hotchkis and Wiley International Value Fund ETF Class",
@@ -208167,6 +208294,11 @@
    "description": "The fund will invest at least 80% of its assets in, or derive at least 80% of its income from, securities that are exempt from regular federal income tax and that do not subject the investors to federal alternative minimum tax. It invests primarily in debt securities rated A- or better or A3 or better, or unrated but determined by the fund's investment adviser to be of equivalent quality. The dollar-weighted average effective maturity of the fund\u2019s portfolio is between one and 10 years.",
    "fetched": "2026-11-27"
   },
+  "LTEQ": {
+   "name": "Equity Partners ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
+  },
   "LTL": {
    "name": "ProShares Ultra Communication Services",
    "quote_type": "ETF",
@@ -239521,6 +239653,11 @@
    },
    "fetched": "2026-11-26"
   },
+  "OILY": {
+   "quote_type": "EQUITY",
+   "description": "Sino American Oil Company, a development stage company, engages in the exploration, development, and production of oil and gas in the United States and Canada. The company was formerly known as Raphael Industries Ltd. and changed its name to Sino American Oil Company in November 2010. Sino American Oil Company was incorporated in 2005 and is headquartered in Cheyenne, Wyoming.",
+   "fetched": "2026-12-11"
+  },
   "OKLC": {
    "name": "Corgi OKLO 2x Daily ETF",
    "quote_type": "ETF",
@@ -250619,6 +250756,88 @@
    "description": "The fund invests mainly in common stocks of large U.S. companies, with a focus on growth stocks. Under normal circumstances, it invests at least 80% of the fund\u2019s net assets in companies of a size similar to those in the Russell 1000 Growth Index. The fund\u2019s investment manager, Putnam Investment Management, LLC (Putnam Management) may consider, among other factors, a company\u2019s valuation, financial strength, growth potential, competitive position in its industry, projected future earnings, cash flows and dividends when deciding whether to buy or sell investments. It is non-diversified.",
    "fetched": "2026-12-05"
   },
+  "PGRW": {
+   "name": "Principal Growth ETF",
+   "quote_type": "ETF",
+   "category": "Large Growth",
+   "family": "Principal Funds",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-09",
+   "net_assets": 9905594.0,
+   "expense_ratio": 0.0037,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "weight": 0.1108767
+    },
+    {
+     "symbol": "GOOGL",
+     "name": "Alphabet Inc Class A",
+     "weight": 0.0898985
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "weight": 0.0884718
+    },
+    {
+     "symbol": "MSFT",
+     "name": "Microsoft Corp",
+     "weight": 0.0689143
+    },
+    {
+     "symbol": "LLY",
+     "name": "Eli Lilly and Co",
+     "weight": 0.051536698
+    },
+    {
+     "symbol": "TSLA",
+     "name": "Tesla Inc",
+     "weight": 0.042771
+    },
+    {
+     "symbol": "AVGO",
+     "name": "Broadcom Inc",
+     "weight": 0.041104898
+    },
+    {
+     "symbol": "META",
+     "name": "Meta Platforms Inc Class A",
+     "weight": 0.0375065
+    },
+    {
+     "symbol": "GVMXX",
+     "name": "State Street Instl US Govt MMkt Premier",
+     "weight": 0.0302833
+    },
+    {
+     "symbol": "V",
+     "name": "Visa Inc Class A",
+     "weight": 0.0282657
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.030299999,
+    "stock": 0.96970004,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "consumer_cyclical": 0.0884,
+    "consumer_defensive": 0.0135,
+    "technology": 0.5033,
+    "communication_services": 0.1445,
+    "financial_services": 0.085200004,
+    "industrials": 0.081099994,
+    "healthcare": 0.0841
+   },
+   "description": "Under normal circumstances, the fund invests at least 80% of its net assets, plus any borrowings for investment purposes in growth equity securities of U.S. companies. For this fund, growth equity securities are securities that are included within at least one of the following growth indices: MSCI ACWI IMI Growth Index, S&P 1500 Growth Index, or Russell 3000 Growth Index. It invests in equity securities of companies with large market capitalizations. The fund is non-diversified.",
+   "fetched": "2026-12-11"
+  },
   "PGX": {
    "name": "Invesco Preferred ETF",
    "quote_type": "ETF",
@@ -257091,6 +257310,11 @@
    },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets, plus any borrowings for investment purposes, in preferred securities. Examples of preferred securities include preferred stock, certain depositary receipts, and various types of junior subordinated debt. In particular, the fund focuses on preferred securities known as \u201c$1,000 par preferred securities,\u201d which are issued in large, institutional lot sizes, typically by U.S. and non-U.S. financial services companies and other corporations.",
    "fetched": "2026-12-05"
+  },
+  "PREI": {
+   "quote_type": "EQUITY",
+   "description": "PGIM ETF Trust - PGIM U.S. Real Estate ETF is an exchange traded fund launched and managed by PGIM Investments LLC. The fund is co-managed by PGIM Real Estate. It invests in public equity markets of the United States. The fund invests directly and through derivatives in stocks of companies operating across real estate, equity real estate investment trusts (reits) sectors. It invests in growth and value stocks of companies across diversified market capitalization. It employs fundamental and quantitative to create its portfolio. PGIM ETF Trust - PGIM U.S. Real Estate ETF is domiciled in the Unit",
+   "fetched": "2026-12-11"
   },
   "PREIX": {
    "name": "T. Rowe Price Equity Index 500",
@@ -345831,6 +346055,11 @@
    "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of the small-cap segment of the U.S. markets. Under normal circumstances, the fund will obtain leveraged exposure to at least 80% of its total assets in components of the index or in instruments with similar economic characteristics. It is non-diversified.",
    "fetched": "2026-11-26"
   },
+  "UWTU": {
+   "name": "Citigroup Global Markets Holdings Inc -REX 3X LONG CRUDE OIL NO K-1 ETN",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-11"
+  },
   "UX": {
    "name": "Roundhill Uranium ETF",
    "quote_type": "ETF",
@@ -367244,6 +367473,12 @@
    },
    "description": "The fund is an actively-managed exchange-traded fund (\u201cETF\u201d) that seeks a high levels of current income consistent with preservation of capital. Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in a diversified portfolio of income producing bonds and/or derivative instruments having economic characteristics similar to income producing bonds.",
    "fetched": "2026-12-09"
+  },
+  "VUSM": {
+   "name": "Vanguard Quantitative Funds - Vanguard U.S. Small-Mid Cap Active ETF",
+   "quote_type": "EQUITY",
+   "description": "Vanguard Quantitative Funds - Vanguard U.S. Small-Mid Cap Active ETF is an exchange traded fund launched and managed by The Vanguard Group, Inc. It invests in public equity markets of the United States. The fund invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of companies across diversified market capitalization. The fund employs quantitative analysis to create its portfolio. Vanguard Quantitative Funds - Vanguard U.S. Small-Mid Cap Active ETF is domiciled in the United States.",
+   "fetched": "2026-12-11"
   },
   "VUSTX": {
    "name": "Vanguard Long-Term Treasury Inv",
@@ -389438,11 +389673,16 @@
  "failed": {
   "AECO": "2026-12-03",
   "ALLZ": "2026-11-24",
+  "BITH": "2026-12-11",
+  "ETHK": "2026-12-11",
   "GICP": "2026-12-09",
   "HFA": "2026-12-08",
+  "NATX": "2026-12-11",
+  "NYV": "2026-12-11",
   "OAKB": "2026-12-03",
   "QUAT": "2026-12-03",
   "SCSV": "2026-12-08",
+  "SLVK": "2026-12-11",
   "TIPG": "2026-12-08",
   "VEN": "2026-11-19",
   "ZECX": "2026-11-24"

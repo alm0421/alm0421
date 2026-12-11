@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10",
+"updated": "2026-12-11",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -779,7 +779,7 @@
 "OZK": "Bank OZK",
 "PAG": "Penske Automotive Group",
 "PATH": "UiPath",
-"PAYC": "Paycom Software, Inc.",
+"PAYC": "Paycom",
 "PB": "Prosperity Bancshares",
 "PBF": "PBF Energy",
 "PCTY": "Paylocity",
@@ -807,7 +807,7 @@
 "RGEN": "Repligen",
 "RGLD": "Royal Gold",
 "RH": "RH",
-"RIG": "Transocean Ltd.",
+"RIG": "Transocean",
 "RLI": "RLI Corp.",
 "RMBS": "Rambus",
 "RNR": "RenaissanceRe",
@@ -1818,8 +1818,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-10",
-"sp400": "2026-12-10",
-"sp600": "2026-12-10"
+"sp500": "2026-12-11",
+"sp400": "2026-12-11",
+"sp600": "2026-12-11"
 }
 }
