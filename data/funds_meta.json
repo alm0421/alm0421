@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-11T12:05:54+00:00",
+ "updated_utc": "2026-12-12T12:24:05+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -3176,7 +3176,7 @@
   "ACMG": {
    "name": "American Century ETF Trust - American Century Mid Cap Growth Insights ETF",
    "quote_type": "ETF",
-   "fetched": "2026-11-12"
+   "fetched": "2026-12-12"
   },
   "ACMM": {
    "name": "Corgi ACMR 2x Daily ETF",
@@ -76629,6 +76629,12 @@
    },
    "description": "As a non-fundamental policy, under normal circumstances, the Portfolio will invest at least 80% of its net assets in inflation-protected securities. Inflation-protected securities (also known as inflation-indexed securities) are securities whose principal and/or interest payments are adjusted for inflation, unlike conventional debt securities that make fixed principal and interest payments.",
    "fetched": "2026-11-27"
+  },
+  "DIRT": {
+   "name": "Northern Trust Rare Earth & Critical Metals ETF",
+   "quote_type": "EQUITY",
+   "description": "Northern Funds - Northern Rare Earth & Critical Metals ETF is an exchanged traded fund launched and managed by Northern Trust Investments, Inc. The fund invests in the public equity markets of the United States. The fund seeks to invest in stocks of companies operating metals and mining sectors. The fund invests in growth and value stocks of companies across diversified market capitalization. The fund tracks the performance of the VettaFi Rare Earth & Critical Metals by using representative sampling. Northern Funds - Northern Rare Earth & Critical Metals ETF is domiciled in the United States.",
+   "fetched": "2026-12-12"
   },
   "DISK": {
    "name": "Tema Memory ETF",
@@ -164752,8 +164758,24 @@
   },
   "IBLY": {
    "name": "FT Vest Equity Target Income Plus 0-3 Month Treasury ETF",
-   "quote_type": "EQUITY",
-   "fetched": "2026-11-12"
+   "quote_type": "ETF",
+   "category": "Miscellaneous Fixed Income",
+   "family": "First Trust Advisors L.P.",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-10",
+   "net_assets": 3015690.0,
+   "expense_ratio": 0.0064999997,
+   "turnover": 0.0,
+   "asset_classes": {
+    "cash": 0.0235,
+    "stock": 0.97650003,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "description": "Under normal market conditions, the fund will pursue its investment objective by investing in a portfolio of (i) U.S. exchange-traded call options on the iShares 0-3 Month Treasury Bond ETF (the \u201cUnderlying ETF\u201d); (ii) an option-put spread using exchange-traded options on the S&P 500\u00ae Index or an ETF that seeks to track the performance of the S&P 500 Index (an \u201cS&P 500\u00ae ETF\u201d); and (iii) U.S. Treasury securities, cash and cash-equivalents or an options box-spread. It is non-diversified.",
+   "fetched": "2026-12-12"
   },
   "IBMO": {
    "name": "iShares iBonds Dec 2026 Term Muni Bond ETF",
@@ -175884,6 +175906,26 @@
    },
    "description": "The index is designed to reflect the performance of a selection of companies that, in aggregate, provide exposure to a high-quality income-oriented universe of long-only international securities issued by non-U.S.-based companies. The fund will invest at least 80% of its total assets in the securities of the index and in ADRs and GDRs based on the securities in the index.",
    "fetched": "2026-12-03"
+  },
+  "IQEE": {
+   "name": "Invesco Emerging Markets Enhanced ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-12"
+  },
+  "IQEI": {
+   "name": "Invesco International Developed Enhanced ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-12"
+  },
+  "IQEL": {
+   "name": "Invesco U.S. Large Cap Enhanced ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-12"
+  },
+  "IQES": {
+   "name": "Invesco U.S. Small Cap Enhanced ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-12"
   },
   "IQGR": {
    "name": "Astoria International Quality Growth Kings ETF",

@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "caps_updated": "2026-09-25",
 "mutual_funds_updated": "2026-09-25",
 "source": "NASDAQ Trader symbol directory (nasdaqlisted.txt, otherlisted.txt; test issues, warrants, rights, units, preferreds and listed debt left out; '.' written '-' as Yahoo does); cap = market cap in $M from Nasdaq's stock screener; mutual_funds = the SEC's company_tickers_mf.json share-class symbols",
-"counts": {"Stock": 5911, "ETF": 5888, "ETN": 16, "mutual_funds": 28477},
+"counts": {"Stock": 5911, "ETF": 5890, "ETN": 16, "mutual_funds": 28477},
 "symbols": {
 "A": {"name":"Agilent Technologies, Inc.","exchange":"NYSE","type":"Stock","cap":48729},
 "AA": {"name":"Alcoa Corporation","exchange":"NYSE","type":"Stock","cap":11264},
@@ -2785,6 +2785,7 @@
 "DIOD": {"name":"Diodes Incorporated","exchange":"Nasdaq","type":"Stock","cap":4363},
 "DIPR": {"name":"Corgi Space & Satellite Communications ETF","exchange":"Cboe BZX","type":"ETF"},
 "DIPS": {"name":"YieldMax Short NVDA Option Income Strategy ETF","exchange":"NYSE Arca","type":"ETF"},
+"DIRT": {"name":"Northern Trust Rare Earth & Critical Metals ETF","exchange":"Nasdaq","type":"ETF"},
 "DIS": {"name":"Walt Disney Company (The)","exchange":"NYSE","type":"Stock","cap":182269},
 "DISK": {"name":"Tema Memory ETF","exchange":"NYSE Arca","type":"ETF"},
 "DISV": {"name":"Dimensional International Small Cap Value ETF","exchange":"Cboe BZX","type":"ETF"},
@@ -4680,6 +4681,7 @@
 "GWAV": {"name":"Greenwave Technology Solutions, Inc.","exchange":"Nasdaq","type":"Stock","cap":7},
 "GWRE": {"name":"Guidewire Software, Inc.","exchange":"NYSE","type":"Stock","cap":12381},
 "GWRS": {"name":"Global Water Resources, Inc.","exchange":"Nasdaq","type":"Stock","cap":238},
+"GWTT": {"name":"Northern Trust US Gigawatt ETF","exchange":"Nasdaq","type":"ETF"},
 "GWW": {"name":"W.W. Grainger, Inc.","exchange":"NYSE","type":"Stock","cap":60264},
 "GWX": {"name":"State Street SPDR S&P International Small Cap ETF","exchange":"NYSE Arca","type":"ETF"},
 "GXAI": {"name":"Gaxos.ai Inc.","exchange":"Nasdaq","type":"Stock","cap":7},
