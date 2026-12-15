@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12",
+"updated": "2026-12-15",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -865,6 +865,7 @@
 "TTC": "Toro",
 "TTEK": "Tetra Tech",
 "TTMI": "TTM Technologies",
+"TXCP": "Texas Capital Bancshares[35]",
 "TXNM": "TXNM Energy",
 "TXRH": "Texas Roadhouse",
 "UBSI": "United Bankshares",
@@ -1116,7 +1117,6 @@
 "FIZZ": "National Beverage Corp.",
 "FLO": "Flowers Foods",
 "FMC": "FMC Corporation",
-"FORM": "FormFactor, Inc.",
 "FOXF": "Fox Factory",
 "FRSH": "Freshworks",
 "FRPT": "Freshpet",
@@ -1299,6 +1299,7 @@
 "OGN": "Organon & Co.",
 "OI": "O-I Glass, Inc.",
 "OII": "Oceaneering International, Inc.",
+"OLN": "Olin Corporation",
 "OMCL": "Omnicell",
 "OPLN": "OPENLANE, Inc.",
 "OSIS": "OSI Systems, Inc.",
@@ -1352,7 +1353,6 @@
 "PZZA": "Papa John's Pizza",
 "QDEL": "QuidelOrtho",
 "QNST": "QuinStreet, Inc.",
-"QRVO": "Qorvo",
 "QTWO": "Q2 Holdings, Inc.",
 "RAMP": "LiveRamp Holdings, Inc.",
 "RAL": "Ralliant Corp",
@@ -1492,6 +1492,7 @@
 "WGO": "Winnebago Industries, Inc.",
 "WHD": "Cactus, Inc.",
 "WINA": "Winmark",
+"WK": "Workiva",
 "WKC": "World Kinect Corporation",
 "WLY": "John Wiley & Sons",
 "WOR": "Worthington Enterprises",
@@ -1818,8 +1819,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-12",
-"sp400": "2026-12-12",
-"sp600": "2026-12-12"
+"sp500": "2026-12-15",
+"sp400": "2026-12-15",
+"sp600": "2026-12-15"
 }
 }

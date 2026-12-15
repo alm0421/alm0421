@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-12T12:24:05+00:00",
+ "updated_utc": "2026-12-15T16:33:32+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -2501,64 +2501,64 @@
    "family": "Global X Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 410230.0,
+   "net_assets": 1519753.0,
    "expense_ratio": 0.005,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "2454.TW",
      "name": "MediaTek Inc",
-     "weight": 0.117651395
+     "weight": 0.1274125
     },
     {
      "symbol": "TSM",
      "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-     "weight": 0.114803
+     "weight": 0.110682696
     },
     {
      "symbol": "SKHY",
      "name": "SK hynix Inc ADR",
-     "weight": 0.1108991
+     "weight": 0.1019859
     },
     {
      "symbol": "005930.KQ",
      "name": "Samsung Electronics Co Ltd",
-     "weight": 0.1047851
+     "weight": 0.096616
     },
     {
      "symbol": "688256.SS",
      "name": "Cambricon Technologies Corp Ltd Class A",
-     "weight": 0.047701
-    },
-    {
-     "symbol": "2408.TW",
-     "name": "Nanya Technology Corp",
-     "weight": 0.046139497
-    },
-    {
-     "symbol": "2303.TW",
-     "name": "United Microelectronics Corp",
-     "weight": 0.0459101
+     "weight": 0.0664188
     },
     {
      "symbol": "6723.T",
      "name": "Renesas Electronics Corp",
-     "weight": 0.0438885
+     "weight": 0.0436205
     },
     {
-     "symbol": "285A.T",
-     "name": "Kioxia Holdings Corp Ordinary Shares",
-     "weight": 0.0416858
+     "symbol": "2303.TW",
+     "name": "United Microelectronics Corp",
+     "weight": 0.0401091
+    },
+    {
+     "symbol": "688041.SS",
+     "name": "Hygon Information Technology Co Ltd Class A",
+     "weight": 0.0397739
     },
     {
      "symbol": "2382.TW",
      "name": "Quanta Computer Inc",
-     "weight": 0.0408879
+     "weight": 0.037785698
+    },
+    {
+     "symbol": "2408.TW",
+     "name": "Nanya Technology Corp",
+     "weight": 0.0365404
     }
    ],
    "asset_classes": {
-    "cash": -0.0002,
-    "stock": 1.0001999,
+    "cash": 0.0023,
+    "stock": 0.9977,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
@@ -2568,7 +2568,7 @@
     "technology": 1.0
    },
    "description": "The fund invests at least 80% of its net assets, plus borrowings for investment purposes (if any), in the securities of the underlying index. Securities of the underlying index may include common stocks and American Depositary Receipts (\"ADRs\"). The underlying index, as presently constituted, is designed to track the performance of companies listed in Asian countries that are involved in the semiconductor ecosystem. The fund is non-diversified.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "ACHX": {
    "name": "Corgi ACHR 2x Daily ETF",
@@ -40936,6 +40936,12 @@
    "description": "The fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to attain its investment objective by investing primarily in equity securities of U.S. companies with small- and mid-market capitalizations (market value of publicly traded equity securities).",
    "fetched": "2026-12-01"
   },
+  "BSML": {
+   "name": "BNY Mellon Small Cap ETF",
+   "quote_type": "EQUITY",
+   "description": "BNY Mellon ETF Trust II - BNY Mellon Small Cap ETF is an exchange traded fund launched and managed by BNY Mellon ETF Investment Adviser, LLC. The fund is co-managed by Newton Investment Management North America LLC. It invests in public equity markets of United States. The fund invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of companies across small market capitalization. The fund employs fundamental analysis to create its portfolio. It seeks to track the performance of Russell 2000 Index and Russell 3000 Index. BNY Mellon ETF Trust I",
+   "fetched": "2026-12-15"
+  },
   "BSMQ": {
    "name": "Invesco BulletShares (R) 2026 Municipal Bond ETF",
    "quote_type": "ETF",
@@ -44941,6 +44947,92 @@
    },
    "description": "Freight Futures reflect market expectations for the future cost of transporting crude oil. Each Reference index is published each United Kingdom business day by the London-based Baltic Exchange Ltd. and measures the charter rate for shipping crude oil in a specific size category of cargo ship and for a specific route.",
    "fetched": "2026-12-01"
+  },
+  "BWLB": {
+   "name": "Brandywine Large Cap ETF",
+   "quote_type": "ETF",
+   "category": "Large Blend",
+   "family": "Tidal Investments LLC",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-10-30",
+   "net_assets": 29407784.0,
+   "expense_ratio": 0.0069999998,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "SPY",
+     "name": "State Street\u00ae SPDR\u00ae S&P 500\u00ae ETF",
+     "weight": 0.2160295
+    },
+    {
+     "symbol": "VTI",
+     "name": "Vanguard MStar Total Stk Mkt ETF",
+     "weight": 0.0792938
+    },
+    {
+     "symbol": "AGG",
+     "name": "iShares Core US Aggregate Bond ETF",
+     "weight": 0.043402802
+    },
+    {
+     "symbol": "VOO",
+     "name": "Vanguard S&P 500 ETF",
+     "weight": 0.0409317
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "weight": 0.037545398
+    },
+    {
+     "symbol": "SCHB",
+     "name": "Schwab US Broad Market ETF",
+     "weight": 0.0335917
+    },
+    {
+     "symbol": "MSFT",
+     "name": "Microsoft Corp",
+     "weight": 0.0288929
+    },
+    {
+     "symbol": "AMZN",
+     "name": "Amazon.com Inc",
+     "weight": 0.023518
+    },
+    {
+     "symbol": "GOOG",
+     "name": "Alphabet Inc Class C",
+     "weight": 0.0185638
+    },
+    {
+     "symbol": "JNJ",
+     "name": "Johnson & Johnson",
+     "weight": 0.0166956
+    }
+   ],
+   "asset_classes": {
+    "cash": -0.0069,
+    "stock": 0.953,
+    "bond": 0.047399998,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0064999997
+   },
+   "sectors": {
+    "realestate": 0.0136,
+    "consumer_cyclical": 0.1,
+    "basic_materials": 0.0337,
+    "consumer_defensive": 0.0573,
+    "technology": 0.3129,
+    "communication_services": 0.0706,
+    "financial_services": 0.120699994,
+    "utilities": 0.0278,
+    "industrials": 0.113400005,
+    "energy": 0.0328,
+    "healthcare": 0.1173
+   },
+   "description": "The fund, an actively-managed exchange-traded fund (\u201cETF\u201d), seeks to achieve its investment objective by providing broad-based exposure to equity securities of large-cap U.S. companies (\u201clarge-cap U.S. equity securities\u201d) (\u201cEquity Strategy\u201d). The fund managers consider large-cap U.S. companies to be those companies listed or domiciled in the U.S. with a market capitalization of $10 billion or more at the time of purchase.",
+   "fetched": "2026-12-15"
   },
   "BWOW": {
    "name": "Bitwise Dogecoin ETF",
@@ -70137,20 +70229,20 @@
    "category": "Intermediate Government",
    "family": "Dimensional Fund Advisors",
    "legal_type": "Exchange Traded Fund",
-   "inception": "2026-10-13",
-   "net_assets": 6110459392.0,
+   "inception": "1990-10-19",
+   "net_assets": 6116523008.0,
    "expense_ratio": 0.0011999999,
    "turnover": 0.13,
    "asset_classes": {
-    "cash": 0.0224,
+    "cash": 0.0135,
     "stock": 0.0,
-    "bond": 0.97760004,
+    "bond": 0.9865,
     "preferred": 0.0,
     "convertible": 0.0,
     "other": 0.0
    },
    "description": "The fund primarily invests in high quality, low-risk obligations of the U.S. government and its agencies with maturities between five and fifteen years from the date of settlement. It normally invests in non-callable obligations issued or guaranteed by the U.S. government and U.S. government agencies, AAA-rated, dollar-denominated obligations of foreign governments, obligations of supranational organizations, and futures contracts on U.S. Treasury securities.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "DFGX": {
    "name": "Dimensional International Core Fixed Income ETF",
@@ -140458,6 +140550,11 @@
    "description": "The fund is an exchange-traded fund (\"ETF\") that seeks to meet its objective by having Corgi Strategies, LLC (the \"adviser\") actively manage the fund and, under ordinary market conditions, invest at least 80% of its net assets (plus any borrowings for investment purposes) in a portfolio of companies materially involved in the development, manufacturing, deployment, and servicing of natural gas based power generation and enabling infrastructure used to provide reliable electricity, grid stability, and flexible generation. It is non-diversified.",
    "fetched": "2026-12-02"
   },
+  "GATR": {
+   "name": "Gator Capital Investment Trust - Long/Short Etf Fund",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-15"
+  },
   "GAUG": {
    "name": "FT Vest U.S. Equity Moderate Buffer ETF - August",
    "quote_type": "ETF",
@@ -145332,6 +145429,11 @@
    },
    "description": "The fund seeks to meet its investment objective by investing under normal market conditions in any one of, or combinations of, Financial Instruments (including swap agreements, futures contracts and forward contracts) based on the fund\u2019s benchmark.",
    "fetched": "2026-11-26"
+  },
+  "GLLD": {
+   "name": "MicroSectors Gold 3X Leveraged ETN",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-15"
   },
   "GLNK": {
    "name": "Grayscale Chainlink Trust ETF",
@@ -185603,6 +185705,11 @@
    "description": "The fund pursues its investment objective by investing at least 50% of its equity assets in small-sized companies. It may also invest in larger companies with strong growth potential. Small-sized companies are defined by the portfolio manager as those companies whose market capitalization falls within the range of companies in the Russell 2000\u00ae Growth Index at the time of initial purchase. The fund may also invest in foreign securities, which may include investments in emerging markets.",
    "fetched": "2026-11-27"
   },
+  "JBAI": {
+   "name": "Bitwise Janus Henderson AI Infrastructure Credit ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-15"
+  },
   "JBBB": {
    "name": "Janus Henderson B-BBB CLO ETF",
    "quote_type": "ETF",
@@ -195487,6 +195594,11 @@
    },
    "description": "The fund will invest at least 80% of its net assets (including borrowings for investment purposes) in equity securities and option contracts that give economic exposure to equity securities. The fund is an actively managed ETF that, under normal market circumstances, seeks to provide capital appreciation through participation in the large-capitalization U.S. equity markets while seeking to limit any losses. The fund is non-diversified.",
    "fetched": "2026-12-04"
+  },
+  "KBTY": {
+   "name": "Guinness Atkinson K-Beauty ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-15"
   },
   "KBUF": {
    "name": "KraneShares 90% KWEB Defined Outcome January 2027 ETF",
@@ -209465,6 +209577,65 @@
    "description": "Under normal market conditions, the fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in bonds. The fund may invest up to 10% of its net assets in shares of other registered investment companies that principally invest in fixed income securities.",
    "fetched": "2026-12-04"
   },
+  "MAGP": {
+   "name": "Roundhill Magnificent Seven Plus ETF",
+   "quote_type": "ETF",
+   "category": "Technology",
+   "family": "Roundhill Investments",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-11",
+   "net_assets": 10649540.0,
+   "expense_ratio": 0.0034999999,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "FGXXX",
+     "name": "First American Government Obligs X",
+     "weight": 0.1150135
+    },
+    {
+     "symbol": "ANT",
+     "name": "Anthropic, PBC Ordinary Shares - Class A",
+     "weight": 0.0969586
+    },
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "weight": 0.092020996
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "weight": 0.0898168
+    },
+    {
+     "symbol": "SPCX",
+     "name": "Space Exploration Technologies Corp Class A",
+     "weight": 0.0890885
+    },
+    {
+     "symbol": "AVGO",
+     "name": "Broadcom Inc",
+     "weight": 0.0830731
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.0029,
+    "stock": 0.8638,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.13340001
+   },
+   "sectors": {
+    "consumer_cyclical": 0.1276,
+    "technology": 0.609,
+    "communication_services": 0.128,
+    "industrials": 0.1354
+   },
+   "description": "Under normal circumstances, the fund invests at least 80% of its net assets (plus borrowings for investment purposes) in equity securities and financial instruments that provide exposure to Magnificent Seven Plus companies. It is non-diversified.",
+   "fetched": "2026-12-15"
+  },
   "MAGS": {
    "name": "Roundhill Magnificent Seven ETF",
    "quote_type": "ETF",
@@ -215790,26 +215961,26 @@
    "family": "Themes Management Company, LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 439757.0,
+   "net_assets": 731033.0,
    "expense_ratio": 0.0099,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "FXFXX",
      "name": "First American Treasury Obligs X",
-     "weight": 0.3669814
+     "weight": 0.33734453
     }
    ],
    "asset_classes": {
-    "cash": 0.0053,
-    "stock": 0.4109,
+    "cash": -0.0057,
+    "stock": 0.3505,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.5839
+    "other": 0.65519994
    },
    "description": "The fund is an actively managed ETF. It invests at least 80% of its net assets (plus borrowings for investment purposes) in securities issued by, and financial instruments with economic characteristics that in combination provide investment exposure to, the following six companies: Meta Platforms, Inc., Anthropic PBC, NVIDIA Corporation, Alphabet Inc., OpenAI, Inc., and Space Exploration Technologies Corp. It is non-diversified.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "MGOV": {
    "name": "First Trust Intermediate Government Opportunities ETF",
@@ -230127,6 +230298,11 @@
    },
    "description": "Under normal market conditions, the fund invests at least 80% of its net assets (including the amount of any borrowings for investment purposes) in high-yield debt instruments (commonly referred to as \u201cjunk\u201d bonds) issued by U.S. companies. The fund is non-diversified.",
    "fetched": "2026-12-05"
+  },
+  "NJPN": {
+   "name": "Nomura Japan Equity ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-15"
   },
   "NJUL": {
    "name": "Innovator Nasdaq-100 Power Buffer ETF - July",
@@ -248491,75 +248667,75 @@
    "family": "Rex",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 1888008.0,
+   "net_assets": 3341234.0,
    "expense_ratio": 0.0064999997,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "LLY",
      "name": "Eli Lilly and Co",
-     "weight": 0.1389001
+     "weight": 0.1314518
     },
     {
      "symbol": "ASND",
      "name": "Ascendis Pharma AS",
-     "weight": 0.10593741
+     "weight": 0.1134138
     },
     {
      "symbol": "NVO",
      "name": "Novo Nordisk AS ADR",
-     "weight": 0.1002325
+     "weight": 0.0999308
     },
     {
      "symbol": "PODD",
      "name": "Insulet Corp",
-     "weight": 0.0811028
+     "weight": 0.0724987
     },
     {
      "symbol": "PTGX",
      "name": "Protagonist Therapeutics Inc",
-     "weight": 0.0698163
+     "weight": 0.065673396
     },
     {
      "symbol": "SAN.PA",
      "name": "Sanofi SA",
-     "weight": 0.0549261
+     "weight": 0.0642568
     },
     {
      "symbol": "RYTM",
      "name": "Rhythm Pharmaceuticals Inc",
-     "weight": 0.0480988
-    },
-    {
-     "symbol": "DAR",
-     "name": "Darling Ingredients Inc",
-     "weight": 0.042033702
-    },
-    {
-     "symbol": "BANB.SW",
-     "name": "Bachem Holding AG",
-     "weight": 0.0382948
+     "weight": 0.0594424
     },
     {
      "symbol": "VKTX",
      "name": "Viking Therapeutics Inc",
-     "weight": 0.0378997
+     "weight": 0.0436291
+    },
+    {
+     "symbol": "DAR",
+     "name": "Darling Ingredients Inc",
+     "weight": 0.0358347
+    },
+    {
+     "symbol": "PBLS",
+     "name": "Parabilis Medicines Inc",
+     "weight": 0.0327822
     }
    ],
    "asset_classes": {
-    "cash": 0.0036000002,
-    "stock": 0.99660003,
+    "cash": 0.0018000001,
+    "stock": 0.9985,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": -0.0001
+    "other": -0.00029999999
    },
    "sectors": {
-    "consumer_defensive": 0.0422,
-    "healthcare": 0.9578
+    "consumer_defensive": 0.036,
+    "healthcare": 0.964
    },
    "description": "It tracks the investment results, before fees and expenses, of the VettaFi Peptide Index? (the \u201cIndex\u201d), which is designed to track the performance of equity securities of companies that are strategically positioned to advance the development, manufacturing, and commercial adoption of peptide-based products\u2014including therapeutics, supplements, cosmetics, and medical devices\u2014along with the enabling technologies essential for peptides. The fund is non-diversified.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "PEVC": {
    "name": "Pacer PE/VC ETF",
@@ -286747,19 +286923,19 @@
    "family": "F/m investments, LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 34092304.0,
+   "net_assets": 34478848.0,
    "expense_ratio": 0.0025,
    "turnover": 0.0,
    "asset_classes": {
     "cash": 0.0002,
     "stock": 0.0,
-    "bond": 0.9942,
+    "bond": 0.9937,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0056
+    "other": 0.0061000003
    },
    "description": "Under normal market conditions, F/m Investments LLC (the \u201cAdviser\u201d) seeks to achieve the fund\u2019s investment objective by investing at least 80% of the fund\u2019s net assets in TIPS with maturities of greater than or equal to twenty (20) years. The Adviser uses a representative sampling indexing strategy in seeking to achieve the fund\u2019s investment objective. The fund is non-diversified.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "RTOO": {
    "name": "VistaShares Robotics Supercycle ETF",
@@ -350903,6 +351079,19 @@
    "description": "The index measures the investment return of stocks issued by companies located in emerging market countries. The fund employs an indexing investment approach designed to track the performance of the FTSE Emerging Markets All Cap China A Inclusion Index. It invests by sampling the index, meaning that it holds a broadly diversified collection of securities that, in the aggregate, approximates the index in terms of key characteristics.",
    "fetched": "2026-11-26"
   },
+  "VEMB": {
+   "name": "Vanguard Emerging Markets Bond Active ETF",
+   "quote_type": "ETF",
+   "category": "Emerging Markets Bond",
+   "family": "Vanguard",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-10",
+   "net_assets": 34922800.0,
+   "expense_ratio": 0.0034999999,
+   "turnover": 0.0,
+   "description": "Under normal circumstances, the fund will invest at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in bonds of issuers that are tied economically to emerging market countries. It may invest in emerging market bonds of any maturity or quality and be fixed or floating rate bonds. The fund is non-diversified.",
+   "fetched": "2026-12-15"
+  },
   "VEMBX": {
    "name": "Vanguard Emerging Markets Bond Investor",
    "quote_type": "MUTUALFUND",
@@ -379703,49 +379892,49 @@
    "family": "State Street Investment Management",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 530524.0,
+   "net_assets": 470284.0,
    "expense_ratio": 0.0011999999,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "XLE",
      "name": "State Street\u00aeEngySelSectSPDR\u00aeETF",
-     "weight": 0.8470394
+     "weight": 0.8499071
     },
     {
      "symbol": "XOM",
      "name": "ExxonMobil Holdings Corp",
-     "weight": 0.094588496
+     "weight": 0.092119
     },
     {
      "symbol": "CVX",
      "name": "Chevron Corp",
-     "weight": 0.0257477
+     "weight": 0.026168
     },
     {
      "symbol": "COP",
      "name": "ConocoPhillips",
-     "weight": 0.0098711
+     "weight": 0.0100202
     },
     {
      "symbol": "VLO",
      "name": "Valero Energy Corp",
-     "weight": 0.0090397
+     "weight": 0.0086751
     },
     {
      "symbol": "MPC",
      "name": "Marathon Petroleum Corp",
-     "weight": 0.0083826
+     "weight": 0.007908899
     },
     {
      "symbol": "PSX",
      "name": "Phillips 66",
-     "weight": 0.0053310003
+     "weight": 0.0052336003
     }
    ],
    "asset_classes": {
-    "cash": 0.0013,
-    "stock": 0.9987,
+    "cash": 0.0014,
+    "stock": 0.9986,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
@@ -379755,7 +379944,7 @@
     "energy": 1.0
    },
    "description": "Under normal market circumstances, at least 80% of the fund's net assets (plus any borrowings for investment purposes) in securities comprising the index the fund seeks to track, either directly or indirectly through underlying exchange-traded funds (\u201cETFs\u201d), and derivatives that provide exposure to such securities.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "XLEX": {
    "name": "Corgi U.S. Energy 2x Daily ETF",
@@ -380246,59 +380435,59 @@
    "family": "State Street Investment Management",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 463858.0,
+   "net_assets": 418513.0,
    "expense_ratio": 0.0011999999,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "XLK",
      "name": "State Street\u00aeTechSelSectSPDR\u00aeETF",
-     "weight": 0.65863574
+     "weight": 0.658275
     },
     {
      "symbol": "AAPL",
      "name": "Apple Inc",
-     "weight": 0.104010694
+     "weight": 0.1184311
     },
     {
      "symbol": "NVDA",
      "name": "NVIDIA Corp",
-     "weight": 0.103229396
+     "weight": 0.0853034
     },
     {
      "symbol": "MSFT",
      "name": "Microsoft Corp",
-     "weight": 0.0810075
+     "weight": 0.083824195
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom Inc",
-     "weight": 0.0323355
+     "weight": 0.0356488
     },
     {
      "symbol": "MU",
      "name": "Micron Technology Inc",
-     "weight": 0.0152582005
+     "weight": 0.0132003995
     },
     {
      "symbol": "AMD",
      "name": "Advanced Micro Devices Inc",
-     "weight": 0.0043529
+     "weight": 0.0040887003
     },
     {
      "symbol": "TWLO",
      "name": "Twilio Inc Class A",
-     "weight": 0.000884
+     "weight": 0.0008961
     },
     {
      "symbol": "INTC",
      "name": "Intel Corp",
-     "weight": 0.0002835
+     "weight": 0.000282
     }
    ],
    "asset_classes": {
     "cash": 0.00029999999,
-    "stock": 0.9996,
+    "stock": 0.9997,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
@@ -380308,7 +380497,7 @@
     "technology": 1.0
    },
    "description": "Under normal market circumstances, at least 80% of the fund's net assets (plus any borrowings for investment purposes) in securities comprising the index the fund seeks to track, either directly or indirectly through underlying exchange-traded funds (\u201cETFs\u201d), and derivatives that provide exposure to such securities.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "XLKX": {
    "name": "Corgi U.S. Technology 2x Daily ETF",
@@ -380449,76 +380638,76 @@
    "family": "State Street Investment Management",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 531010.0,
+   "net_assets": 815910.0,
    "expense_ratio": 0.0011999999,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "XLP",
      "name": "State Street\u00aeCnsmrStpSelSectSPDR\u00aeETF",
-     "weight": 0.5186365
+     "weight": 0.5175888
     },
     {
      "symbol": "WMT",
      "name": "Walmart Inc",
-     "weight": 0.1107819
+     "weight": 0.114145696
     },
     {
      "symbol": "COST",
      "name": "Costco Wholesale Corp",
-     "weight": 0.0915591
+     "weight": 0.095447
     },
     {
      "symbol": "PG",
      "name": "Procter & Gamble Co",
-     "weight": 0.0761133
+     "weight": 0.079632305
     },
     {
      "symbol": "KO",
      "name": "Coca-Cola Co",
-     "weight": 0.0733935
+     "weight": 0.0732663
     },
     {
      "symbol": "PM",
      "name": "Philip Morris International Inc",
-     "weight": 0.0653097
+     "weight": 0.055932898
     },
     {
      "symbol": "PEP",
      "name": "PepsiCo Inc",
-     "weight": 0.036231402
+     "weight": 0.0366608
     },
     {
      "symbol": "MO",
      "name": "Altria Group Inc",
-     "weight": 0.0152917
+     "weight": 0.0146385
     },
     {
      "symbol": "VYLR",
      "name": "Vylor Inc",
-     "weight": 0.0070942002
+     "weight": 0.0064715
     },
     {
      "symbol": "MDLZ",
      "name": "Mondelez International Inc Class A",
-     "weight": 0.0034263
+     "weight": 0.0034525
     }
    ],
    "asset_classes": {
-    "cash": 0.0005,
-    "stock": 0.9995,
+    "cash": 0.0011999999,
+    "stock": 0.9988,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
     "other": 0.0
    },
    "sectors": {
-    "consumer_cyclical": 0.0077,
-    "consumer_defensive": 0.97730005,
-    "financial_services": 0.015
+    "consumer_cyclical": 0.0078,
+    "consumer_defensive": 0.9856,
+    "financial_services": 0.0064999997
    },
    "description": "Under normal market circumstances, at least 80% of the fund's net assets (plus any borrowings for investment purposes) in securities comprising the index the fund seeks to track, either directly or indirectly through underlying exchange-traded funds (\u201cETFs\u201d), and derivatives that provide exposure to such securities.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "XLPU": {
    "name": "MicroSectors 3x Long Consumer Staples (XLP) ETNs",
@@ -381173,45 +381362,45 @@
    "family": "State Street Investment Management",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 500917.0,
+   "net_assets": 527115.0,
    "expense_ratio": 0.0011999999,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "XLY",
      "name": "State Street\u00ae CnsmrDiscSelSectSPDR\u00aeETF",
-     "weight": 0.65334356
+     "weight": 0.64827365
     },
     {
      "symbol": "AMZN",
      "name": "Amazon.com Inc",
-     "weight": 0.165084
+     "weight": 0.1703743
     },
     {
      "symbol": "TSLA",
      "name": "Tesla Inc",
-     "weight": 0.067055896
+     "weight": 0.066733696
     },
     {
      "symbol": "HD",
      "name": "The Home Depot Inc",
-     "weight": 0.0184052
+     "weight": 0.018877601
     }
    ],
    "asset_classes": {
-    "cash": 0.1043,
-    "stock": 0.8957,
+    "cash": 0.0987,
+    "stock": 0.90129995,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
     "other": 0.0
    },
    "sectors": {
-    "consumer_cyclical": 0.9914,
-    "technology": 0.0086
+    "consumer_cyclical": 0.9913,
+    "technology": 0.0087
    },
    "description": "Under normal market circumstances, at least 80% of the fund's net assets (plus any borrowings for investment purposes) in securities comprising the index the fund seeks to track, either directly or indirectly through underlying exchange-traded funds (\u201cETFs\u201d), and derivatives that provide exposure to such securities.",
-   "fetched": "2026-11-14"
+   "fetched": "2026-12-15"
   },
   "XLYX": {
    "name": "Corgi U.S. Consumer Discretionary 2x Daily ETF",
