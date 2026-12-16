@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-15T16:33:32+00:00",
+ "updated_utc": "2026-12-16T10:22:32+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -223473,6 +223473,11 @@
    "description": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in the Index\u2019s constituent securities and financial instruments, such as swap agreements and options, that, in combination, provide exposure to the Index consistent with the fund\u2019s investment objective.",
    "fetched": "2026-12-04"
   },
+  "MUL": {
+   "name": "Corgi Bloomberg U.S. Multifactor ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-16"
+  },
   "MULL": {
    "name": "GraniteShares 2x Long MU Daily ETF",
    "quote_type": "ETF",
@@ -298031,6 +298036,11 @@
    },
    "description": "The fund normally invests its assets primarily in common stocks (and securities convertible into common stocks) of U.S. and foreign companies. Investment decisions for the fund are made without regard to the capitalization (size) of the companies in which it invests. The fund may invest in any size company, including large, medium and smaller companies. It may also invest in debt instruments without regard to credit rating or time to maturity, short-term debt instruments, gold and other precious metals, and futures contracts related to precious metals.",
    "fetched": "2026-11-27"
+  },
+  "SGIV": {
+   "name": "Significance Capital Enhanced Alpha ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-16"
   },
   "SGLC": {
    "name": "SGI U.S. Large Cap Core ETF",

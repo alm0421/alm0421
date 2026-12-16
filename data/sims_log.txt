@@ -39,7 +39,7 @@ VBRSIM model choice vs VISVX: small/high B/M: tracking error 6.41%/yr (340 month
 validate VBRSIM vs VISVX 1998-06..2026-09: monthly correlation 0.974, tracking error 4.94%/yr, CAGR model 10.21% vs fund 8.95%, volatility 21.0% vs 19.3%
 drag VBRSIM: 1.16%/yr taken off the model before 1998-05-22 (hands over to VISVX; expense ratio 0.19%; model beat the fund by 1.16%/yr on 1998-06..2026-09 (340 months); basis: overlap gap); with the drag the model returns 8.95%/yr vs the fund's 8.95% on the overlap
 validate VBRSIM vs VBR 2004-03..2026-09: monthly correlation 0.976, tracking error 4.87%/yr, CAGR model 9.68% vs fund 9.22%, volatility 21.2% vs 19.1%
-VISGX fund history (for the SIMs): 7 quarter(s) matched to published returns (2000Q4 -11.17%->-6.39%, 2001Q2 +14.67%->+14.99%, 2001Q3 -17.28%->-17.50%, 2002Q4 +5.39%->+5.09%, 2003Q1 -3.06%->-3.60%, 2023Q4 +14.62%->+13.10%, 2024Q1 +6.52%->+7.96%)
+VISGX fund history (for the SIMs): 7 quarter(s) matched to published returns (2000Q4 -11.17%->-6.39%, 2001Q2 +14.68%->+14.99%, 2001Q3 -17.28%->-17.50%, 2002Q4 +5.39%->+5.09%, 2003Q1 -3.06%->-3.60%, 2023Q4 +14.62%->+13.10%, 2024Q1 +6.52%->+7.96%)
 VBKSIM model choice vs VISGX: small/low B/M: tracking error 8.11%/yr (340 months); 1/2 small/low + 1/2 small/neutral B/M: tracking error 6.09%/yr (340 months); 25 portfolios: size quintiles 2-3 x 2 lowest B/M quintiles: tracking error 5.40%/yr (340 months) -> 25 portfolios: size quintiles 2-3 x 2 lowest B/M quintiles
 validate VBKSIM vs VISGX 1998-06..2026-09: monthly correlation 0.969, tracking error 5.40%/yr, CAGR model 9.61% vs fund 9.06%, volatility 21.7% vs 20.6%
 drag VBKSIM: 0.50%/yr taken off the model before 1998-05-22 (hands over to VISGX; expense ratio 0.19%; model beat the fund by 0.50%/yr on 1998-06..2026-09 (340 months); basis: overlap gap); with the drag the model returns 9.06%/yr vs the fund's 9.06% on the overlap
@@ -83,15 +83,15 @@ HYGSIM model choice vs VWEHX: 100% Baa 7-year par bond + 0% US stock market: tra
 validate HYGSIM vs VWEHX 1980-02..2026-09: monthly correlation 0.753, tracking error 4.84%/yr, CAGR model 9.67% vs fund 7.74%, volatility 5.8% vs 7.3%
 drag HYGSIM: 1.79%/yr taken off the model before 1980-01-03 (hands over to VWEHX; expense ratio 0.23%; model beat the fund by 1.79%/yr on 1980-02..2026-09 (560 months); basis: overlap gap); with the drag the model returns 7.74%/yr vs the fund's 7.74% on the overlap
 validate HYGSIM model vs HYG 2007-05..2026-09: monthly correlation 0.752, tracking error 6.83%/yr, CAGR model 6.58% vs fund 4.71%, volatility 6.4% vs 10.2%
-BWXSIM model: 669 months 1971-02..2026-10, countries ['AU', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IT', 'JP', 'NL', 'SE'] (unhedged, month-end exchange rates; monthly averages where FRED has no daily series)
-validate BWXSIM model vs IGOV 2009-03..2026-09: monthly correlation 0.925, tracking error 3.35%/yr, CAGR model 0.62% vs fund 0.13%, volatility 8.4% vs 8.8%
-validate BWXSIM vs BWX 2007-11..2026-09: monthly correlation 0.934, tracking error 3.26%/yr, CAGR model 0.59% vs fund 0.25%, volatility 8.9% vs 9.0%
-drag BWXSIM: 0.35%/yr taken off the model before 2007-10-12 (hands over to BWX; expense ratio 0.35%; model beat the fund by 0.33%/yr on 2007-11..2026-09 (227 months); basis: expense ratio (the model did not beat the fund)); with the drag the model returns 0.24%/yr vs the fund's 0.25% on the overlap
-BNDXSIM model: 801 months 1960-02..2026-10, countries ['AU', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IT', 'JP', 'NL', 'SE']
-validate BNDXSIM model vs BNDX 2013-07..2026-09: monthly correlation 0.707, tracking error 3.02%/yr, CAGR model 1.59% vs fund 2.31%, volatility 3.8% vs 4.0%
+BWXSIM model: 670 months 1971-02..2026-11, countries ['AU', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IT', 'JP', 'NL', 'SE'] (unhedged, month-end exchange rates; monthly averages where FRED has no daily series)
+validate BWXSIM model vs IGOV 2009-03..2026-10: monthly correlation 0.923, tracking error 3.37%/yr, CAGR model 0.58% vs fund 0.19%, volatility 8.4% vs 8.7%
+validate BWXSIM vs BWX 2007-11..2026-10: monthly correlation 0.932, tracking error 3.28%/yr, CAGR model 0.55% vs fund 0.32%, volatility 8.8% vs 9.0%
+drag BWXSIM: 0.35%/yr taken off the model before 2007-10-12 (hands over to BWX; expense ratio 0.35%; model beat the fund by 0.23%/yr on 2007-11..2026-10 (228 months); basis: expense ratio (the model did not beat the fund)); with the drag the model returns 0.20%/yr vs the fund's 0.32% on the overlap
+BNDXSIM model: 802 months 1960-02..2026-11, countries ['AU', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IT', 'JP', 'NL', 'SE']
+validate BNDXSIM model vs BNDX 2013-07..2026-10: monthly correlation 0.705, tracking error 3.02%/yr, CAGR model 1.58% vs fund 2.40%, volatility 3.8% vs 4.0%
 PFORX fund history (for the SIMs): 5 quarter(s) matched to published returns (1993Q4 +0.29%->+4.30%, 1995Q3 +4.72%->+5.33%, 1995Q4 +7.90%->+7.22%, 1997Q1 +1.07%->+0.88%, 1997Q2 +3.31%->+3.51%)
-validate BNDXSIM vs PFORX 1993-01..2026-09: monthly correlation 0.613, tracking error 3.43%/yr, CAGR model 4.51% vs fund 5.99%, volatility 3.9% vs 3.9%
-drag BNDXSIM: 0.50%/yr taken off the model before 1992-12-03 (hands over to PFORX; expense ratio 0.50%; model beat the fund by 0.00%/yr on 1993-01..2026-09 (405 months); basis: expense ratio (the model did not beat the fund)); with the drag the model returns 3.99%/yr vs the fund's 5.99% on the overlap
+validate BNDXSIM vs PFORX 1993-01..2026-10: monthly correlation 0.613, tracking error 3.43%/yr, CAGR model 4.50% vs fund 6.02%, volatility 3.9% vs 3.9%
+drag BNDXSIM: 0.50%/yr taken off the model before 1992-12-03 (hands over to PFORX; expense ratio 0.50%; model beat the fund by 0.00%/yr on 1993-01..2026-10 (406 months); basis: expense ratio (the model did not beat the fund)); with the drag the model returns 3.98%/yr vs the fund's 6.02% on the overlap
 validate EEMSIM vs EEM 2003-05..2026-09: monthly correlation 0.968, tracking error 5.21%/yr, CAGR model 11.34% vs fund 9.78%, volatility 19.6% vs 20.8%
 drag EEMSIM: 1.42%/yr taken off the model before 2003-04-15 (hands over to EEM; expense ratio 0.70%; model beat the fund by 1.42%/yr on 2003-05..2026-09 (281 months); basis: overlap gap); with the drag the model returns 9.78%/yr vs the fund's 9.78% on the overlap
 validate VWOSIM vs VEIEX 1994-06..2026-09: monthly correlation 0.971, tracking error 5.11%/yr, CAGR model 7.08% vs fund 6.34%, volatility 20.5% vs 21.4%
