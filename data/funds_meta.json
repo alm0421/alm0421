@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T10:22:32+00:00",
+ "updated_utc": "2026-12-17T03:00:50+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -118,19 +118,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 752999.0,
+   "net_assets": 751597.0,
    "expense_ratio": 0.0005,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.01,
+    "cash": 0.0047999998,
     "stock": 0.0,
-    "bond": 0.9792,
+    "bond": 0.9871,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0107
+    "other": 0.0081
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated Aaa through A-rated corporate bonds of U.S. and foreign issuers with a remaining maturity of less than ten years that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "AAAC": {
    "name": "Columbia AAA CLO ETF",
@@ -6887,19 +6887,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 1007245.0,
+   "net_assets": 1004452.0,
    "expense_ratio": 0.0002,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0377,
+    "cash": 0.0271,
     "stock": 0.0,
-    "bond": 0.95489997,
+    "bond": 0.96980006,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0074
+    "other": 0.003
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated investment-grade bonds issued in the U.S. market that comprise the index. The index measures the broad U.S. dollar-denominated investment-grade bond market through its 0+ Years universe. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "AGGH": {
    "name": "Simplify Aggregate Bond ETF",
@@ -13364,19 +13364,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 997802.0,
+   "net_assets": 987917.0,
    "expense_ratio": 0.0008,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0094,
+    "cash": 0.0056,
     "stock": 0.0,
-    "bond": 0.98050004,
+    "bond": 0.9884,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.010199999
+    "other": 0.0061000003
    },
    "description": "The fund invests 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated below-investment-grade corporate bonds of U.S. and Canadian issuers that were previously rated investment grade and subsequently downgraded that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "ANGL": {
    "name": "VanEck Fallen Angel High Yield Bond ETF",
@@ -23039,84 +23039,84 @@
    "family": "Avantis Investors",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-13",
-   "net_assets": 360698048.0,
+   "net_assets": 377657856.0,
    "expense_ratio": 0.0015,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "IWF",
      "name": "iShares Russell 1000 Growth ETF",
-     "weight": 0.0684125
-    },
-    {
-     "symbol": "IWD",
-     "name": "iShares Russell 1000 Value ETF",
-     "weight": 0.0580577
+     "weight": 0.0583209
     },
     {
      "symbol": "AAPL",
      "name": "Apple Inc",
-     "weight": 0.0532148
+     "weight": 0.0563753
+    },
+    {
+     "symbol": "IWD",
+     "name": "iShares Russell 1000 Value ETF",
+     "weight": 0.055081703
     },
     {
      "symbol": "MSFT",
      "name": "Microsoft Corp",
-     "weight": 0.0396816
+     "weight": 0.0385602
     },
     {
      "symbol": "NVDA",
      "name": "NVIDIA Corp",
-     "weight": 0.0391397
+     "weight": 0.0333415
     },
     {
      "symbol": "JPM",
      "name": "JPMorgan Chase & Co",
-     "weight": 0.0278845
-    },
-    {
-     "symbol": "BRK-B",
-     "name": "Berkshire Hathaway Inc Class B",
-     "weight": 0.022019899
-    },
-    {
-     "symbol": "GOOG",
-     "name": "Alphabet Inc Class C",
-     "weight": 0.0215654
-    },
-    {
-     "symbol": "JNJ",
-     "name": "Johnson & Johnson",
-     "weight": 0.017493
+     "weight": 0.0254704
     },
     {
      "symbol": "AMZN",
      "name": "Amazon.com Inc",
-     "weight": 0.016932499
+     "weight": 0.025267702
+    },
+    {
+     "symbol": "BRK-B",
+     "name": "Berkshire Hathaway Inc Class B",
+     "weight": 0.0222702
+    },
+    {
+     "symbol": "GOOG",
+     "name": "Alphabet Inc Class C",
+     "weight": 0.020639999
+    },
+    {
+     "symbol": "JNJ",
+     "name": "Johnson & Johnson",
+     "weight": 0.0165801
     }
    ],
    "asset_classes": {
-    "cash": 0.0055,
-    "stock": 0.9939,
+    "cash": 0.0050999997,
+    "stock": 0.9943,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0007
+    "other": 0.0005
    },
    "sectors": {
-    "realestate": 0.0083,
-    "consumer_cyclical": 0.0738,
-    "basic_materials": 0.015,
-    "consumer_defensive": 0.0805,
-    "technology": 0.32389998,
-    "communication_services": 0.0731,
-    "financial_services": 0.1906,
-    "utilities": 0.0117999995,
-    "industrials": 0.0866,
-    "energy": 0.036,
-    "healthcare": 0.100600004
+    "realestate": 0.0125,
+    "consumer_cyclical": 0.089700006,
+    "basic_materials": 0.0161,
+    "consumer_defensive": 0.0798,
+    "technology": 0.3044,
+    "communication_services": 0.0754,
+    "financial_services": 0.1871,
+    "utilities": 0.013099999,
+    "industrials": 0.086899996,
+    "energy": 0.0327,
+    "healthcare": 0.1025
    },
    "description": "Under normal market conditions, the fund will invest at least 80% of its assets in equity securities of U.S. companies. It invests primarily in a diverse group of U.S. companies across market sectors and industry groups. The fund may invest in companies of all market capitalizations. The fund seeks securities of companies that the Advisor expects to have higher returns by placing an enhanced emphasis on securities of companies with smaller market capitalizations and securities of companies with higher profitability and value characteristics.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "AVUQ": {
    "name": "Avantis U.S. Quality ETF",
@@ -26034,19 +26034,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 501447.0,
+   "net_assets": 498974.0,
    "expense_ratio": 0.0005,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0116,
+    "cash": 0.0117999995,
     "stock": 0.0,
-    "bond": 0.9784,
+    "bond": 0.9803,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0101
+    "other": 0.007900001
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated BBB-rated corporate bonds of U.S. and foreign issuers that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "BBBI": {
    "name": "Bondbloxx BBB Rated 5-10 Year Corporate Bond ETF",
@@ -135680,19 +135680,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 1761559.0,
+   "net_assets": 1252241.0,
    "expense_ratio": 0.0002,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.007900001,
+    "cash": 0.0042,
     "stock": 0.0,
-    "bond": 0.9824,
+    "bond": 0.99,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0098
+    "other": 0.0058999998
    },
    "description": "The fund invests at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated investment-grade corporate bonds of U.S. and foreign issuers with a remaining maturity of at least five years and less than ten years that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "FTNJ": {
    "name": "Franklin New Jersey Municipal Income ETF",
@@ -140195,82 +140195,84 @@
    "family": "Tuttle Capital Management, LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-14",
-   "net_assets": 972183.0,
+   "net_assets": 2719210.0,
    "expense_ratio": 0.0075,
    "turnover": 0.0,
    "top_holdings": [
     {
-     "symbol": "VNOM",
-     "name": "Viper Energy Inc Ordinary Shares - Class A",
-     "weight": 0.0429632
-    },
-    {
      "symbol": "DPZ",
      "name": "Domino's Pizza Inc",
-     "weight": 0.042916898
-    },
-    {
-     "symbol": "LRCX",
-     "name": "Lam Research Corp",
-     "weight": 0.0423039
-    },
-    {
-     "symbol": "ADBE",
-     "name": "Adobe Inc",
-     "weight": 0.041954096
+     "weight": 0.0510847
     },
     {
      "symbol": "UBER",
      "name": "Uber Technologies Inc",
-     "weight": 0.0416795
+     "weight": 0.045060102
     },
     {
-     "symbol": "CRM",
-     "name": "Salesforce Inc",
-     "weight": 0.0398383
+     "symbol": "FGXXX",
+     "name": "First American Government Obligs X",
+     "weight": 0.0404849
     },
     {
-     "symbol": "PWR",
-     "name": "Quanta Services Inc",
-     "weight": 0.0363945
+     "symbol": "VNOM",
+     "name": "Viper Energy Inc Ordinary Shares - Class A",
+     "weight": 0.0404849
     },
     {
      "symbol": "RYN",
      "name": "Rayonier Inc",
-     "weight": 0.0343671
+     "weight": 0.0398472
     },
     {
      "symbol": "WRB",
      "name": "WR Berkley Corp",
-     "weight": 0.034112
+     "weight": 0.0384575
     },
     {
-     "symbol": "CEG",
-     "name": "Constellation Energy Corp",
-     "weight": 0.034006
+     "symbol": "RGLD",
+     "name": "Royal Gold Inc",
+     "weight": 0.0380688
+    },
+    {
+     "symbol": "LRCX",
+     "name": "Lam Research Corp",
+     "weight": 0.0375878
+    },
+    {
+     "symbol": "PWR",
+     "name": "Quanta Services Inc",
+     "weight": 0.037057098
+    },
+    {
+     "symbol": "CRM",
+     "name": "Salesforce Inc",
+     "weight": 0.0359472
     }
    ],
    "asset_classes": {
-    "cash": 0.0074,
-    "stock": 0.9926,
+    "cash": -0.6179,
+    "stock": 0.9598,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": -0.0001
+    "other": 0.6582
    },
    "sectors": {
-    "realestate": 0.0346,
-    "consumer_cyclical": 0.0432,
-    "basic_materials": 0.0327,
-    "technology": 0.5669,
-    "financial_services": 0.0344,
-    "utilities": 0.0343,
-    "industrials": 0.0696,
-    "energy": 0.104499996,
-    "healthcare": 0.0798
+    "realestate": 0.041500002,
+    "consumer_cyclical": 0.053200003,
+    "basic_materials": 0.0617,
+    "consumer_defensive": 0.03,
+    "technology": 0.42360002,
+    "communication_services": 0.0321,
+    "financial_services": 0.0695,
+    "utilities": 0.0344,
+    "industrials": 0.0708,
+    "energy": 0.1025,
+    "healthcare": 0.080699995
    },
    "description": "Under normal market conditions, the fund seeks to achieve its investment objective by investing primarily in equity securities of U.S.-listed companies, including common stocks, exchange-listed options on individual equity securities, and exchange-listed equity index options. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "GAPR": {
    "name": "FT Vest U.S. Equity Moderate Buffer ETF - April",
@@ -140982,19 +140984,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 502510.0,
+   "net_assets": 501376.0,
    "expense_ratio": 0.0005,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.041500002,
+    "cash": 0.0399,
     "stock": 0.0,
-    "bond": 0.94949996,
+    "bond": 0.9547,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0091
+    "other": 0.0054
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated government and investment-grade credit bonds with a remaining maturity of less than ten years that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "GCC": {
    "name": "WisdomTree Enhanced Commodity Strategy Fund",
@@ -154652,8 +154654,35 @@
   },
   "HCOP": {
    "name": "Hartford Hybrid and Credit Opportunities ETF",
-   "quote_type": "EQUITY",
-   "fetched": "2026-11-17"
+   "quote_type": "ETF",
+   "category": "Preferred Stock",
+   "family": "Hartford Mutual Funds",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2017-02-28",
+   "net_assets": 210442864.0,
+   "yield": 0.0639,
+   "expense_ratio": 0.0064999997,
+   "turnover": 0.73,
+   "top_holdings": [
+    {
+     "symbol": "SYFpB",
+     "name": "Synchrony Financial 8.25% PRF PERPETUAL USD 25 - Dep rep 1/40 Ser B",
+     "weight": 0.0308356
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.0286,
+    "stock": 0.0178,
+    "bond": 0.6337,
+    "preferred": 0.2673,
+    "convertible": 0.052399997,
+    "other": 0.0002
+   },
+   "sectors": {
+    "utilities": 1.0
+   },
+   "description": "The fund seeks to achieve its investment objective by primarily investing in hybrid capital securities and other credit-related instruments of corporate issuers globally that the sub-adviser, Wellington Management Company LLP (\u201cWellington Management\u201d), considers to be attractive from a total return and current income perspective. It normally invests at least 80% in a combination of hybrid capital securities and other credit-related instruments.",
+   "fetched": "2026-12-17"
   },
   "HCOW": {
    "name": "Amplify COWS Covered Call ETF",
@@ -157462,19 +157491,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 995351.0,
+   "net_assets": 995103.0,
    "expense_ratio": 0.0005,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0085,
+    "cash": 0.0018000001,
     "stock": 0.0,
-    "bond": 0.9768,
+    "bond": 0.9847,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0146
+    "other": 0.0135
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated below-investment-grade corporate bonds of U.S. and foreign issuers that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "HIAI": {
    "name": "AI Funds High Conviction US Equity AI-Managed ETF",
@@ -158962,78 +158991,78 @@
    "family": "Rareview Capital LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 486983.0,
+   "net_assets": 465570.0,
    "expense_ratio": 0.0075,
    "turnover": 0.0,
    "top_holdings": [
     {
-     "symbol": "TDY",
-     "name": "Teledyne Technologies Inc",
-     "weight": 0.0675831
+     "symbol": "TSLA",
+     "name": "Tesla Inc",
+     "weight": 0.0604293
     },
     {
      "symbol": "ADI",
      "name": "Analog Devices Inc",
-     "weight": 0.0633817
+     "weight": 0.0557683
     },
     {
      "symbol": "CGNX",
      "name": "Cognex Corp",
-     "weight": 0.059264496
-    },
-    {
-     "symbol": "TSLA",
-     "name": "Tesla Inc",
-     "weight": 0.055827096
+     "weight": 0.0550144
     },
     {
      "symbol": "QCOM",
      "name": "Qualcomm Inc",
-     "weight": 0.0487283
+     "weight": 0.0528064
     },
     {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "weight": 0.047065
-    },
-    {
-     "symbol": "ROK",
-     "name": "Rockwell Automation Inc",
-     "weight": 0.0429951
+     "symbol": "TDY",
+     "name": "Teledyne Technologies Inc",
+     "weight": 0.048770398
     },
     {
      "symbol": "GOOGL",
      "name": "Alphabet Inc Class A",
-     "weight": 0.040225
+     "weight": 0.044377998
     },
     {
      "symbol": "SYM",
      "name": "Symbotic Inc Ordinary Shares - Class A",
-     "weight": 0.040034
+     "weight": 0.0441503
     },
     {
      "symbol": "AMZN",
      "name": "Amazon.com Inc",
-     "weight": 0.038496003
+     "weight": 0.0433491
+    },
+    {
+     "symbol": "ROK",
+     "name": "Rockwell Automation Inc",
+     "weight": 0.040795203
+    },
+    {
+     "symbol": "APH",
+     "name": "Amphenol Corp Class A",
+     "weight": 0.040187404
     }
    ],
    "asset_classes": {
-    "cash": 0.015,
-    "stock": 0.96819997,
+    "cash": 0.005,
+    "stock": 0.9468,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0168
+    "other": 0.0482
    },
    "sectors": {
-    "consumer_cyclical": 0.097399995,
-    "basic_materials": 0.0150999995,
-    "technology": 0.65809995,
-    "communication_services": 0.041500002,
-    "industrials": 0.1878
+    "consumer_cyclical": 0.1096,
+    "basic_materials": 0.0152,
+    "technology": 0.6287,
+    "communication_services": 0.0469,
+    "industrials": 0.1996
    },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets in Humanoid Robotics Companies. Humanoid Robotics Companies are issuers that derive at least 50% of their revenue from, or commit at least 50% of their assets to, one or more of the following activities: (1) the manufacture of humanoid robotics; or (2) development, production or supply of critical hardware software or other enabling technology essential to humanoid robots. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "HOLA": {
    "name": "JPMorgan International Hedged Equity Laddered Overlay ETF",
@@ -169429,19 +169458,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 2010912.0,
+   "net_assets": 2005680.0,
    "expense_ratio": 0.0002,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0092,
+    "cash": 0.0075,
     "stock": 0.0,
-    "bond": 0.9803,
+    "bond": 0.98510003,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0106
+    "other": 0.0074
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated investment-grade corporate bonds of U.S. and foreign issuers that comprise the index. The index is weighted by market value and rebalanced monthly.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "IGBH": {
    "name": "iShares Interest Rate Hedged Long-Term Corporate Bond ETF",
@@ -204838,19 +204867,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 1509988.0,
+   "net_assets": 746579.0,
    "expense_ratio": 0.0002,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0095,
+    "cash": 0.001,
     "stock": 0.0,
-    "bond": 0.97720003,
+    "bond": 0.9943,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.013300001
+    "other": 0.0047
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated investment-grade corporate bonds of U.S. and foreign issuers with a remaining maturity of at least ten years that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "LINT": {
    "name": "Direxion Daily INTC Bull 2X ETF",
@@ -208392,19 +208421,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 254757.0,
+   "net_assets": 508782.0,
    "expense_ratio": 0.0005,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0238,
+    "cash": 0.028299998,
     "stock": 0.0,
-    "bond": 0.96300006,
+    "bond": 0.96620005,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.013099999
+    "other": 0.0055
    },
    "description": "The fund invests at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated U.S. Treasury bond with a remaining maturity of at least twenty years that comprise the index. The index consists of U.S. domestic sovereign bonds eligible for the FTSE World Government Bond Index with a remaining maturity of at least twenty years. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "LTCC": {
    "name": "Canary Litecoin ETF",
@@ -218893,19 +218922,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 1000644.0,
+   "net_assets": 1000633.0,
    "expense_ratio": 0.001,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.97269994,
+    "cash": 0.96389997,
     "stock": 0.0,
-    "bond": 0.0287,
+    "bond": 0.0392,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": -0.0014
+    "other": -0.0031
    },
    "description": "Under normal circumstances, the fund invests at least 80% of the value of its net assets (plus any borrowings for investment purposes) in Money Market Securities.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "MMHI": {
    "name": "NYLIM MacKay Muni High Income ETF",
@@ -304601,77 +304630,62 @@
    "family": "Global X Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-14",
-   "net_assets": 1457268.0,
+   "net_assets": 2057493.0,
    "expense_ratio": 0.0075,
    "turnover": 0.0,
    "top_holdings": [
     {
-     "symbol": "SMR",
-     "name": "NuScale Power Corp Class A",
-     "weight": 0.2000757
-    },
-    {
      "symbol": "XE",
      "name": "X-Energy Inc Class A",
-     "weight": 0.1929567
+     "weight": 0.18111241
     },
     {
      "symbol": "OKLO",
      "name": "Oklo Inc Class A Shares",
-     "weight": 0.14672731
+     "weight": 0.1801115
+    },
+    {
+     "symbol": "SMR",
+     "name": "NuScale Power Corp Class A",
+     "weight": 0.1625363
     },
     {
      "symbol": "NNE",
      "name": "Nano Nuclear Energy Inc",
-     "weight": 0.1320949
+     "weight": 0.1415192
     },
     {
      "symbol": "IMSR",
      "name": "Terrestrial Energy Inc",
-     "weight": 0.093649596
+     "weight": 0.0888815
     },
     {
      "symbol": "GEV",
      "name": "GE Vernova Inc",
-     "weight": 0.070626706
+     "weight": 0.0727593
     },
     {
      "symbol": "FISN",
      "name": "Deep Fission Inc",
-     "weight": 0.051982697
-    },
-    {
-     "symbol": "BWXT",
-     "name": "BWX Technologies Inc",
-     "weight": 0.0345225
-    },
-    {
-     "symbol": "052690.KQ",
-     "name": "KEPCO Engineering & Construction Co Inc",
-     "weight": 0.0295084
-    },
-    {
-     "symbol": "STDN",
-     "name": "Standard Nuclear Inc Class A",
-     "weight": 0.0279954
+     "weight": 0.045939203
     }
    ],
    "asset_classes": {
-    "cash": 0.001,
-    "stock": 0.999,
+    "cash": 0.32119998,
+    "stock": 1.0096,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0
+    "other": -0.3309
    },
    "sectors": {
-    "basic_materials": 0.027999999,
-    "utilities": 0.24059999,
-    "industrials": 0.7125,
-    "energy": 0.0189
+    "basic_materials": 0.022,
+    "utilities": 0.26639998,
+    "industrials": 0.6911,
+    "energy": 0.020499999
    },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in SMR Companies and/or derivative instruments that provide economic exposure to SMR Companies. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "SMST": {
    "name": "Defiance Daily Target 2X Short MSTR ETF",
@@ -315654,19 +315668,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 253152.0,
+   "net_assets": 252861.0,
    "expense_ratio": 0.0005,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0148,
+    "cash": 0.012999999,
     "stock": 0.0,
-    "bond": 0.9725,
+    "bond": 0.9832,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0127
+    "other": 0.0038
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated U.S. Treasury bonds with a remaining maturity of at least seven years and less than ten years that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "SVXY": {
    "name": "ProShares Short VIX Short-Term Futures ETF",
@@ -329971,19 +329985,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 254706.0,
+   "net_assets": 253660.0,
    "expense_ratio": 0.0002,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0186,
+    "cash": 0.0117,
     "stock": 0.0,
-    "bond": 0.96940005,
+    "bond": 0.9853,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0119
+    "other": 0.003
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated U.S. Treasury bonds with a remaining maturity of at least ten years and less than twenty years that comprise the index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "TNUK": {
    "name": "Tortoise Nuclear Renaissance ETF",
@@ -337280,19 +337294,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 252430.0,
+   "net_assets": 248606.0,
    "expense_ratio": 0.0002,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0387,
+    "cash": 0.0372,
     "stock": 0.0,
-    "bond": 0.9607,
+    "bond": 0.96620005,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0007
+    "other": -0.0034
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in inflation-protected U.S. Treasury bonds (\"TIPS\") that comprise the index. The index comprises U.S. government inflation-linked securities eligible for the FTSE World Inflation-Linked Securities 0+ Years Index. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "TTXD": {
    "name": "Direxion Daily Technology Top 5 Bear 2X ETF",
@@ -339644,19 +339658,19 @@
    "family": "Corgi Funds",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-15",
-   "net_assets": 252025.0,
+   "net_assets": 251488.0,
    "expense_ratio": 0.0002,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.051599998,
+    "cash": 0.045700002,
     "stock": 0.0,
-    "bond": 0.9406,
+    "bond": 0.9505,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.0078
+    "other": 0.0038
    },
    "description": "Under normal circumstances, at least 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated U.S. Treasury bonds that comprise the index. The index comprises the U.S. domestic sovereign component of the FTSE World Government Bond 0+ Years Index. It includes eligible fixed-rate U.S. Treasury bonds through the final month before maturity; a one-month minimum remaining maturity applies. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "UBEW": {
    "name": "Roundhill UBER WeeklyPay ETF",
@@ -370795,11 +370809,84 @@
    "family": "William Blair",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-14",
-   "net_assets": 9105944.0,
+   "net_assets": 8554941.0,
    "expense_ratio": 0.0064999997,
    "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "TSM",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     "weight": 0.193039
+    },
+    {
+     "symbol": "SMSN",
+     "name": "Samsung Electronics Co Ltd DR",
+     "weight": 0.050013598
+    },
+    {
+     "symbol": "INDA",
+     "name": "iShares MSCI India ETF",
+     "weight": 0.048603702
+    },
+    {
+     "symbol": "402340.KQ",
+     "name": "SK Square",
+     "weight": 0.0476205
+    },
+    {
+     "symbol": "EPI",
+     "name": "WisdomTree India Earnings ETF",
+     "weight": 0.0391229
+    },
+    {
+     "symbol": "SMIN",
+     "name": "iShares MSCI India Small-Cap ETF",
+     "weight": 0.0381153
+    },
+    {
+     "symbol": "2454.TW",
+     "name": "MediaTek Inc",
+     "weight": 0.0263306
+    },
+    {
+     "symbol": "00939",
+     "name": "China Construction Bank Corp Class H",
+     "weight": 0.0182678
+    },
+    {
+     "symbol": "EUROB.AT",
+     "name": "Eurobank SA",
+     "weight": 0.0179197
+    },
+    {
+     "symbol": "TCEHY",
+     "name": "Tencent Holdings Ltd ADR",
+     "weight": 0.0168226
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.0004,
+    "stock": 0.97110003,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.028499998
+   },
+   "sectors": {
+    "realestate": 0.0022,
+    "consumer_cyclical": 0.0469,
+    "basic_materials": 0.0257,
+    "consumer_defensive": 0.0353,
+    "technology": 0.35509998,
+    "communication_services": 0.028499998,
+    "financial_services": 0.37330002,
+    "utilities": 0.009,
+    "industrials": 0.0467,
+    "energy": 0.033099998,
+    "healthcare": 0.044299997
+   },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in emerging markets equity securities. It is non-diversified.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "WBIE": {
    "name": "William Blair International Equity ETF",
@@ -370808,11 +370895,83 @@
    "family": "William Blair",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-14",
-   "net_assets": 4802458.0,
+   "net_assets": 5087374.0,
    "expense_ratio": 0.0055,
    "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "TSM",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     "weight": 0.049282
+    },
+    {
+     "symbol": "SMFG",
+     "name": "Sumitomo Mitsui Financial Group Inc ADR",
+     "weight": 0.0369611
+    },
+    {
+     "symbol": "ASML",
+     "name": "ASML Holding NV ADR",
+     "weight": 0.0366447
+    },
+    {
+     "symbol": "ARGX",
+     "name": "argenx SE ADR",
+     "weight": 0.0333395
+    },
+    {
+     "symbol": "BBVA",
+     "name": "Banco Bilbao Vizcaya Argentaria SA ADR",
+     "weight": 0.0302059
+    },
+    {
+     "symbol": "TEVA.TA",
+     "name": "Teva Pharmaceutical Industries Ltd",
+     "weight": 0.0257087
+    },
+    {
+     "symbol": "SMSN",
+     "name": "Samsung Electronics Co Ltd DR",
+     "weight": 0.0256689
+    },
+    {
+     "symbol": "SAF.PA",
+     "name": "Safran SA",
+     "weight": 0.02513
+    },
+    {
+     "symbol": "9983.T",
+     "name": "Fast Retailing Co Ltd",
+     "weight": 0.024686001
+    },
+    {
+     "symbol": "BCS",
+     "name": "Barclays PLC ADR",
+     "weight": 0.024154501
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.0,
+    "stock": 1.0,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "consumer_cyclical": 0.0554,
+    "basic_materials": 0.0539,
+    "consumer_defensive": 0.0382,
+    "technology": 0.1529,
+    "communication_services": 0.030299999,
+    "financial_services": 0.2548,
+    "utilities": 0.056799997,
+    "industrials": 0.1495,
+    "energy": 0.042,
+    "healthcare": 0.16620001
+   },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in equity securities, including common stocks and other forms of equity investments.",
-   "fetched": "2026-11-17"
+   "fetched": "2026-12-17"
   },
   "WBIF": {
    "name": "WBI BullBear Value 3000 ETF",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16",
+"updated": "2026-12-17",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -916,7 +916,6 @@
 "ABG": "Asbury Automotive Group",
 "ABM": "ABM Industries, Inc.",
 "ABR": "Arbor Realty Trust",
-"ACA": "Arcosa, Inc.",
 "ACAD": "Acadia Pharmaceuticals",
 "ACHC": "Acadia Healthcare",
 "ACIW": "ACI Worldwide",
@@ -1152,6 +1151,7 @@
 "HCSG": "Healthcare Services Group, Inc.",
 "HE": "Hawaiian Electric Industries, Inc.",
 "HFWA": "Heritage Financial Corporation",
+"HHH": "Howard Hughes Holdings",
 "HIW": "Highwoods Properties",
 "HLIT": "Harmonic Inc.",
 "HLX": "Helix Energy Solutions Group, Inc.",
@@ -1819,8 +1819,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-16",
-"sp400": "2026-12-16",
-"sp600": "2026-12-16"
+"sp500": "2026-12-17",
+"sp400": "2026-12-17",
+"sp600": "2026-12-17"
 }
 }
