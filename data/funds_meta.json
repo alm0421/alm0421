@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T03:00:50+00:00",
+ "updated_utc": "2026-12-18T02:00:52+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -62245,6 +62245,102 @@
    "description": "The fund generally invests substantially all, but at least 80%, of its total assets in the securities comprising the index and in depositary receipts based on securities comprising the index. The index is a free float-adjusted market capitalization index that is designed to measure the combined equity market performance of large- and mid-cap securities in developed and emerging market countries excluding the United States.",
    "fetched": "2026-12-01"
   },
+  "CWPD": {
+   "name": "CWP Premium Dividend ETF",
+   "quote_type": "ETF",
+   "category": "Derivative Income",
+   "family": "Capital Wealth Planning, LLC",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "expense_ratio": 0.005,
+   "turnover": 0.0,
+   "net_assets": 504775.53,
+   "top_holdings": [
+    {
+     "symbol": "SPY",
+     "name": "State Street\u00ae SPDR\u00ae S&P 500\u00ae ETF",
+     "weight": 0.78970164
+    },
+    {
+     "symbol": "QQQ",
+     "name": "Invesco QQQ Trust",
+     "weight": 0.18966909
+    },
+    {
+     "symbol": "FGXXX",
+     "name": "First American Government Obligs X",
+     "weight": 0.0255949
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.026700001,
+    "stock": 0.97330004,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "realestate": 0.0154,
+    "consumer_cyclical": 0.1037,
+    "basic_materials": 0.0155,
+    "consumer_defensive": 0.0572,
+    "technology": 0.39360002,
+    "communication_services": 0.0954,
+    "financial_services": 0.1016,
+    "utilities": 0.0199,
+    "industrials": 0.072399996,
+    "energy": 0.0296,
+    "healthcare": 0.095699996
+   },
+   "description": "Under normal circumstances, the fund will invest at least 80% of its assets in dividend paying U.S. equity index ETFs that focus on U.S. large- and mega-capitalization companies. It is non-diversified.",
+   "fetched": "2026-12-18"
+  },
+  "CWPG": {
+   "name": "CWP Premium Growth ETF",
+   "quote_type": "ETF",
+   "category": "Derivative Income",
+   "family": "Capital Wealth Planning, LLC",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 1459001.0,
+   "expense_ratio": 0.0054,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "QQQ",
+     "name": "Invesco QQQ Trust",
+     "weight": 0.9864769
+    },
+    {
+     "symbol": "FGXXX",
+     "name": "First American Government Obligs X",
+     "weight": 0.0308288
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.031400003,
+    "stock": 0.96860003,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "consumer_cyclical": 0.121400006,
+    "basic_materials": 0.0117999995,
+    "consumer_defensive": 0.076799996,
+    "technology": 0.54330003,
+    "communication_services": 0.120900005,
+    "financial_services": 0.0023999999,
+    "utilities": 0.0121,
+    "industrials": 0.0537,
+    "energy": 0.0047,
+    "healthcare": 0.0529
+   },
+   "description": "Under normal circumstances, the fund will invest at least 80% of its assets (plus the amount of borrowings for investment purposes) in growth-oriented U.S. equity index ETFs (\u201cunderlying funds\u201d) that focus on U.S. large- and mega-capitalization companies. It is non-diversified.",
+   "fetched": "2026-12-18"
+  },
   "CWS": {
    "name": "AdvisorShares Focused Equity ETF",
    "quote_type": "ETF",
@@ -63398,9 +63494,24 @@
    "fetched": "2026-09-30"
   },
   "DAU": {
-   "name": "GraniteShares ETF Trust - GraniteShares Autocallable AMD ETF",
+   "name": "Graniteshares Autocallable AMD ETF",
    "quote_type": "ETF",
-   "fetched": "2026-11-18"
+   "family": "Graniteshares",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 472861.0,
+   "expense_ratio": 0.011,
+   "turnover": 0.0,
+   "asset_classes": {
+    "cash": 1.0597,
+    "stock": 0.0,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": -0.059699997
+   },
+   "description": "The fund is an actively managed exchange-traded fund that seeks current income by getting exposure to a portfolio of autocallables that reference the price of the common stock of Advanced Micro Devices, Inc. (NASDAQ: AMD). The fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in derivatives contracts that utilize the autocallable on the underlying asset as their reference asset. The fund is non-diversified.",
+   "fetched": "2026-12-18"
   },
   "DAUG": {
    "name": "FT Vest U.S. Equity Deep Buffer ETF - August",
@@ -81206,6 +81317,26 @@
    },
    "description": "Under normal market conditions, the fund will invest substantially all of its assets in FLexible EXchange\u00ae Options that reference the price performance of the Invesco QQQ TrustSM, Series 1. It is non-diversified.",
    "fetched": "2026-12-02"
+  },
+  "DRAC": {
+   "name": "GraniteShares Autocallable DRAM ETF",
+   "quote_type": "ETF",
+   "family": "Graniteshares",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 248605.0,
+   "expense_ratio": 0.0107,
+   "turnover": 0.0,
+   "asset_classes": {
+    "cash": 0.2155,
+    "stock": 0.0,
+    "bond": 0.79080003,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": -0.0064
+   },
+   "description": "The fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks current income by getting exposure to a portfolio of autocallables that reference the price of shares of the Roundhill Memory ETF (CBOE: DRAM). The fund will invest at least 80% of its net assets in derivatives contracts that utilize the autocallable on the underlying asset as their reference asset. The fund is non-diversified.",
+   "fetched": "2026-12-18"
   },
   "DRAI": {
    "name": "Draco Evolution AI ETF",
@@ -194536,6 +194667,12 @@
    "description": "The fund seeks to provide capital appreciation through participation in the broad equity markets. Under normal circumstances, the fund invests at least 80% of its assets in equity securities of large, well-established, U.S. companies. In implementing its strategy, the fund primarily invests in the common stocks of U.S. companies. It is non-diversified.",
    "fetched": "2026-12-03"
   },
+  "JUSE": {
+   "name": "J.P. Morgan Exchange-Traded Fund Trust - JPMorgan U.S. Analyst ETF",
+   "quote_type": "EQUITY",
+   "description": "J.P. Morgan Exchange-Traded Fund Trust - JPMorgan U.S. Analyst ETF is an exchange traded fund launched and managed by J.P. Morgan Investment Management Inc. It invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. It invests in growth and value stocks of large-cap companies within the market capitalizations of the S&P 500 Index. It invests in stocks of companies that are deemed socially conscious in their business dealings and directly promote environmental responsibility. It employs fundamental analysis with bottom-up st",
+   "fetched": "2026-12-18"
+  },
   "JUSRX": {
    "name": "JPMorgan US Equity R5",
    "quote_type": "MUTUALFUND",
@@ -213038,6 +213175,26 @@
    },
    "description": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index measures the performance of the mid-capitalization value segment of the U.S. equity market. It may purchase a subset of the securities in the index in an effort to hold a portfolio of securities with generally the same risk and return characteristics of the index.",
    "fetched": "2026-12-03"
+  },
+  "MEA": {
+   "name": "Graniteshares Autocallable Meta ETF",
+   "quote_type": "ETF",
+   "family": "Graniteshares",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 500502.0,
+   "expense_ratio": 0.011,
+   "turnover": 0.0,
+   "asset_classes": {
+    "cash": 0.9999,
+    "stock": 0.0,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0001
+   },
+   "description": "The fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in derivatives contracts that utilize the autocallable on the Underlying Asset as their reference asset. It is non-diversified.",
+   "fetched": "2026-12-18"
   },
   "MEAR": {
    "name": "iShares Short Maturity Municipal Bond Active ETF",
@@ -232916,15 +233073,23 @@
   "NTCR": {
    "name": "Nuveen Technology & Infrastructure Credit ETF",
    "quote_type": "ETF",
-   "category": "Corporate Bond",
+   "category": "Multisector Bond",
    "family": "Nuveen",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-11-16",
+   "net_assets": 25137348.0,
    "expense_ratio": 0.0047999998,
    "turnover": 0.0,
-   "net_assets": 0.0,
+   "asset_classes": {
+    "cash": 0.0,
+    "stock": 0.0,
+    "bond": 1.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
    "description": "Under normal market conditions, the fund invests at least 80% of the sum of its net assets and the amount of any borrowings for investment purposes in credit and credit-related instruments of issuers in, or economically tied to, the technology or infrastructure sectors. It is non-diversified.",
-   "fetched": "2026-11-18"
+   "fetched": "2026-12-18"
   },
   "NTRL": {
    "name": "First Trust Equity Market Neutral ETF",
@@ -247195,6 +247360,87 @@
    "description": "The fund manager will pursue its investment objective by seeking to outperform, after taking into account fees and expenses, the broader high yield market over a complete credit cycle. The \u201ccredit cycle\u201d is a cyclical event that generally occurs over a several year timeframe as access to credit increases or decreases for borrowers.",
    "fetched": "2026-12-05"
   },
+  "PCHX": {
+   "name": "State Street SPDR NASDAQ Mypaycheck ETF",
+   "quote_type": "ETF",
+   "category": "Global Moderate Allocation",
+   "family": "State Street Investment Management",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 3146158.0,
+   "expense_ratio": 0.0034999999,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "SPHY",
+     "name": "State Street SPDR Port Hi Yld Bd Idx ETF",
+     "weight": 0.15241641
+    },
+    {
+     "symbol": "EMHC",
+     "name": "State Street\u00ae SPDR\u00ae Blmbg EM USD Bd ETF",
+     "weight": 0.1522654
+    },
+    {
+     "symbol": "SPYM",
+     "name": "State Street\u00ae SPDR\u00ae Port S&P 500\u00ae ETF",
+     "weight": 0.1492509
+    },
+    {
+     "symbol": "SPAB",
+     "name": "State Street\u00ae SPDR\u00ae Port Aggt Bd Idx ETF",
+     "weight": 0.1025449
+    },
+    {
+     "symbol": "CWI",
+     "name": "State Street\u00ae SPDR\u00ae MSCI ACWI ex-US ETF",
+     "weight": 0.0997907
+    },
+    {
+     "symbol": "CERY",
+     "name": "State StreetSPDRBbgEnhRlYldCmdStrNoK1ETF",
+     "weight": 0.0925916
+    },
+    {
+     "symbol": "RWR",
+     "name": "State Street\u00ae SPDR\u00ae Dow Jones\u00ae REIT ETF",
+     "weight": 0.0524675
+    },
+    {
+     "symbol": "SPTL",
+     "name": "State Street SPDR Port L/T Trs Idx ETF",
+     "weight": 0.0511549
+    },
+    {
+     "symbol": "TIPX",
+     "name": "State Street\u00ae SPDR\u00ae Blmbg 1-10 YrTIPSETF",
+     "weight": 0.0508014
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.092,
+    "stock": 0.2997,
+    "bond": 0.5041,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.1042
+   },
+   "sectors": {
+    "realestate": 0.1884,
+    "consumer_cyclical": 0.074200004,
+    "basic_materials": 0.0286,
+    "consumer_defensive": 0.0444,
+    "technology": 0.2384,
+    "communication_services": 0.060500003,
+    "financial_services": 0.1471,
+    "utilities": 0.0208,
+    "industrials": 0.0833,
+    "energy": 0.0352,
+    "healthcare": 0.0791
+   },
+   "description": "Under normal circumstances, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track.",
+   "fetched": "2026-12-18"
+  },
   "PCI": {
    "name": "PGIM Corporate Bond 5-10 Year ETF",
    "quote_type": "ETF",
@@ -252603,6 +252849,85 @@
    },
    "description": "The fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its investment objective by investing, under normal circumstances, at least 80% of its total assets in instruments that derive their value from the performance of commodities. The fund is non-diversified.",
    "fetched": "2026-12-05"
+  },
+  "PIVT": {
+   "name": "Vaneck Pivotal Trends ETF",
+   "quote_type": "ETF",
+   "category": "Global Large-Stock Growth",
+   "family": "VanEck",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 1196368.0,
+   "expense_ratio": 0.0050999997,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "PIT",
+     "name": "VanEck Commodity Strategy ETF",
+     "weight": 0.0498594
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "weight": 0.049031302
+    },
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "weight": 0.0378572
+    },
+    {
+     "symbol": "MSFT",
+     "name": "Microsoft Corp",
+     "weight": 0.036612
+    },
+    {
+     "symbol": "AMZN",
+     "name": "Amazon.com Inc",
+     "weight": 0.0261715
+    },
+    {
+     "symbol": "LLY",
+     "name": "Eli Lilly and Co",
+     "weight": 0.0211572
+    },
+    {
+     "symbol": "BRK-B",
+     "name": "Berkshire Hathaway Inc Class B",
+     "weight": 0.0205916
+    },
+    {
+     "symbol": "TSLA",
+     "name": "Tesla Inc",
+     "weight": 0.0195845
+    },
+    {
+     "symbol": "META",
+     "name": "Meta Platforms Inc Class A",
+     "weight": 0.0180523
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.041300002,
+    "stock": 0.95,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0087
+   },
+   "sectors": {
+    "consumer_cyclical": 0.0712,
+    "basic_materials": 0.0304,
+    "consumer_defensive": 0.0482,
+    "technology": 0.4813,
+    "communication_services": 0.075100005,
+    "financial_services": 0.0806,
+    "industrials": 0.031400003,
+    "energy": 0.1142,
+    "healthcare": 0.0677
+   },
+   "description": "Under normal market circumstances, the Advisor expects to invest the majority of its net assets in equity securities selected by the Adviser from a broad global universe encompassing both U.S. and international markets, including developed and emerging market countries. It is non-diversified.",
+   "fetched": "2026-12-18"
   },
   "PIZ": {
    "name": "Invesco Dorsey Wright Developed Markets Momentum ETF",
@@ -299766,6 +300091,43 @@
    },
    "description": "The index tracks the performance of the equity securities (or corresponding American Depositary Receipts (\u201cADRs\u201d) or Global Depositary Receipts (\u201cGDRs\u201d)) of companies actively engaged in silver mining industry (\u201cSilver Companies\u201d). The fund invests at least 80% of its total assets in the component securities of the index and in ADRs and GDRs based on the component securities in the index. The fund is non-diversified.",
    "fetched": "2026-12-08"
+  },
+  "SIMI": {
+   "name": "American Beacon Sim High Income ETF",
+   "quote_type": "ETF",
+   "category": "High Yield Bond",
+   "family": "American Beacon Advisors Inc",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 109948224.0,
+   "expense_ratio": 0.0058999998,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "AGNC",
+     "name": "AGNC Investment Corp",
+     "weight": 0.0383614
+    },
+    {
+     "symbol": "NLY",
+     "name": "Annaly Capital Management Inc",
+     "weight": 0.0373137
+    }
+   ],
+   "asset_classes": {
+    "cash": -0.0858,
+    "stock": 0.1807,
+    "bond": 0.77769995,
+    "preferred": 0.0467,
+    "convertible": 0.080699995,
+    "other": 0.0
+   },
+   "sectors": {
+    "realestate": 0.5381,
+    "energy": 0.4619
+   },
+   "description": "The fund seeks to maximize current income by investing in a diversified portfolio of debt securities that are generally rated below investment grade (such as Ba or lower by Moody\u2019s Investors Service, Inc. or BB or lower by S&P Global Ratings or Fitch, Inc.) or, if unrated, are deemed to be below investment grade by the fund\u2019s sub-advisor, Strategic Income Management, LLC (\u201cSiM\u201d). These types of securities are commonly referred to as \u201chigh yield\u201d or having \u201cjunk\u201d status. It has no limitation on investments in unrated securities.",
+   "fetched": "2026-12-18"
   },
   "SIMS": {
    "name": "State Street SPDR S&P Kensho Intelligent Structures ETF",
@@ -388956,6 +389318,82 @@
    },
    "description": "The Trust\u2019s investment objective is for the Shares (based on ZEC per Share) to reflect the value of the ZEC held by the Trust, determined by reference to the index Price, less the Trust\u2019s expenses and other liabilities.",
    "fetched": "2026-12-08"
+  },
+  "ZDAY": {
+   "name": "Bitwise AI Cyber Defense ETF",
+   "quote_type": "ETF",
+   "category": "Technology",
+   "family": "Bitwise Investments",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-16",
+   "net_assets": 5739641.0,
+   "expense_ratio": 0.0075,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "PANW",
+     "name": "Palo Alto Networks Inc",
+     "weight": 0.1418753
+    },
+    {
+     "symbol": "CRWD",
+     "name": "CrowdStrike Holdings Inc Class A",
+     "weight": 0.09933951
+    },
+    {
+     "symbol": "OKTA",
+     "name": "Okta Inc Class A",
+     "weight": 0.0925043
+    },
+    {
+     "symbol": "NET",
+     "name": "Cloudflare Inc",
+     "weight": 0.08507399
+    },
+    {
+     "symbol": "SAIL",
+     "name": "SailPoint Inc",
+     "weight": 0.065055296
+    },
+    {
+     "symbol": "ZS",
+     "name": "Zscaler Inc",
+     "weight": 0.0559024
+    },
+    {
+     "symbol": "NTSK",
+     "name": "Netskope Inc Ordinary Shares - Class A",
+     "weight": 0.0544148
+    },
+    {
+     "symbol": "S",
+     "name": "SentinelOne Inc Class A",
+     "weight": 0.048179597
+    },
+    {
+     "symbol": "QLYS",
+     "name": "Qualys Inc",
+     "weight": 0.0475287
+    },
+    {
+     "symbol": "CHKP",
+     "name": "Check Point Software Technologies Ltd",
+     "weight": 0.0473592
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.0002,
+    "stock": 0.9999,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "technology": 1.0
+   },
+   "description": "Under normal market conditions, the fund invests at least 80% of its net assets plus borrowings in the equity securities of AI Cyber Defense Companies, as defined by Bitwise Investment Manager, LLC, the fund\u2019s investment adviser (\u201cBIM\u201d or the \u201cAdviser\u201d). Artificial intelligence, or \u201cAI,\u201d is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy. The fund is non-diversified.",
+   "fetched": "2026-12-18"
   },
   "ZDEK": {
    "name": "Innovator Equity Defined Protection ETF - 1 Yr December",

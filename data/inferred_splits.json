@@ -4776,6 +4776,20 @@
     "why": "close 0.04 is 73% from the day before and 275% from the day after, which agree within 0.0%; replaced by their geometric mean 0.15"
    }
   },
+  "TTMX": {
+   "2026-12-02": {
+    "kind": "unapplied_split",
+    "ratio": 0.0625,
+    "applied": "applied",
+    "day_return_in_file": 14.634518,
+    "day_return_repaired": -0.022843,
+    "expected_from_reference": -0.079163,
+    "residual_sd": 0.073486,
+    "reference": "SOXX",
+    "volume_ratio_after": 0.0343,
+    "why": "a 1-for-16 split is booked on 2026-12-02 but the prices were never adjusted for it: earlier prices back-adjusted"
+   }
+  },
   "UBS": {
    "2014-11-26": {
     "kind": "bad_tick",
