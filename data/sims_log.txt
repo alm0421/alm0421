@@ -78,7 +78,7 @@ TIPSIM model: 657 months 1972-01..2026-11; real yield = Cleveland Fed 10-year re
 validate TIPSIM model vs TIP 2004-01..2026-10: monthly correlation 0.590, tracking error 5.04%/yr, CAGR model 3.55% vs fund 3.44%, volatility 5.4% vs 5.7%
 validate TIPSIM vs VIPSX 2000-07..2026-10: monthly correlation 0.613, tracking error 4.98%/yr, CAGR model 4.03% vs fund 3.92%, volatility 5.6% vs 5.7%
 drag TIPSIM: 0.20%/yr taken off the model before 2000-06-30 (hands over to VIPSX; expense ratio 0.20%; model beat the fund by 0.10%/yr on 2000-07..2026-10 (316 months); basis: expense ratio (the model did not beat the fund)); with the drag the model returns 3.82%/yr vs the fund's 3.92% on the overlap
-VWEHX fund history (for the SIMs): 8 quarter(s) matched to published returns (1980Q2 +13.47%->+13.20%, 1980Q3 -4.72%->-4.46%, 1982Q3 +14.04%->+13.44%, 1982Q4 +6.20%->+6.73%, 1983Q1 +8.95%->+8.42%, 1983Q4 +2.08%->+1.83%, 1987Q1 +5.00%->+6.29%, 1991Q1 +10.00%->+9.78%)
+VWEHX fund history (for the SIMs): 8 quarter(s) matched to published returns (1980Q2 +13.47%->+13.20%, 1980Q3 -4.73%->-4.46%, 1982Q3 +14.04%->+13.44%, 1982Q4 +6.20%->+6.73%, 1983Q1 +8.95%->+8.42%, 1983Q4 +2.08%->+1.83%, 1987Q1 +5.00%->+6.29%, 1991Q1 +10.00%->+9.78%)
 HYGSIM model choice vs VWEHX: 100% Baa 7-year par bond + 0% US stock market: tracking error 5.81%/yr (560 months); 80% Baa 7-year par bond + 20% US stock market: tracking error 4.84%/yr (560 months); 75% Baa 7-year par bond + 25% US stock market: tracking error 4.85%/yr (560 months); 70% Baa 7-year par bond + 30% US stock market: tracking error 4.97%/yr (560 months); 65% Baa 7-year par bond + 35% US stock market: tracking error 5.19%/yr (560 months) -> 80% Baa 7-year par bond + 20% US stock market
 validate HYGSIM vs VWEHX 1980-02..2026-09: monthly correlation 0.753, tracking error 4.84%/yr, CAGR model 9.67% vs fund 7.74%, volatility 5.8% vs 7.3%
 drag HYGSIM: 1.79%/yr taken off the model before 1980-01-03 (hands over to VWEHX; expense ratio 0.23%; model beat the fund by 1.79%/yr on 1980-02..2026-09 (560 months); basis: overlap gap); with the drag the model returns 7.74%/yr vs the fund's 7.74% on the overlap
@@ -126,13 +126,11 @@ validate IWCSIM vs IWC 2005-09..2026-09: monthly correlation 0.989, tracking err
 drag IWCSIM: 0.60%/yr taken off the model before 2005-08-17 (hands over to IWC; expense ratio 0.60%; model beat the fund by 0.52%/yr on 2005-09..2026-09 (253 months); basis: expense ratio (the model did not beat the fund)); with the drag the model returns 7.42%/yr vs the fund's 7.51% on the overlap
 DFSCX fund history (for the SIMs): 4 quarter(s) matched to published returns (1986Q4 +9.81%->+0.42%, 1987Q4 -28.39%->-28.51%, 2001Q2 +17.30%->+21.83%, 2001Q3 -14.31%->-17.50%)
 validate IWCSIM vs DFSCX 1986-02..2026-09: monthly correlation 0.968, tracking error 5.48%/yr, CAGR model 9.88% vs fund 10.86%, volatility 21.6% vs 20.2%
-World Bank market caps download failed (Expecting value: line 1 column 1 (char 0)); using world_market_caps.csv
 VTSIM model choice vs VT: World Bank year-end market caps, emerging markets x 0.5: tracking error 1.91%/yr (219 months); World Bank year-end market caps, emerging markets x 0.75: tracking error 2.05%/yr (219 months); World Bank year-end market caps, emerging markets x 1: tracking error 2.26%/yr (219 months) -> World Bank year-end market caps, emerging markets x 0.5
 VTSIM US weight among developed markets (World Bank year-end market caps): 1976: 63%, 1980: 52%, 1985: 50%, 1990: 30%, 1995: 37%, 2000: 46%, 2005: 48%, 2008: 40%
 validate VTSIM vs VT 2008-07..2026-09: monthly correlation 0.993, tracking error 1.91%/yr, CAGR model 8.77% vs fund 8.82%, volatility 16.3% vs 16.6%
 drag VTSIM: 0.06%/yr taken off the model before 2008-06-27 (hands over to VT; expense ratio 0.06%; model beat the fund by 0.00%/yr on 2008-07..2026-09 (219 months); basis: expense ratio (the model did not beat the fund)); with the drag the model returns 8.70%/yr vs the fund's 8.82% on the overlap
 validate VTSIM vs ACWI 2008-04..2026-09: monthly correlation 0.992, tracking error 2.12%/yr, CAGR model 8.58% vs fund 8.54%, volatility 16.3% vs 16.6%
-World Bank market caps download failed (Expecting value: line 1 column 1 (char 0)); using world_market_caps.csv
 French country index Japan.Dat: 612 months 1975-01..2025-12
 French country index Austrlia.Dat: 612 months 1975-01..2025-12
 French country index HongKong.Dat: 612 months 1975-01..2025-12
