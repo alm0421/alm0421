@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19T01:50:53+00:00",
+ "updated_utc": "2026-12-22T03:42:19+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -1081,6 +1081,92 @@
    },
    "description": "Under normal circumstances, at least 80% of the fund\u2019s net assets (plus the amount of any borrowings for investment purposes) will be invested in the equity securities of U.S. companies. The Sub-Adviser defines U.S. companies as companies whose securities are traded principally in the United States or that have their principal place of business in the United States. It is non-diversified.",
    "fetched": "2026-11-28"
+  },
+  "AAUD": {
+   "name": "Alpha Architect US Equity 5 ETF",
+   "quote_type": "ETF",
+   "category": "Large Blend",
+   "family": "Alpha Architect",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-19",
+   "net_assets": 282711136.0,
+   "expense_ratio": 0.0011,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "weight": 0.0364204
+    },
+    {
+     "symbol": "MSFT",
+     "name": "Microsoft Corp",
+     "weight": 0.033353
+    },
+    {
+     "symbol": "AAUB",
+     "name": "Alpha Architect US Equity 4 ETF",
+     "weight": 0.026912602
+    },
+    {
+     "symbol": "AMZN",
+     "name": "Amazon.com Inc",
+     "weight": 0.023692
+    },
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "weight": 0.0210632
+    },
+    {
+     "symbol": "GOOG",
+     "name": "Alphabet Inc Class C",
+     "weight": 0.0202587
+    },
+    {
+     "symbol": "SPY",
+     "name": "State Street\u00ae SPDR\u00ae S&P 500\u00ae ETF",
+     "weight": 0.019251699
+    },
+    {
+     "symbol": "IJH",
+     "name": "iShares Core S&P Mid-Cap ETF",
+     "weight": 0.0172879
+    },
+    {
+     "symbol": "APP",
+     "name": "AppLovin Corp Ordinary Shares - Class A",
+     "weight": 0.0135726
+    },
+    {
+     "symbol": "GOOGL",
+     "name": "Alphabet Inc Class A",
+     "weight": 0.0135443
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.00059999997,
+    "stock": 0.9965,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0001,
+    "other": 0.0029
+   },
+   "sectors": {
+    "realestate": 0.0121,
+    "consumer_cyclical": 0.0928,
+    "basic_materials": 0.026800001,
+    "consumer_defensive": 0.0539,
+    "technology": 0.3334,
+    "communication_services": 0.0907,
+    "financial_services": 0.1238,
+    "utilities": 0.0187,
+    "industrials": 0.0968,
+    "energy": 0.0396,
+    "healthcare": 0.1114
+   },
+   "description": "Under normal circumstances, at least 80% of the fund\u2019s net assets (plus the amount of any borrowings for investment purposes) will be invested in the equity securities of U.S. companies. The Sub-Adviser defines U.S. companies as companies whose securities are traded principally in the United States or that have their principal place of business in the United States. It is non-diversified.",
+   "fetched": "2026-12-22"
   },
   "AAUS": {
    "name": "Alpha Architect US Equity ETF",
@@ -7899,29 +7985,29 @@
    "family": "Allspring Global Investments",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 2578553344.0,
+   "net_assets": 2605208832.0,
    "expense_ratio": 0.0045,
    "turnover": 0.45,
    "top_holdings": [
     {
      "symbol": "WFFXX",
      "name": "Allspring Government MMkt Select",
-     "weight": 0.020503499
+     "weight": 0.0338323
     }
    ],
    "asset_classes": {
-    "cash": 0.026500002,
+    "cash": 0.0481,
     "stock": 0.0,
-    "bond": 0.9312,
-    "preferred": 0.0378,
-    "convertible": 0.0045,
+    "bond": 0.9174,
+    "preferred": 0.0335,
+    "convertible": 0.001,
     "other": 0.0
    },
    "sectors": {
     "communication_services": 1.0
    },
    "description": "The fund invests normally at least 80% of its net assets in below investment-grade corporate debt securities and up to 25% of its total assets in U.S. dollar-denominated debt securities of foreign issuers. It invests principally in below investment-grade debt securities (often called \"high-yield\" securities or \"junk bonds\") of corporate issuers. These include traditional corporate bonds as well as bank loans. These securities may have fixed, floating or variable rates.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "AHITX": {
    "name": "American Funds American High-Inc A",
@@ -8029,19 +8115,19 @@
    "family": "Allspring Global Investments",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 171553712.0,
+   "net_assets": 185657424.0,
    "expense_ratio": 0.005,
    "turnover": 0.35,
    "asset_classes": {
-    "cash": 0.0034999999,
+    "cash": -0.0185,
     "stock": 0.0,
-    "bond": 0.9965,
+    "bond": 1.0184,
     "preferred": 0.0,
     "convertible": 0.0,
     "other": 0.0
    },
    "description": "The fund invests at least 80% of the fund's net assets plus borrowings for investment purposes in municipal securities whose interest is exempt from federal income tax, but not necessarily federal alternative minimum tax (\"AMT\"). It invests up to 20% of the fund's total assets in securities whose interest is subject to federal AMT. At least 50% of the fund's total assets in municipal securities rated BBB and below or comparable unrated municipal securities.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "AIA": {
    "name": "iShares Asia 50 ETF",
@@ -8274,19 +8360,19 @@
    "family": "Defiance ETFs LLC",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-19",
-   "net_assets": 2012399.0,
+   "net_assets": 2020381.0,
    "expense_ratio": 0.0041,
    "turnover": 0.0,
    "asset_classes": {
-    "cash": 0.0057,
+    "cash": 0.0034,
     "stock": 0.0,
-    "bond": 0.9785,
+    "bond": 0.984,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.015800001
+    "other": 0.0126
    },
    "description": "Under normal circumstances, the fund will invest at least 80% of its net assets, plus borrowings for investment purposes, in the component securities that make up the index. It is non-diversified.",
-   "fetched": "2026-11-20"
+   "fetched": "2026-12-22"
   },
   "AIBU": {
    "name": "Direxion Daily AI And Big Data Bull 2X Shares",
@@ -13381,6 +13467,12 @@
    "description": "The fund invests 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated below-investment-grade corporate bonds of U.S. and Canadian issuers that were previously rated investment grade and subsequently downgraded that comprise the index. It is non-diversified.",
    "fetched": "2026-12-17"
   },
+  "ANGG": {
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
+   "quote_type": "EQUITY",
+   "description": "SEI Exchange Traded Funds - SEI Ang Research Enhanced U.S. Large Cap Growth ETF is an exchange traded fund launched and managed by SEI Investments Management Corporation. The fund invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. The fund invests in growth stocks of large-cap companies. It seeks to track the performance of the iSTOXX Ang Research Enhanced U.S. Large Cap Growth Index, by using full replication technique. The fund employs proprietary research to create its portfolio. SEI Exchange Traded Funds - SEI Ang ",
+   "fetched": "2026-12-22"
+  },
   "ANGL": {
    "name": "VanEck Fallen Angel High Yield Bond ETF",
    "quote_type": "ETF",
@@ -13491,6 +13583,12 @@
    },
    "description": "The fund seeks to provide investment results that, before fees and expenses, track the total return performance of the iSTOXX Ang Research Enhanced U.S. Large Cap Index (the \"underlying index\"), which is a rules-based equity index provided by STOXX Ltd. (the \"index provider\" or \"STOXX\"). It uses a \"passive\" or indexing approach to try to achieve its investment objective. It invests at least 80% of its total assets in the component securities of the underlying index.",
    "fetched": "2026-11-28"
+  },
+  "ANGV": {
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
+   "quote_type": "EQUITY",
+   "description": "SEI Exchange Traded Funds - SEI Ang Research Enhanced U.S. Large Cap Value ETF is an exchange traded fund launched and managed by SEI Investments Management Corporation. The fund invests in public equity markets of the United States. It invests in stocks of companies operating across diversified sectors. The fund invests in value stock of large-cap companies. It seeks to track the performance of the iSTOXX Ang Research Enhanced U.S. Large Cap Value Index, by using full replication technique. The fund employs proprietary research to create its portfolio. SEI Exchange Traded Funds - SEI Ang Rese",
+   "fetched": "2026-12-22"
   },
   "ANS": {
    "name": "GraniteShares 2x Short Anthropic Daily ETF",
@@ -19563,19 +19661,19 @@
    "family": "Allspring Global Investments",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 1824167808.0,
+   "net_assets": 1870266112.0,
    "expense_ratio": 0.0042,
    "turnover": 0.15,
    "asset_classes": {
-    "cash": 0.0239,
+    "cash": 0.0326,
     "stock": 0.0,
-    "bond": 0.976,
+    "bond": 0.9675,
     "preferred": 0.0,
     "convertible": 0.0,
     "other": 0.0
    },
    "description": "The fund normally invests at least 80% of the fund's net assets plus borrowings for investment purposes in municipal securities whose interest is exempt from regular federal income tax, but not necessarily the federal alternative minimum tax (AMT). It invests up to 35% of the fund's total assets in investment-grade municipal securities; up to 35% of the fund\u2019s total assets in investment-grade municipal securities; and up to 10% of the fund\u2019s total assets in inverse floaters.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "ASTN": {
    "name": "Defiance Daily Target 2X Short ASTS ETF",
@@ -50238,6 +50336,19 @@
    "description": "Under normal circumstances, the Fund invests at least 80% of its net assets (plus the amount of borrowings, if any, for investment purposes) directly or indirectly in the securities included in the Nasdaq Victory US Large Cap 500 Long/Cash Volatility Weighted Index (the \u201cIndex\u201d). The Index is an unmanaged, volatility weighted index maintained exclusively by Nasdaq, Inc. (the \u201cIndex Provider\u201d).",
    "fetched": "2026-12-01"
   },
+  "CGBI": {
+   "name": "Capital Group Multi-Asset Income Builder ETF Share Class",
+   "quote_type": "ETF",
+   "category": "Global Moderately Aggressive Allocation",
+   "family": "Capital Group",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-17",
+   "net_assets": 30087708.0,
+   "expense_ratio": 0.0034999999,
+   "turnover": 0.0,
+   "description": "The fund normally invests at least 90% of its assets in income-producing securities (with at least 50% of its assets in common stocks and other equity securities, including preferred stocks and convertible preferred stocks). In seeking to provide a level of current income that exceeds the average yield on U.S. stocks, the fund generally looks to the average yield on stocks of companies listed on the S&P 500 Index.",
+   "fetched": "2026-12-22"
+  },
   "CGBL": {
    "name": "Capital Group Core Balanced ETF",
    "quote_type": "ETF",
@@ -51301,6 +51412,19 @@
    },
    "description": "The fund invests primarily in common stocks of issuers outside of the United States that the investment adviser believes have the potential for growth, many of which have the potential to pay dividends. Under normal market conditions, the fund will invest at least 80% of its net assets in equity securities, and at least 80% of its net assets in securities outside the United States. The fund is non-diversified.",
    "fetched": "2026-12-01"
+  },
+  "CGMI": {
+   "name": "Capital Group Multi-Asset Income ETF",
+   "quote_type": "ETF",
+   "category": "Global Moderate Allocation",
+   "family": "Capital Group",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-17",
+   "net_assets": 26054740.0,
+   "expense_ratio": 0.0034999999,
+   "turnover": 0.0,
+   "description": "Normally the fund invests primarily in income-producing securities, including equity securities such as dividend-paying common stocks. Generally at least 60% of the fund\u2019s assets will be invested in common stocks and other equity securities, including preferred stocks and convertible preferred stocks. It is non-diversified.",
+   "fetched": "2026-12-22"
   },
   "CGMM": {
    "name": "Capital Group U.S. Small and Mid Cap ETF",
@@ -81507,6 +81631,11 @@
    },
    "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment objective. The index is a modified equal-weighted index that is designed to measure performance of the stocks comprising the S&P Total Market Index that are classified in the GICS regional banks sub-industry. The fund is non-diversified.",
    "fetched": "2026-11-26"
+  },
+  "DQDE": {
+   "quote_type": "EQUITY",
+   "description": "First Trust Exchange-Traded Fund VIII - FT Vest Nasdaq-100 Dual Directional Buffer ETF - December is an exchange traded fund launched and managed by First Trust Advisors LP. The fund is co-managed by Vest Financial LLC. It invests in public equity markets of global region. The fund invests through derivatives in stocks of companies operating across consumer discretionary, consumer staples, energy, health care, industrials, information technology, materials, real estate and utilities sectors sectors. It uses derivatives such as FLexible EXchange Options that reference the price performance of t",
+   "fetched": "2026-12-22"
   },
   "DQJN": {
    "name": "FT Vest NASDAQ-100 Dual Directional Buffer ETF - June",
@@ -146470,84 +146599,79 @@
    "family": "GMO",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 1421792384.0,
+   "net_assets": 1402866176.0,
    "expense_ratio": 0.0075,
    "turnover": 0.74,
    "top_holdings": [
     {
-     "symbol": "ASML",
-     "name": "ASML Holding NV ADR",
-     "weight": 0.0409947
-    },
-    {
-     "symbol": "BBVA.MC",
-     "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "weight": 0.030423
+     "symbol": "SAN.PA",
+     "name": "Sanofi SA",
+     "weight": 0.026519699
     },
     {
      "symbol": "TD",
      "name": "The Toronto-Dominion Bank",
-     "weight": 0.027635401
+     "weight": 0.024945801
     },
     {
-     "symbol": "6752.T",
-     "name": "Panasonic Holdings Corp",
-     "weight": 0.027038401
-    },
-    {
-     "symbol": "SAN.MC",
-     "name": "Banco Santander SA",
-     "weight": 0.025752
+     "symbol": "BBVA.MC",
+     "name": "Banco Bilbao Vizcaya Argentaria SA",
+     "weight": 0.024904799
     },
     {
      "symbol": "VOD",
      "name": "Vodafone Group PLC ADR",
-     "weight": 0.0244448
-    },
-    {
-     "symbol": "8015.T",
-     "name": "Toyota Tsusho Corp",
-     "weight": 0.0221135
-    },
-    {
-     "symbol": "SAN.PA",
-     "name": "Sanofi SA",
-     "weight": 0.0220966
-    },
-    {
-     "symbol": "UNI.MI",
-     "name": "Unipol Assicurazioni SpA",
-     "weight": 0.0211097
+     "weight": 0.0238853
     },
     {
      "symbol": "POW.TO",
      "name": "Power Corporation of Canada Shs Subord.Voting",
-     "weight": 0.020197202
+     "weight": 0.0235659
+    },
+    {
+     "symbol": "ASML",
+     "name": "ASML Holding NV ADR",
+     "weight": 0.0232704
+    },
+    {
+     "symbol": "TTE.PA",
+     "name": "TotalEnergies SE",
+     "weight": 0.0229249
+    },
+    {
+     "symbol": "EQNR.OL",
+     "name": "Equinor ASA",
+     "weight": 0.0226929
+    },
+    {
+     "symbol": "UNI.MI",
+     "name": "Unipol Assicurazioni SpA",
+     "weight": 0.0226163
     }
    ],
    "asset_classes": {
-    "cash": 0.0127,
-    "stock": 0.98260003,
-    "bond": 0.013300001,
+    "cash": 0.0176,
+    "stock": 0.98620003,
+    "bond": 0.0148,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": -0.0086
+    "other": -0.0188
    },
    "sectors": {
-    "realestate": 0.0023999999,
-    "consumer_cyclical": 0.0373,
-    "basic_materials": 0.0462,
-    "consumer_defensive": 0.0317,
-    "technology": 0.16309999,
-    "communication_services": 0.053600002,
-    "financial_services": 0.3109,
-    "utilities": 0.001,
-    "industrials": 0.22729999,
-    "energy": 0.0505,
-    "healthcare": 0.076
+    "realestate": 0.0025,
+    "consumer_cyclical": 0.039,
+    "basic_materials": 0.0358,
+    "consumer_defensive": 0.026500002,
+    "technology": 0.14220001,
+    "communication_services": 0.0657,
+    "financial_services": 0.3104,
+    "utilities": 0.0014,
+    "industrials": 0.2195,
+    "energy": 0.0722,
+    "healthcare": 0.0849
    },
    "description": "The adviser seeks to achieve the fund's investment objective by investing the fund\u2019s assets primarily in non-U.S. developed market equities. Under normal circumstances, the fund invests directly and indirectly at least 80% of its assets in equities. It also may invest in U.S. Treasury fund, in money market funds unaffiliated with GMO, and directly in the types of investments typically held by money market funds.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "GMIX": {
    "name": "iShares Macro AlphaBeta Active ETF",
@@ -148501,6 +148625,11 @@
    "description": "The fund normally invests at least 80% of its total assets in securities that comprise the fund\u2019s benchmark index. The index is composed of equity securities of companies in the alternative asset management industry. Alternative asset management companies are those with a significant portion of their revenue or operating assets from private equity and other alternative asset investing. The fund is non-diversified.",
    "fetched": "2026-12-03"
   },
+  "GQGG": {
+   "name": "GQG Global Equity ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-22"
+  },
   "GQGU": {
    "name": "GQG US Equity ETF",
    "quote_type": "ETF",
@@ -149818,6 +149947,11 @@
    },
    "description": "The fund invests, under normal circumstances, at least 80% of its net assets plus any borrowings for investment purposes (measured at the time of purchase) (\u201cNet Assets\u201d) in equity securities issued by small-cap companies. Small-cap companies are companies with relatively small market capitalizations. The fund is non-diversified.",
    "fetched": "2026-12-03"
+  },
+  "GSCZ": {
+   "name": "Goldman Sachs Securitized Income ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-22"
   },
   "GSEE": {
    "name": "Goldman Sachs MarketBeta Emerging Markets Equity ETF",
@@ -178185,6 +178319,82 @@
    "description": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus any borrowing for investment purposes), based on notional value, in futures contracts and futures-related instruments, including, but not limited to, forward contracts. The manager will follow a trend strategy by investing in futures contracts and futures-related instruments, such as forward contracts, in global markets across a wide range of asset classes, including, but not limited to, equities, fixed income, currencies and commodities. The fund is non-diversified.",
    "fetched": "2026-12-03"
   },
+  "ISMH": {
+   "name": "xETFs International Semiconductor ETF",
+   "quote_type": "ETF",
+   "category": "Technology",
+   "family": "xETFS",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-19",
+   "net_assets": 251018.0,
+   "expense_ratio": 0.0064999997,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "TSM",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     "weight": 0.1369773
+    },
+    {
+     "symbol": "005930.KQ",
+     "name": "Samsung Electronics Co Ltd",
+     "weight": 0.115986995
+    },
+    {
+     "symbol": "000660.KQ",
+     "name": "SK hynix Inc",
+     "weight": 0.100536406
+    },
+    {
+     "symbol": "ASML",
+     "name": "ASML Holding NV ADR",
+     "weight": 0.094482206
+    },
+    {
+     "symbol": "6857.T",
+     "name": "Advantest Corp",
+     "weight": 0.0703452
+    },
+    {
+     "symbol": "FGXXX",
+     "name": "First American Government Obligs X",
+     "weight": 0.060661703
+    },
+    {
+     "symbol": "2454.TW",
+     "name": "MediaTek Inc",
+     "weight": 0.0522145
+    },
+    {
+     "symbol": "8035.T",
+     "name": "Tokyo Electron Ltd",
+     "weight": 0.043551996
+    },
+    {
+     "symbol": "ARM",
+     "name": "ARM Holdings PLC ADR",
+     "weight": 0.0430454
+    },
+    {
+     "symbol": "NXPI",
+     "name": "NXP Semiconductors NV",
+     "weight": 0.0411191
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.060700003,
+    "stock": 0.9394,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "technology": 1.0
+   },
+   "description": "Under normal market conditions, the fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in securities that provide exposure to the index. It is non-diversified.",
+   "fetched": "2026-12-22"
+  },
   "ISPY": {
    "name": "ProShares S&P 500 High Income ETF",
    "quote_type": "ETF",
@@ -185456,6 +185666,11 @@
    },
    "description": "The fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in FLexible EXchange\u00ae Options (\u201cFLEX Options\u201d) that reference the SPDR\u00ae S&P 500\u00ae ETF Trust (the \u201cUnderlying ETF\u201d). The fund is non-diversified.",
    "fetched": "2026-12-03"
+  },
+  "JALL": {
+   "name": "Jpmorgan ALL Country Research Enhanced Equity ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-22"
   },
   "JAMRX": {
    "name": "Janus Henderson Research T",
@@ -223383,82 +223598,81 @@
    "family": "Maytech ETF",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-19",
-   "net_assets": 57346424.0,
+   "net_assets": 56711016.0,
    "expense_ratio": 0.0075,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "META",
      "name": "Meta Platforms Inc Class A",
-     "weight": 0.1004636
-    },
-    {
-     "symbol": "MA",
-     "name": "Mastercard Inc Class A",
-     "weight": 0.0859782
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "weight": 0.084009305
-    },
-    {
-     "symbol": "AMZN",
-     "name": "Amazon.com Inc",
-     "weight": 0.082818
-    },
-    {
-     "symbol": "AAPL",
-     "name": "Apple Inc",
-     "weight": 0.0810036
+     "weight": 0.10464189
     },
     {
      "symbol": "PANW",
      "name": "Palo Alto Networks Inc",
-     "weight": 0.080738895
+     "weight": 0.090143204
     },
     {
      "symbol": "ISRG",
      "name": "Intuitive Surgical Inc",
-     "weight": 0.0711222
+     "weight": 0.0713897
     },
     {
-     "symbol": "MELI",
-     "name": "MercadoLibre Inc",
-     "weight": 0.0693478
+     "symbol": "AMZN",
+     "name": "Amazon.com Inc",
+     "weight": 0.0683726
     },
     {
-     "symbol": "ASML",
-     "name": "ASML Holding NV ADR",
-     "weight": 0.0577248
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "weight": 0.063326895
     },
     {
      "symbol": "GOOGL",
      "name": "Alphabet Inc Class A",
-     "weight": 0.049681403
+     "weight": 0.0529884
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "weight": 0.049113404
+    },
+    {
+     "symbol": "MELI",
+     "name": "MercadoLibre Inc",
+     "weight": 0.047175497
+    },
+    {
+     "symbol": "BKNG",
+     "name": "Booking Holdings Inc",
+     "weight": 0.0452732
+    },
+    {
+     "symbol": "ASML",
+     "name": "ASML Holding NV ADR",
+     "weight": 0.044744402
     }
    ],
    "asset_classes": {
-    "cash": 0.0004,
-    "stock": 0.9997,
+    "cash": 0.0052,
+    "stock": 0.9953,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": -0.0002
+    "other": -0.0004
    },
    "sectors": {
-    "consumer_cyclical": 0.2031,
-    "consumer_defensive": 0.0029,
-    "technology": 0.35959998,
-    "communication_services": 0.17379999,
-    "financial_services": 0.103,
-    "utilities": 0.002,
-    "industrials": 0.014099999,
-    "energy": 0.0039,
-    "healthcare": 0.1375
+    "consumer_cyclical": 0.165,
+    "consumer_defensive": 0.0032,
+    "technology": 0.3087,
+    "communication_services": 0.18360001,
+    "financial_services": 0.0979,
+    "industrials": 0.0113,
+    "energy": 0.0101,
+    "healthcare": 0.2203
    },
    "description": "Under normal circumstances, the fund will invest at least 80% of the value of its assets, plus borrowings for investment purposes, in the equity securities of growth companies. As part of the 80%, the fund will invest at least 40% of its net assets, or if conditions are not favorable, invest at least 30% of its net assets, in equity securities of growth companies whose primary operations or principal trading market is in a foreign market, and that are not subject to the requirements of the U.S. securities laws, markets and accounting requirements, i.e., foreign securities. It is non-diversifie",
-   "fetched": "2026-11-20"
+   "fetched": "2026-12-22"
   },
   "MTGP": {
    "name": "WisdomTree Mortgage Plus Bond Fund",
@@ -255983,84 +256197,84 @@
    "family": "Primecap",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 53957840.0,
+   "net_assets": 111998400.0,
    "expense_ratio": 0.0068,
    "turnover": 0.0,
    "top_holdings": [
     {
      "symbol": "XMTR",
      "name": "Xometry Inc Ordinary Shares - Class A",
-     "weight": 0.0438659
-    },
-    {
-     "symbol": "GRAL",
-     "name": "GRAIL Inc",
-     "weight": 0.042985503
-    },
-    {
-     "symbol": "OLED",
-     "name": "Universal Display Corp",
-     "weight": 0.033671997
-    },
-    {
-     "symbol": "GKOS",
-     "name": "Glaukos Corp",
-     "weight": 0.0331094
+     "weight": 0.051963102
     },
     {
      "symbol": "BBIO",
      "name": "BridgeBio Pharma Inc",
-     "weight": 0.030359002
+     "weight": 0.035176698
+    },
+    {
+     "symbol": "GKOS",
+     "name": "Glaukos Corp",
+     "weight": 0.0350851
     },
     {
      "symbol": "ELAN",
      "name": "Elanco Animal Health Inc",
-     "weight": 0.0298476
+     "weight": 0.032695998
     },
     {
-     "symbol": "ENTG",
-     "name": "Entegris Inc",
-     "weight": 0.0291768
+     "symbol": "GRAL",
+     "name": "GRAIL Inc",
+     "weight": 0.0318581
     },
     {
-     "symbol": "MDB",
-     "name": "MongoDB Inc Class A",
-     "weight": 0.0262768
+     "symbol": "OLED",
+     "name": "Universal Display Corp",
+     "weight": 0.0310797
+    },
+    {
+     "symbol": "ACM",
+     "name": "AECOM",
+     "weight": 0.0277332
     },
     {
      "symbol": "BMRN",
      "name": "BioMarin Pharmaceutical Inc",
-     "weight": 0.0253319
+     "weight": 0.0270594
     },
     {
-     "symbol": "SEPN",
-     "name": "Septerna Inc",
-     "weight": 0.024889199
+     "symbol": "ENTG",
+     "name": "Entegris Inc",
+     "weight": 0.0265201
+    },
+    {
+     "symbol": "LASR",
+     "name": "nLight Inc",
+     "weight": 0.0257587
     }
    ],
    "asset_classes": {
-    "cash": -0.19590001,
-    "stock": 0.9964,
+    "cash": 0.0042,
+    "stock": 0.9959,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
-    "other": 0.19950001
+    "other": -0.0002
    },
    "sectors": {
-    "realestate": 0.027,
-    "consumer_cyclical": 0.0325,
-    "basic_materials": 0.0107,
-    "consumer_defensive": 0.052699998,
-    "technology": 0.24229999,
-    "communication_services": 0.030299999,
-    "financial_services": 0.0744,
-    "utilities": 0.005,
-    "industrials": 0.2074,
-    "energy": 0.0086,
-    "healthcare": 0.3091
+    "realestate": 0.0276,
+    "consumer_cyclical": 0.03,
+    "basic_materials": 0.011,
+    "consumer_defensive": 0.0543,
+    "technology": 0.22309999,
+    "communication_services": 0.0356,
+    "financial_services": 0.0689,
+    "utilities": 0.0066000004,
+    "industrials": 0.2184,
+    "energy": 0.0072000003,
+    "healthcare": 0.3174
    },
    "description": "The fund seeks long-term capital appreciation by investing primarily in stocks of mid- and small-capitalization companies. It invests in stocks that trade in the United States. The managers define mid-cap companies as those the market capitalization (number of shares outstanding multiplied by share price) of which falls within the range of either the S&P MidCap 400\u00ae Index or the Russell Midcap\u00ae Growth Index at the time of initial purchase. It is non-diversified.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "POMIX": {
    "name": "T. Rowe Price Total Equity Market Idx",
@@ -277141,78 +277355,78 @@
    "family": "BlackRock Fund Advisors",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 14079203.0,
+   "net_assets": 16763476.0,
    "expense_ratio": 0.0064999997,
    "turnover": 0.0,
    "top_holdings": [
     {
+     "symbol": "ANT",
+     "name": "Anthropic, PBC Ordinary Shares - Class A",
+     "weight": 0.0715273
+    },
+    {
      "symbol": "TSLA",
      "name": "Tesla Inc",
-     "weight": 0.058945198
-    },
-    {
-     "symbol": "AMD",
-     "name": "Advanced Micro Devices Inc",
-     "weight": 0.048009902
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "weight": 0.0463341
-    },
-    {
-     "symbol": "CGNX",
-     "name": "Cognex Corp",
-     "weight": 0.0451558
+     "weight": 0.058186997
     },
     {
      "symbol": "LECO",
      "name": "Lincoln Electric Holdings Inc",
-     "weight": 0.044939198
+     "weight": 0.0479595
+    },
+    {
+     "symbol": "AMD",
+     "name": "Advanced Micro Devices Inc",
+     "weight": 0.047298297
+    },
+    {
+     "symbol": "LSCC",
+     "name": "Lattice Semiconductor Corp",
+     "weight": 0.0446879
     },
     {
      "symbol": "SPCX",
      "name": "Space Exploration Technologies Corp Class A",
-     "weight": 0.0387813
+     "weight": 0.0434521
     },
     {
      "symbol": "G1A.DE",
      "name": "GEA Group AG",
-     "weight": 0.0367031
+     "weight": 0.0430972
     },
     {
-     "symbol": "6383.T",
-     "name": "Daifuku Co Ltd",
-     "weight": 0.0356746
-    },
-    {
-     "symbol": "3443.TW",
-     "name": "Global Unichip Corp",
-     "weight": 0.0331236
+     "symbol": "CGNX",
+     "name": "Cognex Corp",
+     "weight": 0.039316103
     },
     {
      "symbol": "METSO.HE",
      "name": "Metso Corp",
-     "weight": 0.0327149
+     "weight": 0.0334374
+    },
+    {
+     "symbol": "6383.T",
+     "name": "Daifuku Co Ltd",
+     "weight": 0.03145
     }
    ],
    "asset_classes": {
-    "cash": 0.0343,
-    "stock": 0.9657,
+    "cash": 0.00090000004,
+    "stock": 0.9991,
     "bond": 0.0,
     "preferred": 0.0,
     "convertible": 0.0,
     "other": 0.0
    },
    "sectors": {
-    "consumer_cyclical": 0.1113,
-    "technology": 0.5666,
-    "communication_services": 0.0104,
-    "industrials": 0.3043,
-    "healthcare": 0.0074
+    "consumer_cyclical": 0.1038,
+    "technology": 0.5628,
+    "communication_services": 0.0147,
+    "industrials": 0.3087,
+    "healthcare": 0.01
    },
    "description": "Under normal market conditions, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in equity securities issued by robotics companies and related technology companies and derivatives that provide investment exposure to such securities or to one or more market risk factors associated with such securities. It is non-diversified.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "RBUF": {
    "name": "Innovator U.S. Small Cap 10 Buffer ETF - Quarterly",
@@ -293556,8 +293770,24 @@
   },
   "SCIN": {
    "name": "Schwab International Bond ETF",
-   "quote_type": "EQUITY",
-   "fetched": "2026-11-21"
+   "quote_type": "ETF",
+   "category": "Global Bond-USD Hedged",
+   "family": "Schwab ETFs",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-10-21",
+   "net_assets": 25394114.0,
+   "expense_ratio": 0.00059999997,
+   "turnover": 0.0,
+   "asset_classes": {
+    "cash": 0.0116,
+    "stock": 0.0,
+    "bond": 0.9884,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "description": "The fund invests in normal circumstances primarily invests in securities that are included in the ICE Global Broad Market Excluding-USD RIC Capped Free-Float Index (USD Hedged). The index measures the performance of investment grade debt publicly issued in global and eurobond markets, including sovereign, quasi-government, corporate, securitized and collateralized securities.",
+   "fetched": "2026-12-22"
   },
   "SCIO": {
    "name": "First Trust Structured Credit Income Opportunities ETF",
@@ -324302,6 +324532,27 @@
    "description": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to track the performance of U.S. dollar denominated investment grade tax-exempt debt publicly issued by U.S. states and territories, and their political subdivisions, in the U.S. domestic market.",
    "fetched": "2026-11-26"
   },
+  "TFIX": {
+   "name": "T. Rowe Price Capital Appreciation Fixed Income ETF",
+   "quote_type": "ETF",
+   "category": "Multisector Bond",
+   "family": "T. Rowe Price",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-18",
+   "net_assets": 37654712.0,
+   "expense_ratio": 0.0037,
+   "turnover": 0.0,
+   "asset_classes": {
+    "cash": -0.0001,
+    "stock": 0.0,
+    "bond": 0.7986,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.2015
+   },
+   "description": "The fund normally invests at least 80% of its net assets in fixed income securities. It invests its assets in a variety of U.S. and non-U.S. debt securities across the following primary sectors: Below investment-grade corporate debt, Investment-grade corporate debt, including bonds issued by corporations located in the U.S. and other developed market countries; and Government debt, including bonds issued by the U.S. government and its agencies or by governments of other developed market countries and agency mortgage-backed securities.",
+   "fetched": "2026-12-22"
+  },
   "TFJL": {
    "name": "Innovator 20+ Year Treasury Bond 5 Floor ETF \u2013 Quarterly",
    "quote_type": "ETF",
@@ -328574,10 +328825,79 @@
    "family": "Thrivent",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 24431892.0,
+   "net_assets": 58164784.0,
+   "expense_ratio": 0.003,
    "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "weight": 0.0775386
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "weight": 0.0693713
+    },
+    {
+     "symbol": "MSFT",
+     "name": "Microsoft Corp",
+     "weight": 0.057678
+    },
+    {
+     "symbol": "AMZN",
+     "name": "Amazon.com Inc",
+     "weight": 0.0388942
+    },
+    {
+     "symbol": "GOOGL",
+     "name": "Alphabet Inc Class A",
+     "weight": 0.028717
+    },
+    {
+     "symbol": "AVGO",
+     "name": "Broadcom Inc",
+     "weight": 0.023166101
+    },
+    {
+     "symbol": "META",
+     "name": "Meta Platforms Inc Class A",
+     "weight": 0.0218457
+    },
+    {
+     "symbol": "MU",
+     "name": "Micron Technology Inc",
+     "weight": 0.0209519
+    },
+    {
+     "symbol": "GOOG",
+     "name": "Alphabet Inc Class C",
+     "weight": 0.0197659
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.009,
+    "stock": 0.9909,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
+   "sectors": {
+    "realestate": 0.0199,
+    "consumer_cyclical": 0.0746,
+    "basic_materials": 0.0272,
+    "consumer_defensive": 0.0145000005,
+    "technology": 0.3976,
+    "communication_services": 0.0806,
+    "financial_services": 0.1062,
+    "utilities": 0.019199999,
+    "industrials": 0.0874,
+    "energy": 0.045700002,
+    "healthcare": 0.1271
+   },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of any borrowing for investment purposes) in equity securities of large-capitalization companies. It is non-diversified.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "TLCI": {
    "name": "Touchstone International Equity ETF",
@@ -336612,10 +336932,19 @@
    "family": "Thrivent",
    "legal_type": "Exchange Traded Fund",
    "inception": "2026-10-20",
-   "net_assets": 59200188.0,
+   "net_assets": 256363312.0,
+   "expense_ratio": 0.004,
    "turnover": 0.0,
+   "asset_classes": {
+    "cash": 0.4065,
+    "stock": 0.0,
+    "bond": 0.59360003,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.0
+   },
    "description": "Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in securitized securities or investments that provide exposure to securitized securities. It is non-diversified.",
-   "fetched": "2026-11-21"
+   "fetched": "2026-12-22"
   },
   "TSII": {
    "name": "REX TSLA Enhanced Growth & Income ETF",
@@ -388381,6 +388710,47 @@
    },
    "description": "Under normal market conditions, the fund will pursue an enhanced equity income strategy by investing primarily in dividend-paying equity securities and \u201cenhancing\u201d income through the employment of an options overlay by writing (selling) U.S. exchange-traded call options based upon U.S. large capitalization equity indices (such as the S&P 500\u00ae Index).",
    "fetched": "2026-12-09"
+  },
+  "YLDS": {
+   "name": "Harbor Arena Structured Income ETF",
+   "quote_type": "ETF",
+   "category": "Derivative Income",
+   "family": "Harbor Capital Advisors Inc",
+   "legal_type": "Exchange Traded Fund",
+   "inception": "2026-11-19",
+   "net_assets": 20244440.0,
+   "expense_ratio": 0.0069,
+   "turnover": 0.0,
+   "top_holdings": [
+    {
+     "symbol": "BOXX",
+     "name": "Alpha Architect 1-3 Month Box ETF",
+     "weight": 0.2758122
+    }
+   ],
+   "asset_classes": {
+    "cash": 0.4326,
+    "stock": 0.5484,
+    "bond": 0.0,
+    "preferred": 0.0,
+    "convertible": 0.0,
+    "other": 0.019
+   },
+   "sectors": {
+    "realestate": 0.0191,
+    "consumer_cyclical": 0.0995,
+    "basic_materials": 0.0164,
+    "consumer_defensive": 0.052600004,
+    "technology": 0.35779998,
+    "communication_services": 0.0892,
+    "financial_services": 0.1254,
+    "utilities": 0.0218,
+    "industrials": 0.0769,
+    "energy": 0.0355,
+    "healthcare": 0.105900005
+   },
+   "description": "Under normal circumstances, the fund seeks to invest at least 80% of its net assets, plus borrowings for investment purposes, in unfunded total return swaps referencing the NYSE Structured Autocallable Income index. It is non-diversified.",
+   "fetched": "2026-12-22"
   },
   "YLDW": {
    "name": "Westwood Enhanced Income Opport",
