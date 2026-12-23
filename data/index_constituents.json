@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -915,7 +915,6 @@
 "ABCB": "Ameris Bancorp",
 "ABG": "Asbury Automotive Group",
 "ABM": "ABM Industries, Inc.",
-"ABR": "Arbor Realty Trust",
 "ACAD": "Acadia Pharmaceuticals",
 "ACHC": "Acadia Healthcare",
 "ACIW": "ACI Worldwide",
@@ -968,6 +967,7 @@
 "ATMU": "Atmus Filtration Technologies Inc.",
 "AUB": "Atlantic Union Bankshares, Corp.",
 "AVA": "Avista Corporation",
+"AVPT": "AvePoint",
 "AWI": "Armstrong World Industries, Inc.",
 "AWR": "American States Water Company",
 "AX": "Axos Financial, Inc.",
@@ -1129,7 +1129,6 @@
 "GEO": "GEO Group, Inc.",
 "GFF": "Griffon Corporation",
 "GIII": "G-III Apparel Group, Ltd.",
-"GKOS": "Glaukos Corp.",
 "GNL": "Global Net Lease, Inc.",
 "GNW": "Genworth Financial, Inc.",
 "GO": "Grocery Outlet",
@@ -1165,6 +1164,7 @@
 "HTLD": "Heartland Express, Inc.",
 "HTO": "H2O America",
 "HUBG": "Hub Group, Inc.",
+"HURN": "Huron Consulting Group",
 "HWKN": "Hawkins, Inc.",
 "HZO": "MarineMax, Inc.",
 "IART": "Integra Lifesciences Holdings",
@@ -1173,7 +1173,6 @@
 "ICUI": "ICU Medical",
 "IIPR": "Innovative Industrial Properties, Inc.",
 "INDB": "Independent Bank Corp.",
-"INDV": "Indivior",
 "INSP": "Inspire Medical Systems, Inc.",
 "INSW": "International Seaways, Inc.",
 "INVA": "Innoviva, Inc.",
@@ -1220,6 +1219,7 @@
 "LMAT": "LeMaitre Vascular",
 "LNC": "Lincoln Financial",
 "LNN": "Lindsay Corporation",
+"LOAR": "Loar Holdings, Inc.",
 "LPG": "Dorian LPG Ltd.",
 "LQDA": "Liquidia Corporation",
 "LQDT": "Liquidity Services, Inc.",
@@ -1228,7 +1228,6 @@
 "LTH": "Life Time Group Holdings, Inc.",
 "LUMN": "Lumen Technologies",
 "LW": "Lamb Weston",
-"LXP": "Lexington Realty Trust",
 "LYFT": "Lyft, Inc.",
 "LZ": "LegalZoom.com, Inc.",
 "LZB": "La-Z-Boy, Inc.",
@@ -1247,6 +1246,7 @@
 "MDU": "MDU Resources Group, Inc.",
 "MFP": "Midera Food Processing, Inc.",
 "MGEE": "MGE Energy, Inc.",
+"MGRC": "McGrath RentCorp",
 "MGY": "Magnolia Oil & Gas, Corp.",
 "MHK": "Mohawk Industries",
 "MHO": "M/I Homes, Inc.",
@@ -1261,6 +1261,7 @@
 "MRTN": "Marten Transport, Ltd.",
 "MSEX": "Middlesex Water Company",
 "MSGK": "MSG Knickerbockers Corp.",
+"MSGR": "MSG Rangers Corp.",
 "MTCH": "Match Group",
 "MTH": "Meritage Homes Corporation",
 "MTRN": "Materion Corp.",
@@ -1354,7 +1355,6 @@
 "QDEL": "QuidelOrtho",
 "QNST": "QuinStreet, Inc.",
 "QTWO": "Q2 Holdings, Inc.",
-"RAMP": "LiveRamp Holdings, Inc.",
 "RAL": "Ralliant Corp",
 "RCUS": "Arcus Biosciences, Inc.",
 "RDN": "Radian Group, Inc.",
@@ -1419,7 +1419,7 @@
 "STC": "Stewart Information Services Corporation",
 "STEP": "StepStone Group",
 "STRA": "Strategic Education, Inc.",
-"SUPN": "Supernus, Inc.",
+"SUPN": "Supernus, Inc",
 "SXI": "Standex International Corporation",
 "SXT": "Sensient Technologies",
 "TALO": "Talos Energy, Inc.",
@@ -1819,8 +1819,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-22",
-"sp400": "2026-12-22",
-"sp600": "2026-12-22"
+"sp500": "2026-12-23",
+"sp400": "2026-12-23",
+"sp600": "2026-12-23"
 }
 }

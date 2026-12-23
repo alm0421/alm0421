@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T03:42:19+00:00",
+ "updated_utc": "2026-12-23T02:52:33+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -391454,6 +391454,7 @@
   "AECO": "2026-12-03",
   "ALLZ": "2026-11-24",
   "BITH": "2026-12-11",
+  "EGGZ": "2026-12-23",
   "ETHK": "2026-12-11",
   "GICP": "2026-12-09",
   "HFA": "2026-12-08",
