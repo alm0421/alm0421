@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -15,7 +15,6 @@
 "ABNB": "Airbnb",
 "AKAM": "Akamai Technologies",
 "ALB": "Albemarle Corporation",
-"ARE": "Alexandria Real Estate Equities",
 "ALGN": "Align Technology",
 "ALLE": "Allegion",
 "LNT": "Alliant Energy",
@@ -99,6 +98,7 @@
 "CRL": "Charles River Laboratories",
 "SCHW": "Charles Schwab Corporation",
 "CHTR": "Charter Communications",
+"LNG": "Cheniere Energy",
 "CVX": "Chevron Corporation",
 "CMG": "Chipotle Mexican Grill",
 "CB": "Chubb Limited",
@@ -322,7 +322,6 @@
 "MNST": "Monster Beverage",
 "MCO": "Moody's Corporation",
 "MS": "Morgan Stanley",
-"MOS": "Mosaic Company (The)",
 "MSI": "Motorola Solutions",
 "MSCI": "MSCI",
 "NDAQ": "Nasdaq, Inc.",
@@ -396,6 +395,7 @@
 "HOOD": "Robinhood Markets",
 "RKT": "Rocket Companies",
 "ROK": "Rockwell Automation",
+"ROIV": "Roivant Sciences",
 "ROL": "Rollins, Inc.",
 "ROP": "Roper Technologies",
 "ROST": "Ross Stores",
@@ -1819,8 +1819,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-23",
-"sp400": "2026-12-23",
-"sp600": "2026-12-23"
+"sp500": "2026-12-24",
+"sp400": "2026-12-24",
+"sp600": "2026-12-24"
 }
 }
