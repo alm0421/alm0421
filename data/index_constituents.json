@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -1173,6 +1173,7 @@
 "ICUI": "ICU Medical",
 "IIPR": "Innovative Industrial Properties, Inc.",
 "INDB": "Independent Bank Corp.",
+"INGM": "Ingram Micro Holding Corp.",
 "INSP": "Inspire Medical Systems, Inc.",
 "INSW": "International Seaways, Inc.",
 "INVA": "Innoviva, Inc.",
@@ -1314,7 +1315,6 @@
 "PATK": "Patrick Industries, Inc.",
 "PBH": "Prestige Consumer Healthcare",
 "PBI": "Pitney Bowes, Inc.",
-"PCRX": "Pacira BioSciences, Inc.",
 "PDFS": "PDF Solutions, Inc.",
 "PEB": "Pebblebrook Hotel Trust",
 "PECO": "Phillips Edison & Company",
@@ -1819,8 +1819,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-24",
-"sp400": "2026-12-24",
-"sp600": "2026-12-24"
+"sp500": "2026-12-25",
+"sp400": "2026-12-25",
+"sp600": "2026-12-25"
 }
 }

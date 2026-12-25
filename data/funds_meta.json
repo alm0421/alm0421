@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-24T03:10:10+00:00",
+ "updated_utc": "2026-12-25T02:56:20+00:00",
  "source": "Yahoo Finance via yfinance (Ticker.info and Ticker.funds_data); expense_ratio and yield are fractions, net_assets in USD, top_holdings weights are fractions",
  "funds": {
   "AAA": {
@@ -180990,6 +180990,11 @@
    },
    "description": "The fund seeks to track the investment results of the S&P 500 Value IndexTM (the \u201cunderlying index\u201d), which measures the performance of the large-capitalization value sector of the U.S. equity market. It is a subset of the S&P 500\u00ae (the \u201cParent Index\u201d) and consists of those stocks in the Parent Index exhibiting the strongest value characteristics, as determined by S&P Dow Jones Indices LLC (the \u201cindex provider\u201d or \u201cSPDJI\u201d), a subsidiary of S&P Global, Inc.",
    "fetched": "2026-11-26"
+  },
+  "IVEA": {
+   "name": "Dan Ives Wedbush AI Autocallable Income ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-25"
   },
   "IVEP": {
    "name": "Dan IVES Wedbush AI Power & Infrastructure ETF",
@@ -388282,6 +388287,11 @@
    },
    "description": "The fund, under normal circumstances, invests at least 80% of the fund\u2019s net assets (plus borrowing for investment purposes) in financial instruments, that, in combination, provide 3X daily inverse (opposite) or short exposure to the index or to ETFs that track the index, consistent with the fund\u2019s investment objective. The index consists of the 50 largest and most liquid public Chinese companies currently trading on the Hong Kong Stock Exchange (\"SEHK\"). The fund is non-diversified.",
    "fetched": "2026-11-26"
+  },
+  "YANT": {
+   "name": "YieldMax ANT Option Income Strategy ETF",
+   "quote_type": "EQUITY",
+   "fetched": "2026-12-25"
   },
   "YASX": {
    "name": "Yorkville America Space Index ETF",

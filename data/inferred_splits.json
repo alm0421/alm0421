@@ -1762,6 +1762,20 @@
     "why": "close 15.9566 is 22% from the day before and 26% from the day after, which agree within 0.9%; replaced by their geometric mean 20.2449"
    }
   },
+  "LITZ": {
+   "2026-12-11": {
+    "kind": "inferred_split",
+    "ratio": 6.0,
+    "applied": "recorded",
+    "day_return_in_file": -0.859098,
+    "day_return_repaired": -0.154588,
+    "expected_from_reference": -0.112329,
+    "residual_sd": 0.078346,
+    "reference": "SOXX",
+    "volume_ratio_after": 7.348,
+    "why": "the close moved -85.9% on 2026-12-11 with no split in the source data; a 6-for-1 split leaves -15.5%, in line with SOXX (-11.2% expected, residual sd 7.8%); volume x7.35 after"
+   }
+  },
   "LTBR": {
    "2016-01-20": {
     "kind": "bad_tick",
