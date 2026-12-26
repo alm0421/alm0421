@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -727,6 +727,7 @@
 "LPX": "Louisiana-Pacific",
 "LSCC": "Lattice Semiconductor",
 "LSTR": "Landstar System",
+"LTH": "Life Time, Inc.",
 "M": "Macy's",
 "MANH": "Manhattan Associates",
 "MAT": "Mattel",
@@ -811,7 +812,6 @@
 "RLI": "RLI Corp.",
 "RMBS": "Rambus",
 "RNR": "RenaissanceRe",
-"ROIV": "Roivant Sciences",
 "RPM": "RPM International",
 "RRC": "Range Resources",
 "RRX": "Regal Rexnord",
@@ -852,6 +852,7 @@
 "SWX": "Southwest Gas Corp",
 "SYNA": "Synaptics",
 "TEX": "Terex",
+"TGTX": "TG Therapeutics",
 "THC": "Tenet Health",
 "THG": "Hanover Insurance",
 "THO": "Thor Industries",
@@ -892,7 +893,6 @@
 "WEX": "WEX Inc.",
 "WFRD": "Weatherford International",
 "WH": "Wyndham Hotels & Resorts",
-"WHR": "Whirlpool Corporation",
 "WING": "Wingstop",
 "WLK": "Westlake Corporation",
 "WMG": "Warner Music Group",
@@ -1819,8 +1819,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-25",
-"sp400": "2026-12-25",
-"sp600": "2026-12-25"
+"sp500": "2026-12-26",
+"sp400": "2026-12-26",
+"sp600": "2026-12-26"
 }
 }
