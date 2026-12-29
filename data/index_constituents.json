@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-29",
 "source": "Wikipedia 'List of S&P 500 companies', 'List of S&P 400 companies', 'List of S&P 600 companies' (table id=constituents, column Symbol; '.' written as '-' as Yahoo does); refreshed by the data job",
 "sp500": {
 "MMM": "3M",
@@ -706,7 +706,6 @@
 "JHX": "James Hardie Industries",
 "JLL": "Jones Lang LaSalle",
 "KBH": "KB Home",
-"KBR": "KBR, Inc.",
 "KD": "Kyndryl",
 "KEX": "Kirby Corporation",
 "KNF": "Knife River Corporation",
@@ -844,6 +843,7 @@
 "SR": "Spire",
 "SSB": "South State Bank",
 "SSD": "Simpson Manufacturing",
+"SSNC": "SS&C Technologies",
 "ST": "Sensata Technologies",
 "STAG": "STAG Industrial",
 "STRL": "Sterling Infrastructure",
@@ -1819,8 +1819,8 @@
 }
 },
 "fetched": {
-"sp500": "2026-12-26",
-"sp400": "2026-12-26",
-"sp600": "2026-12-26"
+"sp500": "2026-12-29",
+"sp400": "2026-12-29",
+"sp600": "2026-12-29"
 }
 }
