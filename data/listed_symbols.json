@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "caps_updated": "2026-09-25",
 "mutual_funds_updated": "2026-09-25",
 "source": "NASDAQ Trader symbol directory (nasdaqlisted.txt, otherlisted.txt; test issues, warrants, rights, units, preferreds and listed debt left out; '.' written '-' as Yahoo does); cap = market cap in $M from Nasdaq's stock screener; mutual_funds = the SEC's company_tickers_mf.json share-class symbols",
-"counts": {"Stock": 5893, "ETF": 5887, "ETN": 12, "mutual_funds": 28477},
+"counts": {"Stock": 5894, "ETF": 5887, "ETN": 12, "mutual_funds": 28477},
 "symbols": {
 "A": {"name":"Agilent Technologies, Inc.","exchange":"NYSE","type":"Stock","cap":48729},
 "AA": {"name":"Alcoa Corporation","exchange":"NYSE","type":"Stock","cap":11264},
@@ -6189,6 +6189,7 @@
 "LFVN": {"name":"Lifevantage Corporation","exchange":"Nasdaq","type":"Stock","cap":79},
 "LFWD": {"name":"Lifeward Ltd.","exchange":"Nasdaq","type":"Stock","cap":20},
 "LGCL": {"name":"Lucas GC Limited","exchange":"Nasdaq","type":"Stock","cap":1},
+"LGCY": {"name":"Legacy Education Inc.","exchange":"Nasdaq","type":"Stock"},
 "LGDS": {"name":"JPMorgan Fundamental Data Science Large Growth ETF","exchange":"Nasdaq","type":"ETF"},
 "LGDX": {"name":"Intech S&P Large Cap Diversified Alpha ETF","exchange":"NYSE Arca","type":"ETF"},
 "LGH": {"name":"HCM Defender 500 Index ETF","exchange":"NYSE Arca","type":"ETF"},

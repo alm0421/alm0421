@@ -4846,6 +4846,20 @@
     "why": "close 16.21 is 41% from the day before and 24% from the day after, which agree within 7.8%; replaced by their geometric mean 11.8967"
    }
   },
+  "UNX": {
+   "2026-12-17": {
+    "kind": "inferred_split",
+    "ratio": 2.0,
+    "applied": "recorded",
+    "day_return_in_file": -0.524336,
+    "day_return_repaired": -0.048672,
+    "expected_from_reference": 0.015228,
+    "residual_sd": 0.068242,
+    "reference": "GDX",
+    "volume_ratio_after": 1.9492,
+    "why": "the close moved -52.4% on 2026-12-17 with no split in the source data; a 2-for-1 split leaves -4.9%, in line with GDX (+1.5% expected, residual sd 6.8%); volume x1.95 after"
+   }
+  },
   "USNA": {
    "1998-08-31": {
     "kind": "bad_tick",
