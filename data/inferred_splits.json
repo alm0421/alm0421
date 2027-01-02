@@ -466,6 +466,20 @@
     "why": "a 3-for-1 split is booked on 1994-07-18 but the prices already moved by it (the earlier prices were adjusted for a split that did not happen then): split dropped, earlier prices restored"
    }
   },
+  "CAN": {
+   "2026-12-04": {
+    "kind": "unapplied_split",
+    "ratio": 0.04,
+    "applied": "applied",
+    "day_return_in_file": 18.389313,
+    "day_return_repaired": -0.224427,
+    "expected_from_reference": -0.079396,
+    "residual_sd": 0.065784,
+    "reference": "COIN",
+    "volume_ratio_after": 0.2448,
+    "why": "a 1-for-25 split is booked on 2026-12-04 but the prices were never adjusted for it: earlier prices back-adjusted"
+   }
+  },
   "CAPL": {
    "2020-03-18": {
     "kind": "bad_tick",

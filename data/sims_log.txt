@@ -99,10 +99,10 @@ drag VWOSIM: 0.70%/yr taken off the model before 1994-05-05 (hands over to VEIEX
 VGTSX fund history (for the SIMs): 4 quarter(s) matched to published returns (2002Q4 +7.45%->+6.92%, 2003Q1 -6.79%->-7.90%, 2023Q4 +9.74%->+9.98%, 2024Q1 +4.51%->+4.29%)
 validate VXUSSIM vs VGTSX 1996-05..2026-09: monthly correlation 0.989, tracking error 2.53%/yr, CAGR model 7.31% vs fund 5.87%, volatility 16.4% vs 16.7%
 drag VXUSSIM: 1.36%/yr taken off the model before 1996-04-30 (hands over to VGTSX; expense ratio 0.17%; model beat the fund by 1.36%/yr on 1996-05..2026-09 (365 months); basis: overlap gap); with the drag the model returns 5.87%/yr vs the fund's 5.87% on the overlap
-validate VNQSIM model vs VNQ 2004-10..2026-10: monthly correlation 0.998, tracking error 1.46%/yr, CAGR model 7.77% vs fund 7.38%, volatility 21.1% vs 21.4%
+validate VNQSIM model vs VNQ 2004-10..2026-11: monthly correlation 0.998, tracking error 1.46%/yr, CAGR model 7.79% vs fund 7.42%, volatility 21.1% vs 21.4%
 VGSIX fund history (for the SIMs): 5 quarter(s) matched to published returns (1997Q4 +1.09%->+1.33%, 2009Q1 -32.20%->-32.08%, 2014Q4 +15.81%->+14.27%, 2023Q4 +19.54%->+18.11%, 2024Q1 -2.41%->-1.20%)
-validate VNQSIM vs VGSIX 1996-06..2026-10: monthly correlation 0.998, tracking error 1.38%/yr, CAGR model 9.27% vs fund 8.82%, volatility 19.4% vs 19.7%
-drag VNQSIM: 0.41%/yr taken off the model before 1996-05-14 (hands over to VGSIX; expense ratio 0.27%; model beat the fund by 0.41%/yr on 1996-06..2026-10 (365 months); basis: overlap gap); with the drag the model returns 8.82%/yr vs the fund's 8.82% on the overlap
+validate VNQSIM vs VGSIX 1996-06..2026-11: monthly correlation 0.998, tracking error 1.37%/yr, CAGR model 9.28% vs fund 8.84%, volatility 19.4% vs 19.6%
+drag VNQSIM: 0.40%/yr taken off the model before 1996-05-14 (hands over to VGSIX; expense ratio 0.27%; model beat the fund by 0.40%/yr on 1996-06..2026-11 (366 months); basis: overlap gap); with the drag the model returns 8.84%/yr vs the fund's 8.84% on the overlap
 validate GLDSIM vs GLD 2004-12..2026-10: monthly correlation 0.632, tracking error 13.69%/yr, CAGR model 10.74% vs fund 9.88%, volatility 13.6% vs 17.3%
 drag GLDSIM: 0.78%/yr taken off the model before 2004-11-19 (hands over to GLD; expense ratio 0.40%; model beat the fund by 0.78%/yr on 2004-12..2026-10 (263 months); basis: overlap gap); with the drag the model returns 9.88%/yr vs the fund's 9.88% on the overlap
 DBCSIM: tracking error vs DBC from 2006: AQR model 7.53%/yr, PCRIX 8.16%/yr
